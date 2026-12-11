@@ -1,0 +1,45 @@
+# solo-0204-duration-compass
+
+显式离散时长的状态分段和校准回执。从允许缺测的离散读数推断完整覆盖的状态段，交付最优分段、状态占用与边界概率。
+
+## 运行
+
+在项目根目录使用 Python 3.11.2。只依赖标准库，无需安装步骤。
+
+```sh
+python3 -m compileall -q durationcompass
+python3 -m durationcompass.demo decode
+```
+
+## 调用示例
+
+```python
+from durationcompass import Model, infer
+
+model = Model(('idle', 'busy'), ('quiet', 'pulse'), (1, 0),
+              ((0, 1), (1, 0)), ((1,), (1,)), ((1, 0), (0, 1)))
+result = infer(model, ('quiet', None, 'quiet'))
+assert tuple(segment.state for segment in result.path) == ('idle', 'busy', 'idle')
+assert result.log_mass == 0.0
+```
+
+## 输入和运行边界
+
+要求输入窗口恰好由完整状态段覆盖，段采用左闭右开索引，相邻段必须属于不同状态。时长质量按从一开始的长度定义，未知观测 `None` 被边际化。计算采用对数域，零质量窗口的证据为负无穷。无概率质量的路径不可输出。训练按完整观测窗口进行，并提供独立小窗枚举。
+
+## 工作流验证
+
+| 命令 | 预期行为 |
+| --- | --- |
+| `python3 -m durationcompass.demo decode` | 路线从开始到窗口末尾完整覆盖可回放得分 |
+| `python3 -m durationcompass.demo posterior` | 每帧后验归一且分段数和边界计数一致 |
+| `python3 -m durationcompass.demo likelihood` | 完整观测窗口与小样本穷举的质量一致 |
+| `python3 -m durationcompass.demo calibrate` | EM 与证据记录相连且似然在容差内单调 |
+| `python3 -m durationcompass.demo simulate` | 固定种子生成可评分的观测和真值 |
+| `python3 -m durationcompass.demo audit` | 枚举路径数受硬限额保护且支持缺失符号对照 |
+| `python3 -m durationcompass.demo transition_mass` | 边界的所有合法定向转换质量加总等于边界后验 |
+| `python3 -m durationcompass.demo duration_counts` | 按长度加权还原窗口长度并与 EM 计数对照 |
+| `python3 -m durationcompass.demo missing_symbols` | 通配位置质量等于逐符号填充后质量之和 |
+| `python3 -m durationcompass.demo structural_zeros` | 训练后仍保持二维转移禁区与原始时长支持 |
+
+每个命令以固定输入执行实际入口并检查结果，成功打印 `PASS`。目前以运行样例和算法参考器验证，完整测试套件延后建设。

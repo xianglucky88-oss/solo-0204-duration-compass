@@ -1,0 +1,502 @@
+{
+  "name": "solo-0204-duration-compass",
+  "project_shape": "library",
+  "modules": [
+    {
+      "id": "__init__",
+      "path": "durationcompass/__init__.py",
+      "responsibility": "Explicit-duration segmentation and exact-end inference over discrete observations.",
+      "entries": [
+        "Model",
+        "analyze",
+        "decode",
+        "infer",
+        "calibrate",
+        "simulate"
+      ]
+    },
+    {
+      "id": "audit",
+      "path": "durationcompass/audit.py",
+      "responsibility": "Check best-path, boundary and occupancy behavior against exhaustive paths.",
+      "entries": [
+        "verify"
+      ]
+    },
+    {
+      "id": "backward",
+      "path": "durationcompass/backward.py",
+      "responsibility": "Marginalize suffixes after each possible previous segment state.",
+      "entries": [
+        "compute"
+      ]
+    },
+    {
+      "id": "boundaries",
+      "path": "durationcompass/boundaries.py",
+      "responsibility": "Project segment endings to probabilities at every frame boundary.",
+      "entries": [
+        "probabilities"
+      ]
+    },
+    {
+      "id": "calibration",
+      "path": "durationcompass/calibration.py",
+      "responsibility": "Measure truth-aligned predictive frame and boundary squared errors.",
+      "entries": [
+        "Accuracy",
+        "report"
+      ]
+    },
+    {
+      "id": "decode",
+      "path": "durationcompass/decode.py",
+      "responsibility": "Expose best-path inference for public model and observation objects.",
+      "entries": [
+        "decode"
+      ]
+    },
+    {
+      "id": "demo",
+      "path": "durationcompass/demo.py",
+      "responsibility": "Apply the complete-window model to partially observed sequences.",
+      "entries": [
+        "example",
+        "main"
+      ]
+    },
+    {
+      "id": "duration_histogram",
+      "path": "durationcompass/duration_histogram.py",
+      "responsibility": "Read conditional counts of durations from normalized segment posteriors.",
+      "entries": [
+        "counts"
+      ]
+    },
+    {
+      "id": "emission",
+      "path": "durationcompass/emission.py",
+      "responsibility": "Handle impossible observations without subtracting two negative infinities.",
+      "entries": [
+        "prefix",
+        "window"
+      ]
+    },
+    {
+      "id": "fit",
+      "path": "durationcompass/fit.py",
+      "responsibility": "Reestimate from full windows and publish an auditable evidence sequence.",
+      "entries": [
+        "Training",
+        "calibrate"
+      ]
+    },
+    {
+      "id": "forecast",
+      "path": "durationcompass/forecast.py",
+      "responsibility": "Read unconditional cumulative duration support for model inspection.",
+      "entries": [
+        "survival"
+      ]
+    },
+    {
+      "id": "forward",
+      "path": "durationcompass/forward.py",
+      "responsibility": "Marginalize all prefixes whose last segment ends at each frame boundary.",
+      "entries": [
+        "compute"
+      ]
+    },
+    {
+      "id": "generate",
+      "path": "durationcompass/generate.py",
+      "responsibility": "Draw complete segments and return both observed symbols and hidden truth.",
+      "entries": [
+        "simulate"
+      ]
+    },
+    {
+      "id": "likelihood",
+      "path": "durationcompass/likelihood.py",
+      "responsibility": "Collect forward/backward messages and their common observed-window evidence.",
+      "entries": [
+        "Messages",
+        "analyze"
+      ]
+    },
+    {
+      "id": "logmath",
+      "path": "durationcompass/logmath.py",
+      "responsibility": "Compute finite-state sums without exponentiating unscaled path weights.",
+      "entries": [
+        "total",
+        "logarithms"
+      ]
+    },
+    {
+      "id": "maximize",
+      "path": "durationcompass/maximize.py",
+      "responsibility": "Re-estimate each row and retain its prior when it has no observed opportunity.",
+      "entries": [
+        "estimate"
+      ]
+    },
+    {
+      "id": "model",
+      "path": "durationcompass/model.py",
+      "responsibility": "Describe identifiable state/emission labels and finite duration support.",
+      "entries": [
+        "labels",
+        "Model"
+      ]
+    },
+    {
+      "id": "occupancies",
+      "path": "durationcompass/occupancies.py",
+      "responsibility": "Project segment posterior mass onto each original frame and state.",
+      "entries": [
+        "probabilities"
+      ]
+    },
+    {
+      "id": "pathscore",
+      "path": "durationcompass/pathscore.py",
+      "responsibility": "Calculate the joint score of a user-supplied complete segment sequence.",
+      "entries": [
+        "score"
+      ]
+    },
+    {
+      "id": "posterior",
+      "path": "durationcompass/posterior.py",
+      "responsibility": "Enumerate normalized segment masses conditional on an exact-end window.",
+      "entries": [
+        "weights"
+      ]
+    },
+    {
+      "id": "prepare",
+      "path": "durationcompass/prepare.py",
+      "responsibility": "Bind concrete observations and numerical transition/duration tables.",
+      "entries": [
+        "Prepared",
+        "build"
+      ]
+    },
+    {
+      "id": "reference",
+      "path": "durationcompass/reference.py",
+      "responsibility": "Enumerate complete short-window paths without dynamic programming.",
+      "entries": [
+        "enumerate_paths"
+      ]
+    },
+    {
+      "id": "results",
+      "path": "durationcompass/results.py",
+      "responsibility": "Package exact-end sequence inference into a single version-coherent result.",
+      "entries": [
+        "Inference",
+        "infer"
+      ]
+    },
+    {
+      "id": "sample",
+      "path": "durationcompass/sample.py",
+      "responsibility": "Sample one normalized categorical distribution from a caller-owned RNG.",
+      "entries": [
+        "categorical"
+      ]
+    },
+    {
+      "id": "segments",
+      "path": "durationcompass/segments.py",
+      "responsibility": "Enumerate exact-end segment transitions from a given frame or endpoint.",
+      "entries": [
+        "starts",
+        "ends"
+      ]
+    },
+    {
+      "id": "stats",
+      "path": "durationcompass/stats.py",
+      "responsibility": "Accumulate EM sufficient statistics while preserving structural zero cells.",
+      "entries": [
+        "Counts",
+        "empty",
+        "add"
+      ]
+    },
+    {
+      "id": "traceback",
+      "path": "durationcompass/traceback.py",
+      "responsibility": "Recover a label-preserving half-open segment sequence from best predecessors.",
+      "entries": [
+        "Segment",
+        "recover"
+      ]
+    },
+    {
+      "id": "transition",
+      "path": "durationcompass/transition.py",
+      "responsibility": "Query the joint posterior of a specific transition across a boundary.",
+      "entries": [
+        "at"
+      ]
+    },
+    {
+      "id": "verify",
+      "path": "durationcompass/verify.py",
+      "responsibility": "Project exhaustive small-window paths to conditional frame/boundary results.",
+      "entries": [
+        "marginals"
+      ]
+    },
+    {
+      "id": "viterbi",
+      "path": "durationcompass/viterbi.py",
+      "responsibility": "Find the best complete segmentation with deterministic predecessor tie breaks.",
+      "entries": [
+        "best"
+      ]
+    },
+    {
+      "id": "weights",
+      "path": "durationcompass/weights.py",
+      "responsibility": "Validate user probability rows and canonicalize harmless normalization error.",
+      "entries": [
+        "normalized"
+      ]
+    }
+  ],
+  "workflows": [
+    {
+      "id": "decode",
+      "name": "完整窗最大概率分段",
+      "entry": "durationcompass.results:infer",
+      "success": "路线从开始到窗口末尾完整覆盖可回放得分",
+      "failure": "不可达的结尾无可输出路线",
+      "verification": "python3 -m durationcompass.demo decode",
+      "module_ids": [
+        "model",
+        "emission",
+        "segments",
+        "viterbi",
+        "traceback"
+      ],
+      "steps": [
+        "Describe identifiable state/emission labels and finite duration support.",
+        "Handle impossible observations without subtracting two negative infinities.",
+        "Enumerate exact-end segment transitions from a given frame or endpoint.",
+        "Find the best complete segmentation with deterministic predecessor tie breaks.",
+        "Recover a label-preserving half-open segment sequence from best predecessors."
+      ]
+    },
+    {
+      "id": "posterior",
+      "name": "读取状态占用和边界分布",
+      "entry": "durationcompass.results:infer",
+      "success": "每帧后验归一且分段数和边界计数一致",
+      "failure": "零证据样本无法归一化",
+      "verification": "python3 -m durationcompass.demo posterior",
+      "module_ids": [
+        "forward",
+        "backward",
+        "posterior",
+        "occupancies",
+        "boundaries"
+      ],
+      "steps": [
+        "Marginalize all prefixes whose last segment ends at each frame boundary.",
+        "Marginalize suffixes after each possible previous segment state.",
+        "Enumerate normalized segment masses conditional on an exact-end window.",
+        "Project segment posterior mass onto each original frame and state.",
+        "Project segment endings to probabilities at every frame boundary."
+      ]
+    },
+    {
+      "id": "likelihood",
+      "name": "计算完成分段的端到端证据",
+      "entry": "durationcompass.likelihood:analyze",
+      "success": "完整观测窗口与小样本穷举的质量一致",
+      "failure": "不可能的窗口返回负无穷",
+      "verification": "python3 -m durationcompass.demo likelihood",
+      "module_ids": [
+        "forward",
+        "backward",
+        "likelihood",
+        "logmath",
+        "weights"
+      ],
+      "steps": [
+        "Marginalize all prefixes whose last segment ends at each frame boundary.",
+        "Marginalize suffixes after each possible previous segment state.",
+        "Collect forward/backward messages and their common observed-window evidence.",
+        "Compute finite-state sums without exponentiating unscaled path weights.",
+        "Validate user probability rows and canonicalize harmless normalization error."
+      ]
+    },
+    {
+      "id": "calibrate",
+      "name": "从完整观测窗校准模型",
+      "entry": "durationcompass.fit:calibrate",
+      "success": "EM 与证据记录相连且似然在容差内单调",
+      "failure": "不可能的训练窗口使整批拒绝",
+      "verification": "python3 -m durationcompass.demo calibrate",
+      "module_ids": [
+        "stats",
+        "maximize",
+        "model",
+        "fit",
+        "likelihood"
+      ],
+      "steps": [
+        "Accumulate EM sufficient statistics while preserving structural zero cells.",
+        "Re-estimate each row and retain its prior when it has no observed opportunity.",
+        "Describe identifiable state/emission labels and finite duration support.",
+        "Reestimate from full windows and publish an auditable evidence sequence.",
+        "Collect forward/backward messages and their common observed-window evidence."
+      ]
+    },
+    {
+      "id": "simulate",
+      "name": "可重放生成隐藏段和观测",
+      "entry": "durationcompass.generate:simulate",
+      "success": "固定种子生成可评分的观测和真值",
+      "failure": "非法段数无法仿真",
+      "verification": "python3 -m durationcompass.demo simulate",
+      "module_ids": [
+        "sample",
+        "generate",
+        "calibration",
+        "reference",
+        "pathscore"
+      ],
+      "steps": [
+        "Sample one normalized categorical distribution from a caller-owned RNG.",
+        "Draw complete segments and return both observed symbols and hidden truth.",
+        "Measure truth-aligned predictive frame and boundary squared errors.",
+        "Enumerate complete short-window paths without dynamic programming.",
+        "Calculate the joint score of a user-supplied complete segment sequence."
+      ]
+    },
+    {
+      "id": "audit",
+      "name": "枚举核对证据和后验",
+      "entry": "durationcompass.audit:verify",
+      "success": "枚举路径数受硬限额保护且支持缺失符号对照",
+      "failure": "不匹配的证据、边界或最优路径使核验失败",
+      "verification": "python3 -m durationcompass.demo audit",
+      "module_ids": [
+        "reference",
+        "audit",
+        "verify",
+        "traceback",
+        "calibration"
+      ],
+      "steps": [
+        "Enumerate complete short-window paths without dynamic programming.",
+        "Check best-path, boundary and occupancy behavior against exhaustive paths.",
+        "Project exhaustive small-window paths to conditional frame/boundary results.",
+        "Recover a label-preserving half-open segment sequence from best predecessors.",
+        "Measure truth-aligned predictive frame and boundary squared errors."
+      ]
+    },
+    {
+      "id": "transition_mass",
+      "name": "查询边界上的定向转换",
+      "entry": "durationcompass.transition:at",
+      "success": "边界的所有合法定向转换质量加总等于边界后验",
+      "failure": "对角转移概率始终为零",
+      "verification": "python3 -m durationcompass.demo transition_mass",
+      "module_ids": [
+        "transition",
+        "boundaries",
+        "likelihood",
+        "backward"
+      ],
+      "steps": [
+        "Query the joint posterior of a specific transition across a boundary.",
+        "Project segment endings to probabilities at every frame boundary.",
+        "Collect forward/backward messages and their common observed-window evidence.",
+        "Marginalize suffixes after each possible previous segment state."
+      ]
+    },
+    {
+      "id": "duration_counts",
+      "name": "提取条件段长的期望计数",
+      "entry": "durationcompass.duration_histogram:counts",
+      "success": "按长度加权还原窗口长度并与 EM 计数对照",
+      "failure": "缺少长段会造成预计覆盖帧数偏差",
+      "verification": "python3 -m durationcompass.demo duration_counts",
+      "module_ids": [
+        "duration_histogram",
+        "posterior",
+        "stats",
+        "model"
+      ],
+      "steps": [
+        "Read conditional counts of durations from normalized segment posteriors.",
+        "Enumerate normalized segment masses conditional on an exact-end window.",
+        "Accumulate EM sufficient statistics while preserving structural zero cells.",
+        "Describe identifiable state/emission labels and finite duration support."
+      ]
+    },
+    {
+      "id": "missing_symbols",
+      "name": "对缺失观测边际化",
+      "entry": "durationcompass.likelihood:analyze",
+      "success": "通配位置质量等于逐符号填充后质量之和",
+      "failure": "未知显示符号拒绝解析",
+      "verification": "python3 -m durationcompass.demo missing_symbols",
+      "module_ids": [
+        "likelihood",
+        "emission",
+        "prepare",
+        "reference"
+      ],
+      "steps": [
+        "Collect forward/backward messages and their common observed-window evidence.",
+        "Handle impossible observations without subtracting two negative infinities.",
+        "Bind concrete observations and numerical transition/duration tables.",
+        "Enumerate complete short-window paths without dynamic programming."
+      ]
+    },
+    {
+      "id": "structural_zeros",
+      "name": "训练后保留合法模型结构",
+      "entry": "durationcompass.maximize:estimate",
+      "success": "训练后仍保持二维转移禁区与原始时长支持",
+      "failure": "无效状态转移不能被训练引入",
+      "verification": "python3 -m durationcompass.demo structural_zeros",
+      "module_ids": [
+        "maximize",
+        "stats",
+        "model",
+        "fit",
+        "verify"
+      ],
+      "steps": [
+        "Re-estimate each row and retain its prior when it has no observed opportunity.",
+        "Accumulate EM sufficient statistics while preserving structural zero cells.",
+        "Describe identifiable state/emission labels and finite duration support.",
+        "Reestimate from full windows and publish an auditable evidence sequence.",
+        "Project exhaustive small-window paths to conditional frame/boundary results."
+      ]
+    }
+  ],
+  "complexity": {
+    "mechanisms": [
+      "完整窗最大概率分段",
+      "读取状态占用和边界分布",
+      "计算完成分段的端到端证据",
+      "从完整观测窗校准模型",
+      "可重放生成隐藏段和观测",
+      "枚举核对证据和后验",
+      "查询边界上的定向转换",
+      "提取条件段长的期望计数",
+      "对缺失观测边际化",
+      "训练后保留合法模型结构"
+    ]
+  }
+}

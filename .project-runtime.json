@@ -1,0 +1,52 @@
+{
+  "project_shape": "library",
+  "language": "Python",
+  "runtime": "Python 3.11.2",
+  "source_extensions": [
+    ".py"
+  ],
+  "testing": "deferred",
+  "build_command": "python3 -m compileall -q durationcompass",
+  "workflow_checks": [
+    {
+      "workflow_id": "decode",
+      "command": "python3 -m durationcompass.demo decode"
+    },
+    {
+      "workflow_id": "posterior",
+      "command": "python3 -m durationcompass.demo posterior"
+    },
+    {
+      "workflow_id": "likelihood",
+      "command": "python3 -m durationcompass.demo likelihood"
+    },
+    {
+      "workflow_id": "calibrate",
+      "command": "python3 -m durationcompass.demo calibrate"
+    },
+    {
+      "workflow_id": "simulate",
+      "command": "python3 -m durationcompass.demo simulate"
+    },
+    {
+      "workflow_id": "audit",
+      "command": "python3 -m durationcompass.demo audit"
+    },
+    {
+      "workflow_id": "transition_mass",
+      "command": "python3 -m durationcompass.demo transition_mass"
+    },
+    {
+      "workflow_id": "duration_counts",
+      "command": "python3 -m durationcompass.demo duration_counts"
+    },
+    {
+      "workflow_id": "missing_symbols",
+      "command": "python3 -m durationcompass.demo missing_symbols"
+    },
+    {
+      "workflow_id": "structural_zeros",
+      "command": "python3 -m durationcompass.demo structural_zeros"
+    }
+  ]
+}
