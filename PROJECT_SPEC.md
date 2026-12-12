@@ -22,6 +22,10 @@
 | `durationcompass.duration_histogram:counts` | 按长度加权还原窗口长度并与 EM 计数对照 | 缺少长段会造成预计覆盖帧数偏差 |
 | `durationcompass.likelihood:analyze` | 通配位置质量等于逐符号填充后质量之和 | 未知显示符号拒绝解析 |
 | `durationcompass.maximize:estimate` | 训练后仍保持二维转移禁区与原始时长支持 | 无效状态转移不能被训练引入 |
+| `durationcompass.ruleinfer:infer` | 条款规则下合法物理分段只计一次并交付总质量与最优稿 | 无条款序列可解释的窗口无可输出稿 |
+| `durationcompass.rulecheck:review` | 完整稿沿用原模型得分，前缀区分仍可补全与已无合法补全 | 非有序覆盖或已违反规则的稿件判死 |
+| `durationcompass.rulecheck:cross_check` | 穷举与 DP 两种整窗分配的合法性、最优稿身份一致且质量误差不超过十亿分之一 | 真实零质量窗口保持精确为零 |
+| `durationcompass.workorder:accept_batch` | 每窗独立进程按实际峰值驻留核对工单上限并双分配对账 | 驻留超限或无合法完整稿的窗口单列上报 |
 
 ## 模块职责
 
@@ -50,6 +54,12 @@
 | `durationcompass/prepare.py` | Bind concrete observations and numerical transition/duration tables. | `Prepared`, `build` |
 | `durationcompass/reference.py` | Enumerate complete short-window paths without dynamic programming. | `enumerate_paths` |
 | `durationcompass/results.py` | Package exact-end sequence inference into a single version-coherent result. | `Inference`, `infer` |
+| `durationcompass/rulebind.py` | Reject clause rules whose bound states are not labels of the model. | `is_bound`, `require_bound` |
+| `durationcompass/rulebook.py` | Declare start clauses, directed segment links and end clauses per work order. | `RuleBook` |
+| `durationcompass/grammar.py` | Track clause-grammar reachability and validate prefixes and complete drafts. | `forward_reach`, `backward_reach`, `legal_path`, `legal_prefix`, `prefix_clauses` |
+| `durationcompass/ruleinfer.py` | Rule-aware mass and best physical draft without counting clause ambiguity twice. | `RuleInference`, `infer` |
+| `durationcompass/rulecheck.py` | Exhaustive rule-aware enumeration, draft review and DP cross-check. | `legal_physical_paths`, `review`, `cross_check` |
+| `durationcompass/workorder.py` | Per-window independent acceptance processes with resident-byte enforcement. | `WindowOrder`, `WindowResult`, `run`, `accept_batch` |
 | `durationcompass/sample.py` | Sample one normalized categorical distribution from a caller-owned RNG. | `categorical` |
 | `durationcompass/segments.py` | Enumerate exact-end segment transitions from a given frame or endpoint. | `starts`, `ends` |
 | `durationcompass/stats.py` | Accumulate EM sufficient statistics while preserving structural zero cells. | `Counts`, `empty`, `add` |

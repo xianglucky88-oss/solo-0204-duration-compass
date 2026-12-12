@@ -8,10 +8,18 @@
       "responsibility": "Explicit-duration segmentation and exact-end inference over discrete observations.",
       "entries": [
         "Model",
+        "RuleBook",
+        "WindowOrder",
+        "WindowResult",
         "analyze",
+        "accept_batch",
+        "cross_check",
         "decode",
         "infer",
+        "infer_rule",
         "calibrate",
+        "review",
+        "run",
         "simulate"
       ]
     },
@@ -198,6 +206,65 @@
       "entries": [
         "Inference",
         "infer"
+      ]
+    },
+    {
+      "id": "rulebind",
+      "path": "durationcompass/rulebind.py",
+      "responsibility": "Reject clause rules whose bound states are not labels of the model.",
+      "entries": [
+        "is_bound",
+        "require_bound"
+      ]
+    },
+    {
+      "id": "rulebook",
+      "path": "durationcompass/rulebook.py",
+      "responsibility": "Declare start clauses, directed segment links and end clauses per work order.",
+      "entries": [
+        "RuleBook"
+      ]
+    },
+    {
+      "id": "grammar",
+      "path": "durationcompass/grammar.py",
+      "responsibility": "Track clause-grammar reachability and validate prefixes and complete drafts.",
+      "entries": [
+        "forward_reach",
+        "backward_reach",
+        "legal_path",
+        "legal_prefix",
+        "prefix_clauses"
+      ]
+    },
+    {
+      "id": "ruleinfer",
+      "path": "durationcompass/ruleinfer.py",
+      "responsibility": "Rule-aware mass and best physical draft without counting clause ambiguity twice.",
+      "entries": [
+        "RuleInference",
+        "infer"
+      ]
+    },
+    {
+      "id": "rulecheck",
+      "path": "durationcompass/rulecheck.py",
+      "responsibility": "Exhaustive rule-aware enumeration, draft review and DP cross-check.",
+      "entries": [
+        "legal_physical_paths",
+        "review",
+        "cross_check"
+      ]
+    },
+    {
+      "id": "workorder",
+      "path": "durationcompass/workorder.py",
+      "responsibility": "Per-window independent acceptance processes with resident-byte enforcement.",
+      "entries": [
+        "WindowOrder",
+        "WindowResult",
+        "run",
+        "accept_batch"
       ]
     },
     {
@@ -483,6 +550,72 @@
         "Reestimate from full windows and publish an auditable evidence sequence.",
         "Project exhaustive small-window paths to conditional frame/boundary results."
       ]
+    },
+    {
+      "id": "rule_infer",
+      "name": "条款规则下整窗推断与去重",
+      "entry": "durationcompass.ruleinfer:infer",
+      "success": "合法物理分段只计一次并交付总质量与最优稿",
+      "failure": "无条款序列可解释的窗口无可输出稿",
+      "verification": "python3 -m durationcompass.demo rule_infer",
+      "module_ids": [
+        "rulebind",
+        "rulebook",
+        "ruleinfer",
+        "rulecheck",
+        "segments",
+        "traceback"
+      ],
+      "steps": [
+        "Reject clause rules whose bound states are not labels of the model.",
+        "Declare start clauses, directed segment links and end clauses per work order.",
+        "Rule-aware mass and best physical draft without counting clause ambiguity twice.",
+        "Exhaustive rule-aware enumeration, draft review and DP cross-check.",
+        "Enumerate exact-end segment transitions from a given frame or endpoint.",
+        "Recover a label-preserving half-open segment sequence from best predecessors."
+      ]
+    },
+    {
+      "id": "rule_review",
+      "name": "核稿三分类与原模型回放得分",
+      "entry": "durationcompass.rulecheck:review",
+      "success": "完整稿沿用原模型得分，前缀区分仍可补全与已无合法补全",
+      "failure": "非有序覆盖或已违反规则的稿件判死",
+      "verification": "python3 -m durationcompass.demo rule_review",
+      "module_ids": [
+        "rulebook",
+        "grammar",
+        "rulecheck",
+        "pathscore",
+        "traceback"
+      ],
+      "steps": [
+        "Declare start clauses, directed segment links and end clauses per work order.",
+        "Track clause-grammar reachability and validate prefixes and complete drafts.",
+        "Exhaustive rule-aware enumeration, draft review and DP cross-check.",
+        "Calculate the joint score of a user-supplied complete segment sequence.",
+        "Recover a label-preserving half-open segment sequence from best predecessors."
+      ]
+    },
+    {
+      "id": "rule_batch",
+      "name": "独立进程双分配工单验收",
+      "entry": "durationcompass.workorder:accept_batch",
+      "success": "两分配合法性与最优稿身份一致且峰值驻留未超工单上限",
+      "failure": "驻留超限或无合法完整稿的窗口单列上报",
+      "verification": "python3 -m durationcompass.demo rule_batch",
+      "module_ids": [
+        "workorder",
+        "rulebook",
+        "ruleinfer",
+        "rulecheck"
+      ],
+      "steps": [
+        "Per-window independent acceptance processes with resident-byte enforcement.",
+        "Declare start clauses, directed segment links and end clauses per work order.",
+        "Rule-aware mass and best physical draft without counting clause ambiguity twice.",
+        "Exhaustive rule-aware enumeration, draft review and DP cross-check."
+      ]
     }
   ],
   "complexity": {
@@ -496,7 +629,10 @@
       "查询边界上的定向转换",
       "提取条件段长的期望计数",
       "对缺失观测边际化",
-      "训练后保留合法模型结构"
+      "训练后保留合法模型结构",
+      "条款规则下整窗推断与去重",
+      "核稿三分类与原模型回放得分",
+      "独立进程双分配工单验收"
     ]
   }
 }

@@ -13,10 +13,23 @@ from .generate import simulate
 from .likelihood import analyze
 from .model import Model
 from .pathscore import score
+from .prepare import build
 from .reference import enumerate_paths
 from .results import infer
+from .rulebook import RuleBook
+from .rulecheck import (
+    COMPLETE,
+    COMPLETABLE,
+    DEAD,
+    cross_check,
+    legal_physical_paths,
+    review,
+)
+from .ruleinfer import infer as rule_infer
 from .stats import add, empty
+from .traceback import Segment
 from .transition import at
+from .workorder import WindowOrder, accept_batch
 
 
 def example():
@@ -27,6 +40,27 @@ def example():
         ((0, 1), (1, 0)),
         ((0.25, 0.6, 0.15), (0.4, 0.6)),
         ((0.9, 0.1), (0.15, 0.85)),
+    )
+
+
+def rule_book():
+    # Two clauses per state so a physical segment can carry several
+    # interpretations while its probability is still counted exactly once.
+    return RuleBook(
+        ("open_idle", "hold_idle", "run_active", "warm_active"),
+        ("idle", "idle", "active", "active"),
+        ("open_idle", "hold_idle"),
+        (
+            ("open_idle", "run_active"),
+            ("open_idle", "warm_active"),
+            ("hold_idle", "run_active"),
+            ("hold_idle", "warm_active"),
+            ("run_active", "open_idle"),
+            ("run_active", "hold_idle"),
+            ("warm_active", "open_idle"),
+            ("warm_active", "hold_idle"),
+        ),
+        ("open_idle", "hold_idle"),
     )
 
 
@@ -116,6 +150,75 @@ def main(flow):
         assert all(row[i] == 0 for i, row in enumerate(trained.transition))
         assert tuple(map(len, trained.durations)) == tuple(map(len, model.durations))
         assert verify(trained, data)
+    elif flow == "rule_infer":
+        rule = rule_book()
+        prepared = build(model, data)
+        result = rule_infer(rule, prepared)
+        assert result.legal and result.path[0].start == 0
+        assert result.path[-1].end == len(data)
+        checked = cross_check(rule, model, data)
+        assert isclose(result.mass, checked["mass"], rel_tol=1e-9)
+        assert result.path == checked["best"]
+        # A physical segment with multiple clause interpretations counts once.
+        physical = legal_physical_paths(rule, model, data)
+        assert checked["enumerated"] == len(physical)
+        messages = analyze(model, data)
+        assert isclose(score(messages.prepared, result.path), result.score, abs_tol=1e-12)
+    elif flow == "rule_review":
+        rule = rule_book()
+        complete = review(rule, model, data, rule_infer(rule, build(model, data)).path)
+        assert complete.status == COMPLETE and complete.legal
+        prefix = (Segment(0, 2, "idle"),)
+        assert review(rule, model, data, prefix).status == COMPLETABLE
+        strict = RuleBook(
+            ("a", "b"),
+            ("idle", "active"),
+            ("a",),
+            (("a", "b"), ("b", "a")),
+            ("b",),
+        )
+        # A full cover ending in idle cannot satisfy an active end clause.
+        bad_full = (
+            Segment(0, 2, "idle"),
+            Segment(2, 4, "active"),
+            Segment(4, 5, "idle"),
+        )
+        assert review(strict, model, data, bad_full).status == DEAD
+        # Deterministic model where a prefix loses every legal completion.
+        deterministic = Model(
+            ("a", "b"), ("x", "y"), (1, 0),
+            ((0, 1), (1, 0)), ((1,), (1,)), ((1, 0), (0, 1)),
+        )
+        dead_rule = RuleBook(
+            ("ca", "cb"), ("a", "b"), ("ca",),
+            (("ca", "cb"), ("cb", "ca")), ("ca",),
+        )
+        dead_window = ("x", "y", "x", "y")
+        dead_prefix = (Segment(0, 1, "a"), Segment(1, 2, "b"), Segment(2, 3, "a"))
+        assert review(dead_rule, deterministic, dead_window, dead_prefix).status == DEAD
+        messages = analyze(model, data)
+    elif flow == "rule_batch":
+        rule = rule_book()
+        orders = (
+            WindowOrder("small", data, 512 * 1024 * 1024),
+            WindowOrder(
+                "partial",
+                data,
+                512 * 1024 * 1024,
+                draft=(Segment(0, 2, "idle"),),
+            ),
+        )
+        batch = accept_batch(orders, model, rule)
+        assert not batch["rejected_windows"]
+        assert not batch["memory_breaches"]
+        dp, enumeration = batch["allocation_results"]
+        for left, right in zip(dp, enumeration):
+            assert left.legal == right.legal
+            assert tuple((s.start, s.end, s.state) for s in left.best) == tuple(
+                (s.start, s.end, s.state) for s in right.best
+            )
+            assert isclose(left.mass, right.mass, rel_tol=1e-9)
+        messages = analyze(model, data)
     else:
         raise ValueError(flow)
     print(f"{flow} PASS (joint log mass {messages.log_mass:.9f})")

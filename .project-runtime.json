@@ -47,6 +47,18 @@
     {
       "workflow_id": "structural_zeros",
       "command": "python3 -m durationcompass.demo structural_zeros"
+    },
+    {
+      "workflow_id": "rule_infer",
+      "command": "python3 -m durationcompass.demo rule_infer"
+    },
+    {
+      "workflow_id": "rule_review",
+      "command": "python3 -m durationcompass.demo rule_review"
+    },
+    {
+      "workflow_id": "rule_batch",
+      "command": "python3 -m durationcompass.demo rule_batch"
     }
   ]
 }
