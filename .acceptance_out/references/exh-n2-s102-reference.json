@@ -1,0 +1,13 @@
+{
+  "n": 2,
+  "path_count": 6,
+  "evidence_mass": 0.040253469339259704,
+  "log_evidence": -3.2125590840679035,
+  "interval_probability": {
+    "temp#0": 1.2992906717667747e-05,
+    "vibration#0": 1.2992906717667747e-05,
+    "vibration#1": 0.0,
+    "vibration#2": 0.0,
+    "vibration#3": 0.0
+  }
+}

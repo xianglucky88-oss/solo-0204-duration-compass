@@ -116,6 +116,15 @@ def main(flow):
         assert all(row[i] == 0 for i, row in enumerate(trained.transition))
         assert tuple(map(len, trained.durations)) == tuple(map(len, model.durations))
         assert verify(trained, data)
+    elif flow == "patrol":
+        from .patrol.acceptance import run_acceptance
+
+        patrol_report = run_acceptance(quick=True, verbose=True)
+        if patrol_report["status"] != "PASS":
+            raise AssertionError(
+                "patrol acceptance failed: " + "; ".join(patrol_report["failures"])
+            )
+        print(f"patrol PASS ({len(patrol_report['checks'])} checks)")
     else:
         raise ValueError(flow)
     print(f"{flow} PASS (joint log mass {messages.log_mass:.9f})")

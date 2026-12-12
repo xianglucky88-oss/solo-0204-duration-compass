@@ -1,0 +1,6096 @@
+{
+  "status": "PASS",
+  "work_order_id": "WO-PATROL-ACCEPT-001",
+  "quota_spec": {
+    "kind": "log2_bits",
+    "base_bytes": 64,
+    "per_bit_bytes": 96,
+    "floor_bytes": 1024
+  },
+  "tolerance_rel": 1e-09,
+  "generated_at": "deterministic",
+  "checks": [
+    {
+      "id": "exh-n1-s101/station/reconcile-invariant",
+      "ok": true,
+      "detail": "clean=7 dup=4 bad=5 conflict=2"
+    },
+    {
+      "id": "exh-n1-s101/station/evidence",
+      "ok": true,
+      "detail": "log_mass=-7.929434651910 ref=-7.929434651910 log_err=8.88e-16 mass_rel=1.05e-15 paths=2"
+    },
+    {
+      "id": "exh-n1-s101/station/interval-reference",
+      "ok": true,
+      "detail": "pairs=3 max_rel=0.000e+00 max_abs=0.000e+00"
+    },
+    {
+      "id": "exh-n1-s101/station/archive-query-budget",
+      "ok": true,
+      "detail": "quota=1184 max_bytes=287 archive=5042B pairs=3"
+    },
+    {
+      "id": "exh-n1-s101/hash/reconcile-invariant",
+      "ok": true,
+      "detail": "clean=7 dup=4 bad=5 conflict=2"
+    },
+    {
+      "id": "exh-n1-s101/hash/evidence",
+      "ok": true,
+      "detail": "log_mass=-7.929434651910 ref=-7.929434651910 log_err=8.88e-16 mass_rel=1.05e-15 paths=2"
+    },
+    {
+      "id": "exh-n1-s101/hash/interval-reference",
+      "ok": true,
+      "detail": "pairs=3 max_rel=0.000e+00 max_abs=0.000e+00"
+    },
+    {
+      "id": "exh-n1-s101/hash/archive-query-budget",
+      "ok": true,
+      "detail": "quota=1184 max_bytes=287 archive=5039B pairs=3"
+    },
+    {
+      "id": "exh-n1-s101/two-sharding-agreement",
+      "ok": true,
+      "detail": "station and hash shardings produce identical evidence/answers"
+    },
+    {
+      "id": "exh-n2-s102/station/reconcile-invariant",
+      "ok": true,
+      "detail": "clean=9 dup=4 bad=5 conflict=2"
+    },
+    {
+      "id": "exh-n2-s102/station/evidence",
+      "ok": true,
+      "detail": "log_mass=-3.212559084068 ref=-3.212559084068 log_err=8.88e-16 mass_rel=6.90e-16 paths=6"
+    },
+    {
+      "id": "exh-n2-s102/station/interval-reference",
+      "ok": true,
+      "detail": "pairs=5 max_rel=9.127e-16 max_abs=1.186e-20"
+    },
+    {
+      "id": "exh-n2-s102/station/archive-query-budget",
+      "ok": true,
+      "detail": "quota=1280 max_bytes=295 archive=5366B pairs=5"
+    },
+    {
+      "id": "exh-n2-s102/hash/reconcile-invariant",
+      "ok": true,
+      "detail": "clean=9 dup=4 bad=5 conflict=2"
+    },
+    {
+      "id": "exh-n2-s102/hash/evidence",
+      "ok": true,
+      "detail": "log_mass=-3.212559084068 ref=-3.212559084068 log_err=8.88e-16 mass_rel=6.90e-16 paths=6"
+    },
+    {
+      "id": "exh-n2-s102/hash/interval-reference",
+      "ok": true,
+      "detail": "pairs=5 max_rel=9.127e-16 max_abs=1.186e-20"
+    },
+    {
+      "id": "exh-n2-s102/hash/archive-query-budget",
+      "ok": true,
+      "detail": "quota=1280 max_bytes=295 archive=5363B pairs=5"
+    },
+    {
+      "id": "exh-n2-s102/two-sharding-agreement",
+      "ok": true,
+      "detail": "station and hash shardings produce identical evidence/answers"
+    },
+    {
+      "id": "exh-n3-s103/station/reconcile-invariant",
+      "ok": true,
+      "detail": "clean=13 dup=4 bad=5 conflict=2"
+    },
+    {
+      "id": "exh-n3-s103/station/evidence",
+      "ok": true,
+      "detail": "log_mass=-11.198445493493 ref=-11.198445493493 log_err=1.78e-15 mass_rel=9.90e-16 paths=12"
+    },
+    {
+      "id": "exh-n3-s103/station/interval-reference",
+      "ok": true,
+      "detail": "pairs=9 max_rel=1.436e-15 max_abs=1.527e-16"
+    },
+    {
+      "id": "exh-n3-s103/station/archive-query-budget",
+      "ok": true,
+      "detail": "quota=1280 max_bytes=287 archive=6053B pairs=9"
+    },
+    {
+      "id": "exh-n3-s103/hash/reconcile-invariant",
+      "ok": true,
+      "detail": "clean=13 dup=4 bad=5 conflict=2"
+    },
+    {
+      "id": "exh-n3-s103/hash/evidence",
+      "ok": true,
+      "detail": "log_mass=-11.198445493493 ref=-11.198445493493 log_err=1.78e-15 mass_rel=9.90e-16 paths=12"
+    },
+    {
+      "id": "exh-n3-s103/hash/interval-reference",
+      "ok": true,
+      "detail": "pairs=9 max_rel=1.436e-15 max_abs=1.527e-16"
+    },
+    {
+      "id": "exh-n3-s103/hash/archive-query-budget",
+      "ok": true,
+      "detail": "quota=1280 max_bytes=287 archive=6050B pairs=9"
+    },
+    {
+      "id": "exh-n3-s103/two-sharding-agreement",
+      "ok": true,
+      "detail": "station and hash shardings produce identical evidence/answers"
+    },
+    {
+      "id": "exh-n4-s104/station/reconcile-invariant",
+      "ok": true,
+      "detail": "clean=14 dup=4 bad=5 conflict=2"
+    },
+    {
+      "id": "exh-n4-s104/station/evidence",
+      "ok": true,
+      "detail": "log_mass=-16.842973840466 ref=-16.842973840466 log_err=0.00e+00 mass_rel=4.10e-16 paths=36"
+    },
+    {
+      "id": "exh-n4-s104/station/interval-reference",
+      "ok": true,
+      "detail": "pairs=10 max_rel=1.414e-15 max_abs=1.110e-16"
+    },
+    {
+      "id": "exh-n4-s104/station/archive-query-budget",
+      "ok": true,
+      "detail": "quota=1376 max_bytes=295 archive=6290B pairs=10"
+    },
+    {
+      "id": "exh-n4-s104/hash/reconcile-invariant",
+      "ok": true,
+      "detail": "clean=14 dup=4 bad=5 conflict=2"
+    },
+    {
+      "id": "exh-n4-s104/hash/evidence",
+      "ok": true,
+      "detail": "log_mass=-16.842973840466 ref=-16.842973840466 log_err=0.00e+00 mass_rel=4.10e-16 paths=36"
+    },
+    {
+      "id": "exh-n4-s104/hash/interval-reference",
+      "ok": true,
+      "detail": "pairs=10 max_rel=1.414e-15 max_abs=1.110e-16"
+    },
+    {
+      "id": "exh-n4-s104/hash/archive-query-budget",
+      "ok": true,
+      "detail": "quota=1376 max_bytes=295 archive=6287B pairs=10"
+    },
+    {
+      "id": "exh-n4-s104/two-sharding-agreement",
+      "ok": true,
+      "detail": "station and hash shardings produce identical evidence/answers"
+    },
+    {
+      "id": "exh-n7-s201/station/reconcile-invariant",
+      "ok": true,
+      "detail": "clean=25 dup=4 bad=5 conflict=2"
+    },
+    {
+      "id": "exh-n7-s201/station/evidence",
+      "ok": true,
+      "detail": "log_mass=-16.282789919965 ref=-16.282789919965 log_err=3.55e-15 mass_rel=2.81e-15 paths=2156"
+    },
+    {
+      "id": "exh-n7-s201/station/interval-reference",
+      "ok": true,
+      "detail": "pairs=21 max_rel=4.380e-15 max_abs=2.442e-15"
+    },
+    {
+      "id": "exh-n7-s201/station/archive-query-budget",
+      "ok": true,
+      "detail": "quota=1376 max_bytes=295 archive=8255B pairs=21"
+    },
+    {
+      "id": "exh-n7-s201/hash/reconcile-invariant",
+      "ok": true,
+      "detail": "clean=25 dup=4 bad=5 conflict=2"
+    },
+    {
+      "id": "exh-n7-s201/hash/evidence",
+      "ok": true,
+      "detail": "log_mass=-16.282789919965 ref=-16.282789919965 log_err=3.55e-15 mass_rel=2.81e-15 paths=2156"
+    },
+    {
+      "id": "exh-n7-s201/hash/interval-reference",
+      "ok": true,
+      "detail": "pairs=21 max_rel=4.380e-15 max_abs=2.442e-15"
+    },
+    {
+      "id": "exh-n7-s201/hash/archive-query-budget",
+      "ok": true,
+      "detail": "quota=1376 max_bytes=295 archive=8252B pairs=21"
+    },
+    {
+      "id": "exh-n7-s201/two-sharding-agreement",
+      "ok": true,
+      "detail": "station and hash shardings produce identical evidence/answers"
+    },
+    {
+      "id": "exh-n10-s202/station/reconcile-invariant",
+      "ok": true,
+      "detail": "clean=33 dup=4 bad=5 conflict=2"
+    },
+    {
+      "id": "exh-n10-s202/station/evidence",
+      "ok": true,
+      "detail": "log_mass=-29.027228448412 ref=-29.027228448412 log_err=7.11e-15 mass_rel=6.32e-15 paths=11370"
+    },
+    {
+      "id": "exh-n10-s202/station/interval-reference",
+      "ok": true,
+      "detail": "pairs=29 max_rel=7.746e-15 max_abs=3.775e-15"
+    },
+    {
+      "id": "exh-n10-s202/station/archive-query-budget",
+      "ok": true,
+      "detail": "quota=1472 max_bytes=303 archive=9802B pairs=29"
+    },
+    {
+      "id": "exh-n10-s202/hash/reconcile-invariant",
+      "ok": true,
+      "detail": "clean=33 dup=4 bad=5 conflict=2"
+    },
+    {
+      "id": "exh-n10-s202/hash/evidence",
+      "ok": true,
+      "detail": "log_mass=-29.027228448412 ref=-29.027228448412 log_err=7.11e-15 mass_rel=6.32e-15 paths=11370"
+    },
+    {
+      "id": "exh-n10-s202/hash/interval-reference",
+      "ok": true,
+      "detail": "pairs=29 max_rel=7.746e-15 max_abs=3.775e-15"
+    },
+    {
+      "id": "exh-n10-s202/hash/archive-query-budget",
+      "ok": true,
+      "detail": "quota=1472 max_bytes=303 archive=9799B pairs=29"
+    },
+    {
+      "id": "exh-n10-s202/two-sharding-agreement",
+      "ok": true,
+      "detail": "station and hash shardings produce identical evidence/answers"
+    },
+    {
+      "id": "exh-n12-s303/station/reconcile-invariant",
+      "ok": true,
+      "detail": "clean=37 dup=4 bad=5 conflict=2"
+    },
+    {
+      "id": "exh-n12-s303/station/evidence",
+      "ok": true,
+      "detail": "log_mass=-27.667325277786 ref=-27.667325277786 log_err=7.11e-15 mass_rel=6.07e-15 paths=151501"
+    },
+    {
+      "id": "exh-n12-s303/station/interval-reference",
+      "ok": true,
+      "detail": "pairs=33 max_rel=7.668e-15 max_abs=4.441e-15"
+    },
+    {
+      "id": "exh-n12-s303/station/archive-query-budget",
+      "ok": true,
+      "detail": "quota=1472 max_bytes=303 archive=10519B pairs=33"
+    },
+    {
+      "id": "exh-n12-s303/hash/reconcile-invariant",
+      "ok": true,
+      "detail": "clean=37 dup=4 bad=5 conflict=2"
+    },
+    {
+      "id": "exh-n12-s303/hash/evidence",
+      "ok": true,
+      "detail": "log_mass=-27.667325277786 ref=-27.667325277786 log_err=7.11e-15 mass_rel=6.07e-15 paths=151501"
+    },
+    {
+      "id": "exh-n12-s303/hash/interval-reference",
+      "ok": true,
+      "detail": "pairs=33 max_rel=7.668e-15 max_abs=4.441e-15"
+    },
+    {
+      "id": "exh-n12-s303/hash/archive-query-budget",
+      "ok": true,
+      "detail": "quota=1472 max_bytes=303 archive=10516B pairs=33"
+    },
+    {
+      "id": "exh-n12-s303/two-sharding-agreement",
+      "ok": true,
+      "detail": "station and hash shardings produce identical evidence/answers"
+    },
+    {
+      "id": "precision/subnormal-preserved",
+      "ok": true,
+      "detail": "engine=1.25e-320 hex=0x0.00000000009e2p-1022 decimal=1.25e-320 ulp_distance=0.00"
+    },
+    {
+      "id": "precision/normal-vs-decimal-1e-9",
+      "ok": true,
+      "detail": "pairs=69 max_rel_err=1.610e-14"
+    },
+    {
+      "id": "support/no-boundary-reported-separately",
+      "ok": true,
+      "detail": "status=no_boundary_mass probability=None"
+    },
+    {
+      "id": "support/impossible-evidence-reported",
+      "ok": true,
+      "detail": "engine_supported=False pair_status=no_window_evidence archive_status=no_window_evidence evidence_bytes=129 query_bytes=186"
+    },
+    {
+      "id": "scale/n8",
+      "ok": true,
+      "detail": "archive=8564B (1070.5B/frame) query_max=303B quota=1472B pairs=24"
+    },
+    {
+      "id": "scale/n32",
+      "ok": true,
+      "detail": "archive=21224B (663.2B/frame) query_max=311B quota=1664B pairs=95"
+    },
+    {
+      "id": "scale/log-slope/8->32",
+      "ok": true,
+      "detail": "b 303 -> 311 allowed+592"
+    },
+    {
+      "id": "scale/n128",
+      "ok": true,
+      "detail": "archive=76676B (599.0B/frame) query_max=327B quota=1856B pairs=404"
+    },
+    {
+      "id": "scale/log-slope/32->128",
+      "ok": true,
+      "detail": "b 311 -> 327 allowed+592"
+    },
+    {
+      "id": "scale/n512",
+      "ok": true,
+      "detail": "archive=288570B (563.6B/frame) query_max=343B quota=2048B pairs=1583"
+    },
+    {
+      "id": "scale/log-slope/128->512",
+      "ok": true,
+      "detail": "b 327 -> 343 allowed+592"
+    },
+    {
+      "id": "scale/n2048",
+      "ok": true,
+      "detail": "archive=1157736B (565.3B/frame) query_max=359B quota=2240B pairs=6329"
+    },
+    {
+      "id": "scale/log-slope/512->2048",
+      "ok": true,
+      "detail": "b 343 -> 359 allowed+592"
+    },
+    {
+      "id": "scale/n8192",
+      "ok": true,
+      "detail": "archive=4699207B (573.6B/frame) query_max=375B quota=2432B pairs=25637"
+    },
+    {
+      "id": "scale/log-slope/2048->8192",
+      "ok": true,
+      "detail": "b 359 -> 375 allowed+592"
+    },
+    {
+      "id": "scale/n32768",
+      "ok": true,
+      "detail": "archive=19036083B (580.9B/frame) query_max=391B quota=2624B pairs=102177"
+    },
+    {
+      "id": "scale/log-slope/8192->32768",
+      "ok": true,
+      "detail": "b 375 -> 391 allowed+592"
+    },
+    {
+      "id": "scaling/archive-linear-and-log-quota",
+      "ok": true,
+      "detail": "points=7"
+    },
+    {
+      "id": "cli/fresh-process-query",
+      "ok": true,
+      "detail": "archive=10116B query_bytes=295 cap=1472 p=0.1893774904533157 status=ok"
+    }
+  ],
+  "windows": [
+    {
+      "window_id": "exh-n1-s101",
+      "scheme": "station",
+      "n": 1,
+      "seed": 101,
+      "raw": {
+        "duplicates": 7,
+        "same_frame": 3,
+        "bad_timestamp": 4,
+        "identity_conflicts": 2,
+        "unknown_content": 1
+      },
+      "reconciliation": {
+        "window": "exh-n1-s101",
+        "frames": 1,
+        "raw_count": 23,
+        "clean_count": 7,
+        "duplicate_count": 7,
+        "duplicate_groups": 4,
+        "bad_count": 5,
+        "conflict_count": 2,
+        "channels": {
+          "temp": 1,
+          "vibration": 1,
+          "current": 2,
+          "pressure": 3
+        },
+        "duplicates": [
+          {
+            "rid": "R-exh-n1-s101-current-f00000-0002",
+            "content": "nominal",
+            "canonical_station": "station-east",
+            "duplicate_stations": [
+              "station-north",
+              "station-south"
+            ],
+            "occurrences": 3
+          },
+          {
+            "rid": "R-exh-n1-s101-pressure-f00000-0003",
+            "content": "stable",
+            "canonical_station": "station-east",
+            "duplicate_stations": [
+              "station-south"
+            ],
+            "occurrences": 2
+          },
+          {
+            "rid": "R-exh-n1-s101-temp-f00000-0000",
+            "content": "warm",
+            "canonical_station": "station-east",
+            "duplicate_stations": [
+              "station-north",
+              "station-south"
+            ],
+            "occurrences": 3
+          },
+          {
+            "rid": "R-exh-n1-s101-vibration-f00000-0001",
+            "content": "low",
+            "canonical_station": "station-east",
+            "duplicate_stations": [
+              "station-north",
+              "station-south"
+            ],
+            "occurrences": 3
+          }
+        ],
+        "bad_timestamps": [
+          {
+            "receipt": {
+              "rid": "BAD-exh-n1-s101-002",
+              "window": "exh-n1-s101",
+              "channel": "current",
+              "station": "station-east",
+              "timestamp": "170000000000000000",
+              "content": "nominal"
+            },
+            "reason": "frame_out_of_range",
+            "detail": "converted frame 34000000000000000 outside [0,0]"
+          },
+          {
+            "receipt": {
+              "rid": "BAD-exh-n1-s101-003",
+              "window": "exh-n1-s101",
+              "channel": "pressure",
+              "station": "station-north",
+              "timestamp": "",
+              "content": "spike"
+            },
+            "reason": "bad_timestamp",
+            "detail": "empty_timestamp"
+          },
+          {
+            "receipt": {
+              "rid": "BAD-exh-n1-s101-000",
+              "window": "exh-n1-s101",
+              "channel": "temp",
+              "station": "station-north",
+              "timestamp": "not-a-timestamp",
+              "content": "warm"
+            },
+            "reason": "bad_timestamp",
+            "detail": "unparseable_timestamp"
+          },
+          {
+            "receipt": {
+              "rid": "BADCONTENT-exh-n1-s101",
+              "window": "exh-n1-s101",
+              "channel": "temp",
+              "station": "station-north",
+              "timestamp": 1700000000,
+              "content": "??unregistered??"
+            },
+            "reason": "unknown_content",
+            "detail": "content '??unregistered??' not registered for channel 'temp'"
+          },
+          {
+            "receipt": {
+              "rid": "BAD-exh-n1-s101-001",
+              "window": "exh-n1-s101",
+              "channel": "vibration",
+              "station": "station-south",
+              "timestamp": "nan",
+              "content": "low"
+            },
+            "reason": "bad_timestamp",
+            "detail": "non_finite_timestamp"
+          }
+        ],
+        "identity_conflicts": [
+          {
+            "rid": "CONF-exh-n1-s101-000",
+            "contents": [
+              "cool",
+              "hot"
+            ],
+            "stations": [
+              "station-north",
+              "station-south"
+            ],
+            "receipts": [
+              {
+                "rid": "CONF-exh-n1-s101-000",
+                "window": "exh-n1-s101",
+                "channel": "temp",
+                "station": "station-north",
+                "timestamp": 1700000000,
+                "content": "cool"
+              },
+              {
+                "rid": "CONF-exh-n1-s101-000",
+                "window": "exh-n1-s101",
+                "channel": "temp",
+                "station": "station-south",
+                "timestamp": 1700000000,
+                "content": "hot"
+              }
+            ]
+          },
+          {
+            "rid": "CONF-exh-n1-s101-001",
+            "contents": [
+              "high",
+              "low"
+            ],
+            "stations": [
+              "station-south",
+              "station-north"
+            ],
+            "receipts": [
+              {
+                "rid": "CONF-exh-n1-s101-001",
+                "window": "exh-n1-s101",
+                "channel": "vibration",
+                "station": "station-south",
+                "timestamp": 1700000000000,
+                "content": "high"
+              },
+              {
+                "rid": "CONF-exh-n1-s101-001",
+                "window": "exh-n1-s101",
+                "channel": "vibration",
+                "station": "station-north",
+                "timestamp": 1700000000000,
+                "content": "low"
+              }
+            ]
+          }
+        ],
+        "clean": [
+          {
+            "rid": "R-exh-n1-s101-temp-f00000-0000",
+            "window": "exh-n1-s101",
+            "channel": "temp",
+            "station": "station-east",
+            "frame": 0,
+            "content": "warm"
+          },
+          {
+            "rid": "R-exh-n1-s101-vibration-f00000-0001",
+            "window": "exh-n1-s101",
+            "channel": "vibration",
+            "station": "station-east",
+            "frame": 0,
+            "content": "low"
+          },
+          {
+            "rid": "R-exh-n1-s101-current-f00000-0002",
+            "window": "exh-n1-s101",
+            "channel": "current",
+            "station": "station-east",
+            "frame": 0,
+            "content": "nominal"
+          },
+          {
+            "rid": "R-exh-n1-s101-current-same-0005",
+            "window": "exh-n1-s101",
+            "channel": "current",
+            "station": "station-south",
+            "frame": 0,
+            "content": "off"
+          },
+          {
+            "rid": "R-exh-n1-s101-pressure-f00000-0003",
+            "window": "exh-n1-s101",
+            "channel": "pressure",
+            "station": "station-east",
+            "frame": 0,
+            "content": "stable"
+          },
+          {
+            "rid": "R-exh-n1-s101-pressure-same-0004",
+            "window": "exh-n1-s101",
+            "channel": "pressure",
+            "station": "station-north",
+            "frame": 0,
+            "content": "stable"
+          },
+          {
+            "rid": "R-exh-n1-s101-pressure-same-0006",
+            "window": "exh-n1-s101",
+            "channel": "pressure",
+            "station": "station-north",
+            "frame": 0,
+            "content": "drift"
+          }
+        ]
+      },
+      "evidence": {
+        "log_mass": -7.929434651909633,
+        "mass": 0.00035998987500000036,
+        "supported": true
+      },
+      "reference_evidence": {
+        "n": 1,
+        "path_count": 2,
+        "evidence_mass": 0.000359989875,
+        "log_evidence": -7.9294346519096335,
+        "interval_probability": {
+          "current#0": 0.0,
+          "pressure#0": 0.0,
+          "pressure#1": 0.0
+        }
+      },
+      "pair_count": 3,
+      "max_pair_rel_err": 0.0,
+      "max_pair_abs_err": 0.0,
+      "archive_bytes": 5042,
+      "query_max_bytes": 287,
+      "quota_bytes": 1184,
+      "case_ok": true
+    },
+    {
+      "window_id": "exh-n1-s101",
+      "scheme": "hash",
+      "n": 1,
+      "seed": 101,
+      "raw": {
+        "duplicates": 7,
+        "same_frame": 3,
+        "bad_timestamp": 4,
+        "identity_conflicts": 2,
+        "unknown_content": 1
+      },
+      "reconciliation": {
+        "window": "exh-n1-s101",
+        "frames": 1,
+        "raw_count": 23,
+        "clean_count": 7,
+        "duplicate_count": 7,
+        "duplicate_groups": 4,
+        "bad_count": 5,
+        "conflict_count": 2,
+        "channels": {
+          "temp": 1,
+          "vibration": 1,
+          "current": 2,
+          "pressure": 3
+        },
+        "duplicates": [
+          {
+            "rid": "R-exh-n1-s101-current-f00000-0002",
+            "content": "nominal",
+            "canonical_station": "station-east",
+            "duplicate_stations": [
+              "station-north",
+              "station-south"
+            ],
+            "occurrences": 3
+          },
+          {
+            "rid": "R-exh-n1-s101-pressure-f00000-0003",
+            "content": "stable",
+            "canonical_station": "station-east",
+            "duplicate_stations": [
+              "station-south"
+            ],
+            "occurrences": 2
+          },
+          {
+            "rid": "R-exh-n1-s101-temp-f00000-0000",
+            "content": "warm",
+            "canonical_station": "station-east",
+            "duplicate_stations": [
+              "station-north",
+              "station-south"
+            ],
+            "occurrences": 3
+          },
+          {
+            "rid": "R-exh-n1-s101-vibration-f00000-0001",
+            "content": "low",
+            "canonical_station": "station-east",
+            "duplicate_stations": [
+              "station-north",
+              "station-south"
+            ],
+            "occurrences": 3
+          }
+        ],
+        "bad_timestamps": [
+          {
+            "receipt": {
+              "rid": "BAD-exh-n1-s101-002",
+              "window": "exh-n1-s101",
+              "channel": "current",
+              "station": "station-east",
+              "timestamp": "170000000000000000",
+              "content": "nominal"
+            },
+            "reason": "frame_out_of_range",
+            "detail": "converted frame 34000000000000000 outside [0,0]"
+          },
+          {
+            "receipt": {
+              "rid": "BAD-exh-n1-s101-003",
+              "window": "exh-n1-s101",
+              "channel": "pressure",
+              "station": "station-north",
+              "timestamp": "",
+              "content": "spike"
+            },
+            "reason": "bad_timestamp",
+            "detail": "empty_timestamp"
+          },
+          {
+            "receipt": {
+              "rid": "BAD-exh-n1-s101-000",
+              "window": "exh-n1-s101",
+              "channel": "temp",
+              "station": "station-north",
+              "timestamp": "not-a-timestamp",
+              "content": "warm"
+            },
+            "reason": "bad_timestamp",
+            "detail": "unparseable_timestamp"
+          },
+          {
+            "receipt": {
+              "rid": "BADCONTENT-exh-n1-s101",
+              "window": "exh-n1-s101",
+              "channel": "temp",
+              "station": "station-north",
+              "timestamp": 1700000000,
+              "content": "??unregistered??"
+            },
+            "reason": "unknown_content",
+            "detail": "content '??unregistered??' not registered for channel 'temp'"
+          },
+          {
+            "receipt": {
+              "rid": "BAD-exh-n1-s101-001",
+              "window": "exh-n1-s101",
+              "channel": "vibration",
+              "station": "station-south",
+              "timestamp": "nan",
+              "content": "low"
+            },
+            "reason": "bad_timestamp",
+            "detail": "non_finite_timestamp"
+          }
+        ],
+        "identity_conflicts": [
+          {
+            "rid": "CONF-exh-n1-s101-000",
+            "contents": [
+              "cool",
+              "hot"
+            ],
+            "stations": [
+              "station-north",
+              "station-south"
+            ],
+            "receipts": [
+              {
+                "rid": "CONF-exh-n1-s101-000",
+                "window": "exh-n1-s101",
+                "channel": "temp",
+                "station": "station-north",
+                "timestamp": 1700000000,
+                "content": "cool"
+              },
+              {
+                "rid": "CONF-exh-n1-s101-000",
+                "window": "exh-n1-s101",
+                "channel": "temp",
+                "station": "station-south",
+                "timestamp": 1700000000,
+                "content": "hot"
+              }
+            ]
+          },
+          {
+            "rid": "CONF-exh-n1-s101-001",
+            "contents": [
+              "high",
+              "low"
+            ],
+            "stations": [
+              "station-south",
+              "station-north"
+            ],
+            "receipts": [
+              {
+                "rid": "CONF-exh-n1-s101-001",
+                "window": "exh-n1-s101",
+                "channel": "vibration",
+                "station": "station-south",
+                "timestamp": 1700000000000,
+                "content": "high"
+              },
+              {
+                "rid": "CONF-exh-n1-s101-001",
+                "window": "exh-n1-s101",
+                "channel": "vibration",
+                "station": "station-north",
+                "timestamp": 1700000000000,
+                "content": "low"
+              }
+            ]
+          }
+        ],
+        "clean": [
+          {
+            "rid": "R-exh-n1-s101-temp-f00000-0000",
+            "window": "exh-n1-s101",
+            "channel": "temp",
+            "station": "station-east",
+            "frame": 0,
+            "content": "warm"
+          },
+          {
+            "rid": "R-exh-n1-s101-vibration-f00000-0001",
+            "window": "exh-n1-s101",
+            "channel": "vibration",
+            "station": "station-east",
+            "frame": 0,
+            "content": "low"
+          },
+          {
+            "rid": "R-exh-n1-s101-current-f00000-0002",
+            "window": "exh-n1-s101",
+            "channel": "current",
+            "station": "station-east",
+            "frame": 0,
+            "content": "nominal"
+          },
+          {
+            "rid": "R-exh-n1-s101-current-same-0005",
+            "window": "exh-n1-s101",
+            "channel": "current",
+            "station": "station-south",
+            "frame": 0,
+            "content": "off"
+          },
+          {
+            "rid": "R-exh-n1-s101-pressure-f00000-0003",
+            "window": "exh-n1-s101",
+            "channel": "pressure",
+            "station": "station-east",
+            "frame": 0,
+            "content": "stable"
+          },
+          {
+            "rid": "R-exh-n1-s101-pressure-same-0004",
+            "window": "exh-n1-s101",
+            "channel": "pressure",
+            "station": "station-north",
+            "frame": 0,
+            "content": "stable"
+          },
+          {
+            "rid": "R-exh-n1-s101-pressure-same-0006",
+            "window": "exh-n1-s101",
+            "channel": "pressure",
+            "station": "station-north",
+            "frame": 0,
+            "content": "drift"
+          }
+        ]
+      },
+      "evidence": {
+        "log_mass": -7.929434651909633,
+        "mass": 0.00035998987500000036,
+        "supported": true
+      },
+      "reference_evidence": {
+        "n": 1,
+        "path_count": 2,
+        "evidence_mass": 0.000359989875,
+        "log_evidence": -7.9294346519096335,
+        "interval_probability": {
+          "current#0": 0.0,
+          "pressure#0": 0.0,
+          "pressure#1": 0.0
+        }
+      },
+      "pair_count": 3,
+      "max_pair_rel_err": 0.0,
+      "max_pair_abs_err": 0.0,
+      "archive_bytes": 5039,
+      "query_max_bytes": 287,
+      "quota_bytes": 1184,
+      "case_ok": true
+    },
+    {
+      "window_id": "exh-n2-s102",
+      "scheme": "station",
+      "n": 2,
+      "seed": 102,
+      "raw": {
+        "duplicates": 5,
+        "same_frame": 3,
+        "bad_timestamp": 4,
+        "identity_conflicts": 2,
+        "unknown_content": 1
+      },
+      "reconciliation": {
+        "window": "exh-n2-s102",
+        "frames": 2,
+        "raw_count": 23,
+        "clean_count": 9,
+        "duplicate_count": 5,
+        "duplicate_groups": 4,
+        "bad_count": 5,
+        "conflict_count": 2,
+        "channels": {
+          "temp": 2,
+          "vibration": 5,
+          "current": 1,
+          "pressure": 1
+        },
+        "duplicates": [
+          {
+            "rid": "R-exh-n2-s102-pressure-f00000-0005",
+            "content": "stable",
+            "canonical_station": "station-north",
+            "duplicate_stations": [
+              "station-south"
+            ],
+            "occurrences": 2
+          },
+          {
+            "rid": "R-exh-n2-s102-temp-f00001-0001",
+            "content": "cool",
+            "canonical_station": "station-east",
+            "duplicate_stations": [
+              "station-east",
+              "station-south"
+            ],
+            "occurrences": 3
+          },
+          {
+            "rid": "R-exh-n2-s102-vibration-f00000-0002",
+            "content": "low",
+            "canonical_station": "station-east",
+            "duplicate_stations": [
+              "station-north"
+            ],
+            "occurrences": 2
+          },
+          {
+            "rid": "R-exh-n2-s102-vibration-f00001-0003",
+            "content": "low",
+            "canonical_station": "station-east",
+            "duplicate_stations": [
+              "station-north"
+            ],
+            "occurrences": 2
+          }
+        ],
+        "bad_timestamps": [
+          {
+            "receipt": {
+              "rid": "BAD-exh-n2-s102-002",
+              "window": "exh-n2-s102",
+              "channel": "current",
+              "station": "station-east",
+              "timestamp": "170000000000000000",
+              "content": "off"
+            },
+            "reason": "frame_out_of_range",
+            "detail": "converted frame 34000000000000000 outside [0,1]"
+          },
+          {
+            "receipt": {
+              "rid": "BAD-exh-n2-s102-003",
+              "window": "exh-n2-s102",
+              "channel": "pressure",
+              "station": "station-north",
+              "timestamp": "",
+              "content": "spike"
+            },
+            "reason": "bad_timestamp",
+            "detail": "empty_timestamp"
+          },
+          {
+            "receipt": {
+              "rid": "BAD-exh-n2-s102-000",
+              "window": "exh-n2-s102",
+              "channel": "temp",
+              "station": "station-north",
+              "timestamp": "not-a-timestamp",
+              "content": "warm"
+            },
+            "reason": "bad_timestamp",
+            "detail": "unparseable_timestamp"
+          },
+          {
+            "receipt": {
+              "rid": "BADCONTENT-exh-n2-s102",
+              "window": "exh-n2-s102",
+              "channel": "temp",
+              "station": "station-north",
+              "timestamp": 1700000000,
+              "content": "??unregistered??"
+            },
+            "reason": "unknown_content",
+            "detail": "content '??unregistered??' not registered for channel 'temp'"
+          },
+          {
+            "receipt": {
+              "rid": "BAD-exh-n2-s102-001",
+              "window": "exh-n2-s102",
+              "channel": "vibration",
+              "station": "station-south",
+              "timestamp": "nan",
+              "content": "low"
+            },
+            "reason": "bad_timestamp",
+            "detail": "non_finite_timestamp"
+          }
+        ],
+        "identity_conflicts": [
+          {
+            "rid": "CONF-exh-n2-s102-000",
+            "contents": [
+              "cool",
+              "hot"
+            ],
+            "stations": [
+              "station-north",
+              "station-south"
+            ],
+            "receipts": [
+              {
+                "rid": "CONF-exh-n2-s102-000",
+                "window": "exh-n2-s102",
+                "channel": "temp",
+                "station": "station-north",
+                "timestamp": 1700000000,
+                "content": "cool"
+              },
+              {
+                "rid": "CONF-exh-n2-s102-000",
+                "window": "exh-n2-s102",
+                "channel": "temp",
+                "station": "station-south",
+                "timestamp": 1700000000,
+                "content": "hot"
+              }
+            ]
+          },
+          {
+            "rid": "CONF-exh-n2-s102-001",
+            "contents": [
+              "high",
+              "low"
+            ],
+            "stations": [
+              "station-south",
+              "station-north"
+            ],
+            "receipts": [
+              {
+                "rid": "CONF-exh-n2-s102-001",
+                "window": "exh-n2-s102",
+                "channel": "vibration",
+                "station": "station-south",
+                "timestamp": 1700000001000,
+                "content": "high"
+              },
+              {
+                "rid": "CONF-exh-n2-s102-001",
+                "window": "exh-n2-s102",
+                "channel": "vibration",
+                "station": "station-north",
+                "timestamp": 1700000001000,
+                "content": "low"
+              }
+            ]
+          }
+        ],
+        "clean": [
+          {
+            "rid": "R-exh-n2-s102-temp-f00000-0000",
+            "window": "exh-n2-s102",
+            "channel": "temp",
+            "station": "station-east",
+            "frame": 0,
+            "content": "cool"
+          },
+          {
+            "rid": "R-exh-n2-s102-temp-f00001-0001",
+            "window": "exh-n2-s102",
+            "channel": "temp",
+            "station": "station-east",
+            "frame": 1,
+            "content": "cool"
+          },
+          {
+            "rid": "R-exh-n2-s102-vibration-f00000-0002",
+            "window": "exh-n2-s102",
+            "channel": "vibration",
+            "station": "station-east",
+            "frame": 0,
+            "content": "low"
+          },
+          {
+            "rid": "R-exh-n2-s102-vibration-f00001-0003",
+            "window": "exh-n2-s102",
+            "channel": "vibration",
+            "station": "station-east",
+            "frame": 1,
+            "content": "low"
+          },
+          {
+            "rid": "R-exh-n2-s102-vibration-same-0006",
+            "window": "exh-n2-s102",
+            "channel": "vibration",
+            "station": "station-east",
+            "frame": 1,
+            "content": "low"
+          },
+          {
+            "rid": "R-exh-n2-s102-vibration-same-0007",
+            "window": "exh-n2-s102",
+            "channel": "vibration",
+            "station": "station-south",
+            "frame": 1,
+            "content": "low"
+          },
+          {
+            "rid": "R-exh-n2-s102-vibration-same-0008",
+            "window": "exh-n2-s102",
+            "channel": "vibration",
+            "station": "station-north",
+            "frame": 1,
+            "content": "low"
+          },
+          {
+            "rid": "R-exh-n2-s102-current-f00000-0004",
+            "window": "exh-n2-s102",
+            "channel": "current",
+            "station": "station-east",
+            "frame": 0,
+            "content": "off"
+          },
+          {
+            "rid": "R-exh-n2-s102-pressure-f00000-0005",
+            "window": "exh-n2-s102",
+            "channel": "pressure",
+            "station": "station-north",
+            "frame": 0,
+            "content": "stable"
+          }
+        ]
+      },
+      "evidence": {
+        "log_mass": -3.2125590840679044,
+        "mass": 0.040253469339259676,
+        "supported": true
+      },
+      "reference_evidence": {
+        "n": 2,
+        "path_count": 6,
+        "evidence_mass": 0.040253469339259704,
+        "log_evidence": -3.2125590840679035,
+        "interval_probability": {
+          "temp#0": 1.2992906717667747e-05,
+          "vibration#0": 1.2992906717667747e-05,
+          "vibration#1": 0.0,
+          "vibration#2": 0.0,
+          "vibration#3": 0.0
+        }
+      },
+      "pair_count": 5,
+      "max_pair_rel_err": 9.12687323879196e-16,
+      "max_pair_abs_err": 1.1858461261560205e-20,
+      "archive_bytes": 5366,
+      "query_max_bytes": 295,
+      "quota_bytes": 1280,
+      "case_ok": true
+    },
+    {
+      "window_id": "exh-n2-s102",
+      "scheme": "hash",
+      "n": 2,
+      "seed": 102,
+      "raw": {
+        "duplicates": 5,
+        "same_frame": 3,
+        "bad_timestamp": 4,
+        "identity_conflicts": 2,
+        "unknown_content": 1
+      },
+      "reconciliation": {
+        "window": "exh-n2-s102",
+        "frames": 2,
+        "raw_count": 23,
+        "clean_count": 9,
+        "duplicate_count": 5,
+        "duplicate_groups": 4,
+        "bad_count": 5,
+        "conflict_count": 2,
+        "channels": {
+          "temp": 2,
+          "vibration": 5,
+          "current": 1,
+          "pressure": 1
+        },
+        "duplicates": [
+          {
+            "rid": "R-exh-n2-s102-pressure-f00000-0005",
+            "content": "stable",
+            "canonical_station": "station-north",
+            "duplicate_stations": [
+              "station-south"
+            ],
+            "occurrences": 2
+          },
+          {
+            "rid": "R-exh-n2-s102-temp-f00001-0001",
+            "content": "cool",
+            "canonical_station": "station-east",
+            "duplicate_stations": [
+              "station-east",
+              "station-south"
+            ],
+            "occurrences": 3
+          },
+          {
+            "rid": "R-exh-n2-s102-vibration-f00000-0002",
+            "content": "low",
+            "canonical_station": "station-east",
+            "duplicate_stations": [
+              "station-north"
+            ],
+            "occurrences": 2
+          },
+          {
+            "rid": "R-exh-n2-s102-vibration-f00001-0003",
+            "content": "low",
+            "canonical_station": "station-east",
+            "duplicate_stations": [
+              "station-north"
+            ],
+            "occurrences": 2
+          }
+        ],
+        "bad_timestamps": [
+          {
+            "receipt": {
+              "rid": "BAD-exh-n2-s102-002",
+              "window": "exh-n2-s102",
+              "channel": "current",
+              "station": "station-east",
+              "timestamp": "170000000000000000",
+              "content": "off"
+            },
+            "reason": "frame_out_of_range",
+            "detail": "converted frame 34000000000000000 outside [0,1]"
+          },
+          {
+            "receipt": {
+              "rid": "BAD-exh-n2-s102-003",
+              "window": "exh-n2-s102",
+              "channel": "pressure",
+              "station": "station-north",
+              "timestamp": "",
+              "content": "spike"
+            },
+            "reason": "bad_timestamp",
+            "detail": "empty_timestamp"
+          },
+          {
+            "receipt": {
+              "rid": "BAD-exh-n2-s102-000",
+              "window": "exh-n2-s102",
+              "channel": "temp",
+              "station": "station-north",
+              "timestamp": "not-a-timestamp",
+              "content": "warm"
+            },
+            "reason": "bad_timestamp",
+            "detail": "unparseable_timestamp"
+          },
+          {
+            "receipt": {
+              "rid": "BADCONTENT-exh-n2-s102",
+              "window": "exh-n2-s102",
+              "channel": "temp",
+              "station": "station-north",
+              "timestamp": 1700000000,
+              "content": "??unregistered??"
+            },
+            "reason": "unknown_content",
+            "detail": "content '??unregistered??' not registered for channel 'temp'"
+          },
+          {
+            "receipt": {
+              "rid": "BAD-exh-n2-s102-001",
+              "window": "exh-n2-s102",
+              "channel": "vibration",
+              "station": "station-south",
+              "timestamp": "nan",
+              "content": "low"
+            },
+            "reason": "bad_timestamp",
+            "detail": "non_finite_timestamp"
+          }
+        ],
+        "identity_conflicts": [
+          {
+            "rid": "CONF-exh-n2-s102-000",
+            "contents": [
+              "cool",
+              "hot"
+            ],
+            "stations": [
+              "station-north",
+              "station-south"
+            ],
+            "receipts": [
+              {
+                "rid": "CONF-exh-n2-s102-000",
+                "window": "exh-n2-s102",
+                "channel": "temp",
+                "station": "station-north",
+                "timestamp": 1700000000,
+                "content": "cool"
+              },
+              {
+                "rid": "CONF-exh-n2-s102-000",
+                "window": "exh-n2-s102",
+                "channel": "temp",
+                "station": "station-south",
+                "timestamp": 1700000000,
+                "content": "hot"
+              }
+            ]
+          },
+          {
+            "rid": "CONF-exh-n2-s102-001",
+            "contents": [
+              "high",
+              "low"
+            ],
+            "stations": [
+              "station-south",
+              "station-north"
+            ],
+            "receipts": [
+              {
+                "rid": "CONF-exh-n2-s102-001",
+                "window": "exh-n2-s102",
+                "channel": "vibration",
+                "station": "station-south",
+                "timestamp": 1700000001000,
+                "content": "high"
+              },
+              {
+                "rid": "CONF-exh-n2-s102-001",
+                "window": "exh-n2-s102",
+                "channel": "vibration",
+                "station": "station-north",
+                "timestamp": 1700000001000,
+                "content": "low"
+              }
+            ]
+          }
+        ],
+        "clean": [
+          {
+            "rid": "R-exh-n2-s102-temp-f00000-0000",
+            "window": "exh-n2-s102",
+            "channel": "temp",
+            "station": "station-east",
+            "frame": 0,
+            "content": "cool"
+          },
+          {
+            "rid": "R-exh-n2-s102-temp-f00001-0001",
+            "window": "exh-n2-s102",
+            "channel": "temp",
+            "station": "station-east",
+            "frame": 1,
+            "content": "cool"
+          },
+          {
+            "rid": "R-exh-n2-s102-vibration-f00000-0002",
+            "window": "exh-n2-s102",
+            "channel": "vibration",
+            "station": "station-east",
+            "frame": 0,
+            "content": "low"
+          },
+          {
+            "rid": "R-exh-n2-s102-vibration-f00001-0003",
+            "window": "exh-n2-s102",
+            "channel": "vibration",
+            "station": "station-east",
+            "frame": 1,
+            "content": "low"
+          },
+          {
+            "rid": "R-exh-n2-s102-vibration-same-0006",
+            "window": "exh-n2-s102",
+            "channel": "vibration",
+            "station": "station-east",
+            "frame": 1,
+            "content": "low"
+          },
+          {
+            "rid": "R-exh-n2-s102-vibration-same-0007",
+            "window": "exh-n2-s102",
+            "channel": "vibration",
+            "station": "station-south",
+            "frame": 1,
+            "content": "low"
+          },
+          {
+            "rid": "R-exh-n2-s102-vibration-same-0008",
+            "window": "exh-n2-s102",
+            "channel": "vibration",
+            "station": "station-north",
+            "frame": 1,
+            "content": "low"
+          },
+          {
+            "rid": "R-exh-n2-s102-current-f00000-0004",
+            "window": "exh-n2-s102",
+            "channel": "current",
+            "station": "station-east",
+            "frame": 0,
+            "content": "off"
+          },
+          {
+            "rid": "R-exh-n2-s102-pressure-f00000-0005",
+            "window": "exh-n2-s102",
+            "channel": "pressure",
+            "station": "station-north",
+            "frame": 0,
+            "content": "stable"
+          }
+        ]
+      },
+      "evidence": {
+        "log_mass": -3.2125590840679044,
+        "mass": 0.040253469339259676,
+        "supported": true
+      },
+      "reference_evidence": {
+        "n": 2,
+        "path_count": 6,
+        "evidence_mass": 0.040253469339259704,
+        "log_evidence": -3.2125590840679035,
+        "interval_probability": {
+          "temp#0": 1.2992906717667747e-05,
+          "vibration#0": 1.2992906717667747e-05,
+          "vibration#1": 0.0,
+          "vibration#2": 0.0,
+          "vibration#3": 0.0
+        }
+      },
+      "pair_count": 5,
+      "max_pair_rel_err": 9.12687323879196e-16,
+      "max_pair_abs_err": 1.1858461261560205e-20,
+      "archive_bytes": 5363,
+      "query_max_bytes": 295,
+      "quota_bytes": 1280,
+      "case_ok": true
+    },
+    {
+      "window_id": "exh-n3-s103",
+      "scheme": "station",
+      "n": 3,
+      "seed": 103,
+      "raw": {
+        "duplicates": 5,
+        "same_frame": 3,
+        "bad_timestamp": 4,
+        "identity_conflicts": 2,
+        "unknown_content": 1
+      },
+      "reconciliation": {
+        "window": "exh-n3-s103",
+        "frames": 3,
+        "raw_count": 27,
+        "clean_count": 13,
+        "duplicate_count": 5,
+        "duplicate_groups": 4,
+        "bad_count": 5,
+        "conflict_count": 2,
+        "channels": {
+          "temp": 4,
+          "vibration": 3,
+          "current": 3,
+          "pressure": 3
+        },
+        "duplicates": [
+          {
+            "rid": "R-exh-n3-s103-current-f00000-0004",
+            "content": "over",
+            "canonical_station": "station-east",
+            "duplicate_stations": [
+              "station-north"
+            ],
+            "occurrences": 2
+          },
+          {
+            "rid": "R-exh-n3-s103-current-f00001-0005",
+            "content": "nominal",
+            "canonical_station": "station-north",
+            "duplicate_stations": [
+              "station-south"
+            ],
+            "occurrences": 2
+          },
+          {
+            "rid": "R-exh-n3-s103-temp-f00002-0001",
+            "content": "hot",
+            "canonical_station": "station-east",
+            "duplicate_stations": [
+              "station-south"
+            ],
+            "occurrences": 3
+          },
+          {
+            "rid": "R-exh-n3-s103-vibration-f00002-0003",
+            "content": "mid",
+            "canonical_station": "station-east",
+            "duplicate_stations": [
+              "station-north"
+            ],
+            "occurrences": 2
+          }
+        ],
+        "bad_timestamps": [
+          {
+            "receipt": {
+              "rid": "BAD-exh-n3-s103-002",
+              "window": "exh-n3-s103",
+              "channel": "current",
+              "station": "station-east",
+              "timestamp": "170000000000000000",
+              "content": "over"
+            },
+            "reason": "frame_out_of_range",
+            "detail": "converted frame 34000000000000000 outside [0,2]"
+          },
+          {
+            "receipt": {
+              "rid": "BAD-exh-n3-s103-003",
+              "window": "exh-n3-s103",
+              "channel": "pressure",
+              "station": "station-north",
+              "timestamp": "",
+              "content": "stable"
+            },
+            "reason": "bad_timestamp",
+            "detail": "empty_timestamp"
+          },
+          {
+            "receipt": {
+              "rid": "BAD-exh-n3-s103-000",
+              "window": "exh-n3-s103",
+              "channel": "temp",
+              "station": "station-north",
+              "timestamp": "not-a-timestamp",
+              "content": "cool"
+            },
+            "reason": "bad_timestamp",
+            "detail": "unparseable_timestamp"
+          },
+          {
+            "receipt": {
+              "rid": "BADCONTENT-exh-n3-s103",
+              "window": "exh-n3-s103",
+              "channel": "temp",
+              "station": "station-north",
+              "timestamp": 1700000000,
+              "content": "??unregistered??"
+            },
+            "reason": "unknown_content",
+            "detail": "content '??unregistered??' not registered for channel 'temp'"
+          },
+          {
+            "receipt": {
+              "rid": "BAD-exh-n3-s103-001",
+              "window": "exh-n3-s103",
+              "channel": "vibration",
+              "station": "station-south",
+              "timestamp": "nan",
+              "content": "high"
+            },
+            "reason": "bad_timestamp",
+            "detail": "non_finite_timestamp"
+          }
+        ],
+        "identity_conflicts": [
+          {
+            "rid": "CONF-exh-n3-s103-000",
+            "contents": [
+              "cool",
+              "hot"
+            ],
+            "stations": [
+              "station-north",
+              "station-south"
+            ],
+            "receipts": [
+              {
+                "rid": "CONF-exh-n3-s103-000",
+                "window": "exh-n3-s103",
+                "channel": "temp",
+                "station": "station-north",
+                "timestamp": 1700000001,
+                "content": "cool"
+              },
+              {
+                "rid": "CONF-exh-n3-s103-000",
+                "window": "exh-n3-s103",
+                "channel": "temp",
+                "station": "station-south",
+                "timestamp": 1700000001,
+                "content": "hot"
+              }
+            ]
+          },
+          {
+            "rid": "CONF-exh-n3-s103-001",
+            "contents": [
+              "high",
+              "low"
+            ],
+            "stations": [
+              "station-south",
+              "station-north"
+            ],
+            "receipts": [
+              {
+                "rid": "CONF-exh-n3-s103-001",
+                "window": "exh-n3-s103",
+                "channel": "vibration",
+                "station": "station-south",
+                "timestamp": 1700000001000,
+                "content": "high"
+              },
+              {
+                "rid": "CONF-exh-n3-s103-001",
+                "window": "exh-n3-s103",
+                "channel": "vibration",
+                "station": "station-north",
+                "timestamp": 1700000001000,
+                "content": "low"
+              }
+            ]
+          }
+        ],
+        "clean": [
+          {
+            "rid": "R-exh-n3-s103-temp-f00000-0000",
+            "window": "exh-n3-s103",
+            "channel": "temp",
+            "station": "station-east",
+            "frame": 0,
+            "content": "hot"
+          },
+          {
+            "rid": "R-exh-n3-s103-temp-same-0010",
+            "window": "exh-n3-s103",
+            "channel": "temp",
+            "station": "station-north",
+            "frame": 0,
+            "content": "hot"
+          },
+          {
+            "rid": "R-exh-n3-s103-temp-f00002-0001",
+            "window": "exh-n3-s103",
+            "channel": "temp",
+            "station": "station-east",
+            "frame": 2,
+            "content": "hot"
+          },
+          {
+            "rid": "R-exh-n3-s103-temp-same-0012",
+            "window": "exh-n3-s103",
+            "channel": "temp",
+            "station": "station-south",
+            "frame": 2,
+            "content": "hot"
+          },
+          {
+            "rid": "R-exh-n3-s103-vibration-f00000-0002",
+            "window": "exh-n3-s103",
+            "channel": "vibration",
+            "station": "station-south",
+            "frame": 0,
+            "content": "high"
+          },
+          {
+            "rid": "R-exh-n3-s103-vibration-same-0011",
+            "window": "exh-n3-s103",
+            "channel": "vibration",
+            "station": "station-south",
+            "frame": 0,
+            "content": "high"
+          },
+          {
+            "rid": "R-exh-n3-s103-vibration-f00002-0003",
+            "window": "exh-n3-s103",
+            "channel": "vibration",
+            "station": "station-east",
+            "frame": 2,
+            "content": "mid"
+          },
+          {
+            "rid": "R-exh-n3-s103-current-f00000-0004",
+            "window": "exh-n3-s103",
+            "channel": "current",
+            "station": "station-east",
+            "frame": 0,
+            "content": "over"
+          },
+          {
+            "rid": "R-exh-n3-s103-current-f00001-0005",
+            "window": "exh-n3-s103",
+            "channel": "current",
+            "station": "station-north",
+            "frame": 1,
+            "content": "nominal"
+          },
+          {
+            "rid": "R-exh-n3-s103-current-f00002-0006",
+            "window": "exh-n3-s103",
+            "channel": "current",
+            "station": "station-east",
+            "frame": 2,
+            "content": "over"
+          },
+          {
+            "rid": "R-exh-n3-s103-pressure-f00000-0007",
+            "window": "exh-n3-s103",
+            "channel": "pressure",
+            "station": "station-east",
+            "frame": 0,
+            "content": "spike"
+          },
+          {
+            "rid": "R-exh-n3-s103-pressure-f00001-0008",
+            "window": "exh-n3-s103",
+            "channel": "pressure",
+            "station": "station-east",
+            "frame": 1,
+            "content": "drift"
+          },
+          {
+            "rid": "R-exh-n3-s103-pressure-f00002-0009",
+            "window": "exh-n3-s103",
+            "channel": "pressure",
+            "station": "station-north",
+            "frame": 2,
+            "content": "spike"
+          }
+        ]
+      },
+      "evidence": {
+        "log_mass": -11.19844549349263,
+        "mass": 1.3695469222794834e-05,
+        "supported": true
+      },
+      "reference_evidence": {
+        "n": 3,
+        "path_count": 12,
+        "evidence_mass": 1.3695469222794847e-05,
+        "log_evidence": -11.198445493492628,
+        "interval_probability": {
+          "temp#0": 0.0,
+          "temp#1": 0.10833953110020196,
+          "temp#2": 0.0,
+          "vibration#0": 0.0,
+          "vibration#1": 0.10833953110020196,
+          "current#0": 0.1062901529399207,
+          "current#1": 0.10361722945811176,
+          "pressure#0": 0.1062901529399207,
+          "pressure#1": 0.10361722945811176
+        }
+      },
+      "pair_count": 9,
+      "max_pair_rel_err": 1.4362164477479482e-15,
+      "max_pair_abs_err": 1.5265566588595902e-16,
+      "archive_bytes": 6053,
+      "query_max_bytes": 287,
+      "quota_bytes": 1280,
+      "case_ok": true
+    },
+    {
+      "window_id": "exh-n3-s103",
+      "scheme": "hash",
+      "n": 3,
+      "seed": 103,
+      "raw": {
+        "duplicates": 5,
+        "same_frame": 3,
+        "bad_timestamp": 4,
+        "identity_conflicts": 2,
+        "unknown_content": 1
+      },
+      "reconciliation": {
+        "window": "exh-n3-s103",
+        "frames": 3,
+        "raw_count": 27,
+        "clean_count": 13,
+        "duplicate_count": 5,
+        "duplicate_groups": 4,
+        "bad_count": 5,
+        "conflict_count": 2,
+        "channels": {
+          "temp": 4,
+          "vibration": 3,
+          "current": 3,
+          "pressure": 3
+        },
+        "duplicates": [
+          {
+            "rid": "R-exh-n3-s103-current-f00000-0004",
+            "content": "over",
+            "canonical_station": "station-east",
+            "duplicate_stations": [
+              "station-north"
+            ],
+            "occurrences": 2
+          },
+          {
+            "rid": "R-exh-n3-s103-current-f00001-0005",
+            "content": "nominal",
+            "canonical_station": "station-north",
+            "duplicate_stations": [
+              "station-south"
+            ],
+            "occurrences": 2
+          },
+          {
+            "rid": "R-exh-n3-s103-temp-f00002-0001",
+            "content": "hot",
+            "canonical_station": "station-east",
+            "duplicate_stations": [
+              "station-south"
+            ],
+            "occurrences": 3
+          },
+          {
+            "rid": "R-exh-n3-s103-vibration-f00002-0003",
+            "content": "mid",
+            "canonical_station": "station-east",
+            "duplicate_stations": [
+              "station-north"
+            ],
+            "occurrences": 2
+          }
+        ],
+        "bad_timestamps": [
+          {
+            "receipt": {
+              "rid": "BAD-exh-n3-s103-002",
+              "window": "exh-n3-s103",
+              "channel": "current",
+              "station": "station-east",
+              "timestamp": "170000000000000000",
+              "content": "over"
+            },
+            "reason": "frame_out_of_range",
+            "detail": "converted frame 34000000000000000 outside [0,2]"
+          },
+          {
+            "receipt": {
+              "rid": "BAD-exh-n3-s103-003",
+              "window": "exh-n3-s103",
+              "channel": "pressure",
+              "station": "station-north",
+              "timestamp": "",
+              "content": "stable"
+            },
+            "reason": "bad_timestamp",
+            "detail": "empty_timestamp"
+          },
+          {
+            "receipt": {
+              "rid": "BAD-exh-n3-s103-000",
+              "window": "exh-n3-s103",
+              "channel": "temp",
+              "station": "station-north",
+              "timestamp": "not-a-timestamp",
+              "content": "cool"
+            },
+            "reason": "bad_timestamp",
+            "detail": "unparseable_timestamp"
+          },
+          {
+            "receipt": {
+              "rid": "BADCONTENT-exh-n3-s103",
+              "window": "exh-n3-s103",
+              "channel": "temp",
+              "station": "station-north",
+              "timestamp": 1700000000,
+              "content": "??unregistered??"
+            },
+            "reason": "unknown_content",
+            "detail": "content '??unregistered??' not registered for channel 'temp'"
+          },
+          {
+            "receipt": {
+              "rid": "BAD-exh-n3-s103-001",
+              "window": "exh-n3-s103",
+              "channel": "vibration",
+              "station": "station-south",
+              "timestamp": "nan",
+              "content": "high"
+            },
+            "reason": "bad_timestamp",
+            "detail": "non_finite_timestamp"
+          }
+        ],
+        "identity_conflicts": [
+          {
+            "rid": "CONF-exh-n3-s103-000",
+            "contents": [
+              "cool",
+              "hot"
+            ],
+            "stations": [
+              "station-north",
+              "station-south"
+            ],
+            "receipts": [
+              {
+                "rid": "CONF-exh-n3-s103-000",
+                "window": "exh-n3-s103",
+                "channel": "temp",
+                "station": "station-north",
+                "timestamp": 1700000001,
+                "content": "cool"
+              },
+              {
+                "rid": "CONF-exh-n3-s103-000",
+                "window": "exh-n3-s103",
+                "channel": "temp",
+                "station": "station-south",
+                "timestamp": 1700000001,
+                "content": "hot"
+              }
+            ]
+          },
+          {
+            "rid": "CONF-exh-n3-s103-001",
+            "contents": [
+              "high",
+              "low"
+            ],
+            "stations": [
+              "station-south",
+              "station-north"
+            ],
+            "receipts": [
+              {
+                "rid": "CONF-exh-n3-s103-001",
+                "window": "exh-n3-s103",
+                "channel": "vibration",
+                "station": "station-south",
+                "timestamp": 1700000001000,
+                "content": "high"
+              },
+              {
+                "rid": "CONF-exh-n3-s103-001",
+                "window": "exh-n3-s103",
+                "channel": "vibration",
+                "station": "station-north",
+                "timestamp": 1700000001000,
+                "content": "low"
+              }
+            ]
+          }
+        ],
+        "clean": [
+          {
+            "rid": "R-exh-n3-s103-temp-f00000-0000",
+            "window": "exh-n3-s103",
+            "channel": "temp",
+            "station": "station-east",
+            "frame": 0,
+            "content": "hot"
+          },
+          {
+            "rid": "R-exh-n3-s103-temp-same-0010",
+            "window": "exh-n3-s103",
+            "channel": "temp",
+            "station": "station-north",
+            "frame": 0,
+            "content": "hot"
+          },
+          {
+            "rid": "R-exh-n3-s103-temp-f00002-0001",
+            "window": "exh-n3-s103",
+            "channel": "temp",
+            "station": "station-east",
+            "frame": 2,
+            "content": "hot"
+          },
+          {
+            "rid": "R-exh-n3-s103-temp-same-0012",
+            "window": "exh-n3-s103",
+            "channel": "temp",
+            "station": "station-south",
+            "frame": 2,
+            "content": "hot"
+          },
+          {
+            "rid": "R-exh-n3-s103-vibration-f00000-0002",
+            "window": "exh-n3-s103",
+            "channel": "vibration",
+            "station": "station-south",
+            "frame": 0,
+            "content": "high"
+          },
+          {
+            "rid": "R-exh-n3-s103-vibration-same-0011",
+            "window": "exh-n3-s103",
+            "channel": "vibration",
+            "station": "station-south",
+            "frame": 0,
+            "content": "high"
+          },
+          {
+            "rid": "R-exh-n3-s103-vibration-f00002-0003",
+            "window": "exh-n3-s103",
+            "channel": "vibration",
+            "station": "station-east",
+            "frame": 2,
+            "content": "mid"
+          },
+          {
+            "rid": "R-exh-n3-s103-current-f00000-0004",
+            "window": "exh-n3-s103",
+            "channel": "current",
+            "station": "station-east",
+            "frame": 0,
+            "content": "over"
+          },
+          {
+            "rid": "R-exh-n3-s103-current-f00001-0005",
+            "window": "exh-n3-s103",
+            "channel": "current",
+            "station": "station-north",
+            "frame": 1,
+            "content": "nominal"
+          },
+          {
+            "rid": "R-exh-n3-s103-current-f00002-0006",
+            "window": "exh-n3-s103",
+            "channel": "current",
+            "station": "station-east",
+            "frame": 2,
+            "content": "over"
+          },
+          {
+            "rid": "R-exh-n3-s103-pressure-f00000-0007",
+            "window": "exh-n3-s103",
+            "channel": "pressure",
+            "station": "station-east",
+            "frame": 0,
+            "content": "spike"
+          },
+          {
+            "rid": "R-exh-n3-s103-pressure-f00001-0008",
+            "window": "exh-n3-s103",
+            "channel": "pressure",
+            "station": "station-east",
+            "frame": 1,
+            "content": "drift"
+          },
+          {
+            "rid": "R-exh-n3-s103-pressure-f00002-0009",
+            "window": "exh-n3-s103",
+            "channel": "pressure",
+            "station": "station-north",
+            "frame": 2,
+            "content": "spike"
+          }
+        ]
+      },
+      "evidence": {
+        "log_mass": -11.19844549349263,
+        "mass": 1.3695469222794834e-05,
+        "supported": true
+      },
+      "reference_evidence": {
+        "n": 3,
+        "path_count": 12,
+        "evidence_mass": 1.3695469222794847e-05,
+        "log_evidence": -11.198445493492628,
+        "interval_probability": {
+          "temp#0": 0.0,
+          "temp#1": 0.10833953110020196,
+          "temp#2": 0.0,
+          "vibration#0": 0.0,
+          "vibration#1": 0.10833953110020196,
+          "current#0": 0.1062901529399207,
+          "current#1": 0.10361722945811176,
+          "pressure#0": 0.1062901529399207,
+          "pressure#1": 0.10361722945811176
+        }
+      },
+      "pair_count": 9,
+      "max_pair_rel_err": 1.4362164477479482e-15,
+      "max_pair_abs_err": 1.5265566588595902e-16,
+      "archive_bytes": 6050,
+      "query_max_bytes": 287,
+      "quota_bytes": 1280,
+      "case_ok": true
+    },
+    {
+      "window_id": "exh-n4-s104",
+      "scheme": "station",
+      "n": 4,
+      "seed": 104,
+      "raw": {
+        "duplicates": 5,
+        "same_frame": 3,
+        "bad_timestamp": 4,
+        "identity_conflicts": 2,
+        "unknown_content": 1
+      },
+      "reconciliation": {
+        "window": "exh-n4-s104",
+        "frames": 4,
+        "raw_count": 28,
+        "clean_count": 14,
+        "duplicate_count": 5,
+        "duplicate_groups": 4,
+        "bad_count": 5,
+        "conflict_count": 2,
+        "channels": {
+          "temp": 2,
+          "vibration": 6,
+          "current": 2,
+          "pressure": 4
+        },
+        "duplicates": [
+          {
+            "rid": "R-exh-n4-s104-current-f00001-0007",
+            "content": "over",
+            "canonical_station": "station-north",
+            "duplicate_stations": [
+              "station-south"
+            ],
+            "occurrences": 2
+          },
+          {
+            "rid": "R-exh-n4-s104-pressure-f00000-0008",
+            "content": "stable",
+            "canonical_station": "station-east",
+            "duplicate_stations": [
+              "station-north",
+              "station-south"
+            ],
+            "occurrences": 3
+          },
+          {
+            "rid": "R-exh-n4-s104-temp-f00001-0000",
+            "content": "hot",
+            "canonical_station": "station-north",
+            "duplicate_stations": [
+              "station-south"
+            ],
+            "occurrences": 2
+          },
+          {
+            "rid": "R-exh-n4-s104-temp-f00002-0001",
+            "content": "warm",
+            "canonical_station": "station-north",
+            "duplicate_stations": [
+              "station-south"
+            ],
+            "occurrences": 2
+          }
+        ],
+        "bad_timestamps": [
+          {
+            "receipt": {
+              "rid": "BAD-exh-n4-s104-002",
+              "window": "exh-n4-s104",
+              "channel": "current",
+              "station": "station-east",
+              "timestamp": "170000000000000000",
+              "content": "off"
+            },
+            "reason": "frame_out_of_range",
+            "detail": "converted frame 34000000000000000 outside [0,3]"
+          },
+          {
+            "receipt": {
+              "rid": "BAD-exh-n4-s104-003",
+              "window": "exh-n4-s104",
+              "channel": "pressure",
+              "station": "station-north",
+              "timestamp": "",
+              "content": "stable"
+            },
+            "reason": "bad_timestamp",
+            "detail": "empty_timestamp"
+          },
+          {
+            "receipt": {
+              "rid": "BAD-exh-n4-s104-000",
+              "window": "exh-n4-s104",
+              "channel": "temp",
+              "station": "station-north",
+              "timestamp": "not-a-timestamp",
+              "content": "hot"
+            },
+            "reason": "bad_timestamp",
+            "detail": "unparseable_timestamp"
+          },
+          {
+            "receipt": {
+              "rid": "BADCONTENT-exh-n4-s104",
+              "window": "exh-n4-s104",
+              "channel": "temp",
+              "station": "station-north",
+              "timestamp": 1700000000,
+              "content": "??unregistered??"
+            },
+            "reason": "unknown_content",
+            "detail": "content '??unregistered??' not registered for channel 'temp'"
+          },
+          {
+            "receipt": {
+              "rid": "BAD-exh-n4-s104-001",
+              "window": "exh-n4-s104",
+              "channel": "vibration",
+              "station": "station-south",
+              "timestamp": "nan",
+              "content": "low"
+            },
+            "reason": "bad_timestamp",
+            "detail": "non_finite_timestamp"
+          }
+        ],
+        "identity_conflicts": [
+          {
+            "rid": "CONF-exh-n4-s104-000",
+            "contents": [
+              "cool",
+              "hot"
+            ],
+            "stations": [
+              "station-north",
+              "station-south"
+            ],
+            "receipts": [
+              {
+                "rid": "CONF-exh-n4-s104-000",
+                "window": "exh-n4-s104",
+                "channel": "temp",
+                "station": "station-north",
+                "timestamp": 1700000003,
+                "content": "cool"
+              },
+              {
+                "rid": "CONF-exh-n4-s104-000",
+                "window": "exh-n4-s104",
+                "channel": "temp",
+                "station": "station-south",
+                "timestamp": 1700000003,
+                "content": "hot"
+              }
+            ]
+          },
+          {
+            "rid": "CONF-exh-n4-s104-001",
+            "contents": [
+              "high",
+              "low"
+            ],
+            "stations": [
+              "station-south",
+              "station-north"
+            ],
+            "receipts": [
+              {
+                "rid": "CONF-exh-n4-s104-001",
+                "window": "exh-n4-s104",
+                "channel": "vibration",
+                "station": "station-south",
+                "timestamp": 1700000003000,
+                "content": "high"
+              },
+              {
+                "rid": "CONF-exh-n4-s104-001",
+                "window": "exh-n4-s104",
+                "channel": "vibration",
+                "station": "station-north",
+                "timestamp": 1700000003000,
+                "content": "low"
+              }
+            ]
+          }
+        ],
+        "clean": [
+          {
+            "rid": "R-exh-n4-s104-temp-f00001-0000",
+            "window": "exh-n4-s104",
+            "channel": "temp",
+            "station": "station-north",
+            "frame": 1,
+            "content": "hot"
+          },
+          {
+            "rid": "R-exh-n4-s104-temp-f00002-0001",
+            "window": "exh-n4-s104",
+            "channel": "temp",
+            "station": "station-north",
+            "frame": 2,
+            "content": "warm"
+          },
+          {
+            "rid": "R-exh-n4-s104-vibration-f00000-0002",
+            "window": "exh-n4-s104",
+            "channel": "vibration",
+            "station": "station-north",
+            "frame": 0,
+            "content": "mid"
+          },
+          {
+            "rid": "R-exh-n4-s104-vibration-same-0011",
+            "window": "exh-n4-s104",
+            "channel": "vibration",
+            "station": "station-north",
+            "frame": 0,
+            "content": "high"
+          },
+          {
+            "rid": "R-exh-n4-s104-vibration-same-0013",
+            "window": "exh-n4-s104",
+            "channel": "vibration",
+            "station": "station-north",
+            "frame": 0,
+            "content": "mid"
+          },
+          {
+            "rid": "R-exh-n4-s104-vibration-f00001-0003",
+            "window": "exh-n4-s104",
+            "channel": "vibration",
+            "station": "station-east",
+            "frame": 1,
+            "content": "high"
+          },
+          {
+            "rid": "R-exh-n4-s104-vibration-f00002-0004",
+            "window": "exh-n4-s104",
+            "channel": "vibration",
+            "station": "station-south",
+            "frame": 2,
+            "content": "mid"
+          },
+          {
+            "rid": "R-exh-n4-s104-vibration-f00003-0005",
+            "window": "exh-n4-s104",
+            "channel": "vibration",
+            "station": "station-east",
+            "frame": 3,
+            "content": "high"
+          },
+          {
+            "rid": "R-exh-n4-s104-current-f00000-0006",
+            "window": "exh-n4-s104",
+            "channel": "current",
+            "station": "station-north",
+            "frame": 0,
+            "content": "over"
+          },
+          {
+            "rid": "R-exh-n4-s104-current-f00001-0007",
+            "window": "exh-n4-s104",
+            "channel": "current",
+            "station": "station-north",
+            "frame": 1,
+            "content": "over"
+          },
+          {
+            "rid": "R-exh-n4-s104-pressure-f00000-0008",
+            "window": "exh-n4-s104",
+            "channel": "pressure",
+            "station": "station-east",
+            "frame": 0,
+            "content": "stable"
+          },
+          {
+            "rid": "R-exh-n4-s104-pressure-f00002-0009",
+            "window": "exh-n4-s104",
+            "channel": "pressure",
+            "station": "station-north",
+            "frame": 2,
+            "content": "spike"
+          },
+          {
+            "rid": "R-exh-n4-s104-pressure-same-0012",
+            "window": "exh-n4-s104",
+            "channel": "pressure",
+            "station": "station-north",
+            "frame": 2,
+            "content": "spike"
+          },
+          {
+            "rid": "R-exh-n4-s104-pressure-f00003-0010",
+            "window": "exh-n4-s104",
+            "channel": "pressure",
+            "station": "station-north",
+            "frame": 3,
+            "content": "spike"
+          }
+        ]
+      },
+      "evidence": {
+        "log_mass": -16.8429738404661,
+        "mass": 4.843835683628011e-08,
+        "supported": true
+      },
+      "reference_evidence": {
+        "n": 4,
+        "path_count": 36,
+        "evidence_mass": 4.843835683628013e-08,
+        "log_evidence": -16.8429738404661,
+        "interval_probability": {
+          "temp#0": 0.025674414812093493,
+          "vibration#0": 0.0,
+          "vibration#1": 0.0,
+          "vibration#2": 0.2651803970779115,
+          "vibration#3": 0.025674414812093493,
+          "vibration#4": 0.013494540579822346,
+          "current#0": 0.2651803970779115,
+          "pressure#0": 0.28998705948359854,
+          "pressure#1": 0.0,
+          "pressure#2": 0.013494540579822346
+        }
+      },
+      "pair_count": 10,
+      "max_pair_rel_err": 1.4140502318602158e-15,
+      "max_pair_abs_err": 1.1102230246251565e-16,
+      "archive_bytes": 6290,
+      "query_max_bytes": 295,
+      "quota_bytes": 1376,
+      "case_ok": true
+    },
+    {
+      "window_id": "exh-n4-s104",
+      "scheme": "hash",
+      "n": 4,
+      "seed": 104,
+      "raw": {
+        "duplicates": 5,
+        "same_frame": 3,
+        "bad_timestamp": 4,
+        "identity_conflicts": 2,
+        "unknown_content": 1
+      },
+      "reconciliation": {
+        "window": "exh-n4-s104",
+        "frames": 4,
+        "raw_count": 28,
+        "clean_count": 14,
+        "duplicate_count": 5,
+        "duplicate_groups": 4,
+        "bad_count": 5,
+        "conflict_count": 2,
+        "channels": {
+          "temp": 2,
+          "vibration": 6,
+          "current": 2,
+          "pressure": 4
+        },
+        "duplicates": [
+          {
+            "rid": "R-exh-n4-s104-current-f00001-0007",
+            "content": "over",
+            "canonical_station": "station-north",
+            "duplicate_stations": [
+              "station-south"
+            ],
+            "occurrences": 2
+          },
+          {
+            "rid": "R-exh-n4-s104-pressure-f00000-0008",
+            "content": "stable",
+            "canonical_station": "station-east",
+            "duplicate_stations": [
+              "station-north",
+              "station-south"
+            ],
+            "occurrences": 3
+          },
+          {
+            "rid": "R-exh-n4-s104-temp-f00001-0000",
+            "content": "hot",
+            "canonical_station": "station-north",
+            "duplicate_stations": [
+              "station-south"
+            ],
+            "occurrences": 2
+          },
+          {
+            "rid": "R-exh-n4-s104-temp-f00002-0001",
+            "content": "warm",
+            "canonical_station": "station-north",
+            "duplicate_stations": [
+              "station-south"
+            ],
+            "occurrences": 2
+          }
+        ],
+        "bad_timestamps": [
+          {
+            "receipt": {
+              "rid": "BAD-exh-n4-s104-002",
+              "window": "exh-n4-s104",
+              "channel": "current",
+              "station": "station-east",
+              "timestamp": "170000000000000000",
+              "content": "off"
+            },
+            "reason": "frame_out_of_range",
+            "detail": "converted frame 34000000000000000 outside [0,3]"
+          },
+          {
+            "receipt": {
+              "rid": "BAD-exh-n4-s104-003",
+              "window": "exh-n4-s104",
+              "channel": "pressure",
+              "station": "station-north",
+              "timestamp": "",
+              "content": "stable"
+            },
+            "reason": "bad_timestamp",
+            "detail": "empty_timestamp"
+          },
+          {
+            "receipt": {
+              "rid": "BAD-exh-n4-s104-000",
+              "window": "exh-n4-s104",
+              "channel": "temp",
+              "station": "station-north",
+              "timestamp": "not-a-timestamp",
+              "content": "hot"
+            },
+            "reason": "bad_timestamp",
+            "detail": "unparseable_timestamp"
+          },
+          {
+            "receipt": {
+              "rid": "BADCONTENT-exh-n4-s104",
+              "window": "exh-n4-s104",
+              "channel": "temp",
+              "station": "station-north",
+              "timestamp": 1700000000,
+              "content": "??unregistered??"
+            },
+            "reason": "unknown_content",
+            "detail": "content '??unregistered??' not registered for channel 'temp'"
+          },
+          {
+            "receipt": {
+              "rid": "BAD-exh-n4-s104-001",
+              "window": "exh-n4-s104",
+              "channel": "vibration",
+              "station": "station-south",
+              "timestamp": "nan",
+              "content": "low"
+            },
+            "reason": "bad_timestamp",
+            "detail": "non_finite_timestamp"
+          }
+        ],
+        "identity_conflicts": [
+          {
+            "rid": "CONF-exh-n4-s104-000",
+            "contents": [
+              "cool",
+              "hot"
+            ],
+            "stations": [
+              "station-north",
+              "station-south"
+            ],
+            "receipts": [
+              {
+                "rid": "CONF-exh-n4-s104-000",
+                "window": "exh-n4-s104",
+                "channel": "temp",
+                "station": "station-north",
+                "timestamp": 1700000003,
+                "content": "cool"
+              },
+              {
+                "rid": "CONF-exh-n4-s104-000",
+                "window": "exh-n4-s104",
+                "channel": "temp",
+                "station": "station-south",
+                "timestamp": 1700000003,
+                "content": "hot"
+              }
+            ]
+          },
+          {
+            "rid": "CONF-exh-n4-s104-001",
+            "contents": [
+              "high",
+              "low"
+            ],
+            "stations": [
+              "station-south",
+              "station-north"
+            ],
+            "receipts": [
+              {
+                "rid": "CONF-exh-n4-s104-001",
+                "window": "exh-n4-s104",
+                "channel": "vibration",
+                "station": "station-south",
+                "timestamp": 1700000003000,
+                "content": "high"
+              },
+              {
+                "rid": "CONF-exh-n4-s104-001",
+                "window": "exh-n4-s104",
+                "channel": "vibration",
+                "station": "station-north",
+                "timestamp": 1700000003000,
+                "content": "low"
+              }
+            ]
+          }
+        ],
+        "clean": [
+          {
+            "rid": "R-exh-n4-s104-temp-f00001-0000",
+            "window": "exh-n4-s104",
+            "channel": "temp",
+            "station": "station-north",
+            "frame": 1,
+            "content": "hot"
+          },
+          {
+            "rid": "R-exh-n4-s104-temp-f00002-0001",
+            "window": "exh-n4-s104",
+            "channel": "temp",
+            "station": "station-north",
+            "frame": 2,
+            "content": "warm"
+          },
+          {
+            "rid": "R-exh-n4-s104-vibration-f00000-0002",
+            "window": "exh-n4-s104",
+            "channel": "vibration",
+            "station": "station-north",
+            "frame": 0,
+            "content": "mid"
+          },
+          {
+            "rid": "R-exh-n4-s104-vibration-same-0011",
+            "window": "exh-n4-s104",
+            "channel": "vibration",
+            "station": "station-north",
+            "frame": 0,
+            "content": "high"
+          },
+          {
+            "rid": "R-exh-n4-s104-vibration-same-0013",
+            "window": "exh-n4-s104",
+            "channel": "vibration",
+            "station": "station-north",
+            "frame": 0,
+            "content": "mid"
+          },
+          {
+            "rid": "R-exh-n4-s104-vibration-f00001-0003",
+            "window": "exh-n4-s104",
+            "channel": "vibration",
+            "station": "station-east",
+            "frame": 1,
+            "content": "high"
+          },
+          {
+            "rid": "R-exh-n4-s104-vibration-f00002-0004",
+            "window": "exh-n4-s104",
+            "channel": "vibration",
+            "station": "station-south",
+            "frame": 2,
+            "content": "mid"
+          },
+          {
+            "rid": "R-exh-n4-s104-vibration-f00003-0005",
+            "window": "exh-n4-s104",
+            "channel": "vibration",
+            "station": "station-east",
+            "frame": 3,
+            "content": "high"
+          },
+          {
+            "rid": "R-exh-n4-s104-current-f00000-0006",
+            "window": "exh-n4-s104",
+            "channel": "current",
+            "station": "station-north",
+            "frame": 0,
+            "content": "over"
+          },
+          {
+            "rid": "R-exh-n4-s104-current-f00001-0007",
+            "window": "exh-n4-s104",
+            "channel": "current",
+            "station": "station-north",
+            "frame": 1,
+            "content": "over"
+          },
+          {
+            "rid": "R-exh-n4-s104-pressure-f00000-0008",
+            "window": "exh-n4-s104",
+            "channel": "pressure",
+            "station": "station-east",
+            "frame": 0,
+            "content": "stable"
+          },
+          {
+            "rid": "R-exh-n4-s104-pressure-f00002-0009",
+            "window": "exh-n4-s104",
+            "channel": "pressure",
+            "station": "station-north",
+            "frame": 2,
+            "content": "spike"
+          },
+          {
+            "rid": "R-exh-n4-s104-pressure-same-0012",
+            "window": "exh-n4-s104",
+            "channel": "pressure",
+            "station": "station-north",
+            "frame": 2,
+            "content": "spike"
+          },
+          {
+            "rid": "R-exh-n4-s104-pressure-f00003-0010",
+            "window": "exh-n4-s104",
+            "channel": "pressure",
+            "station": "station-north",
+            "frame": 3,
+            "content": "spike"
+          }
+        ]
+      },
+      "evidence": {
+        "log_mass": -16.8429738404661,
+        "mass": 4.843835683628011e-08,
+        "supported": true
+      },
+      "reference_evidence": {
+        "n": 4,
+        "path_count": 36,
+        "evidence_mass": 4.843835683628013e-08,
+        "log_evidence": -16.8429738404661,
+        "interval_probability": {
+          "temp#0": 0.025674414812093493,
+          "vibration#0": 0.0,
+          "vibration#1": 0.0,
+          "vibration#2": 0.2651803970779115,
+          "vibration#3": 0.025674414812093493,
+          "vibration#4": 0.013494540579822346,
+          "current#0": 0.2651803970779115,
+          "pressure#0": 0.28998705948359854,
+          "pressure#1": 0.0,
+          "pressure#2": 0.013494540579822346
+        }
+      },
+      "pair_count": 10,
+      "max_pair_rel_err": 1.4140502318602158e-15,
+      "max_pair_abs_err": 1.1102230246251565e-16,
+      "archive_bytes": 6287,
+      "query_max_bytes": 295,
+      "quota_bytes": 1376,
+      "case_ok": true
+    },
+    {
+      "window_id": "exh-n7-s201",
+      "scheme": "station",
+      "n": 7,
+      "seed": 201,
+      "raw": {
+        "duplicates": 6,
+        "same_frame": 3,
+        "bad_timestamp": 4,
+        "identity_conflicts": 2,
+        "unknown_content": 1
+      },
+      "reconciliation": {
+        "window": "exh-n7-s201",
+        "frames": 7,
+        "raw_count": 40,
+        "clean_count": 25,
+        "duplicate_count": 6,
+        "duplicate_groups": 4,
+        "bad_count": 5,
+        "conflict_count": 2,
+        "channels": {
+          "temp": 8,
+          "vibration": 7,
+          "current": 4,
+          "pressure": 6
+        },
+        "duplicates": [
+          {
+            "rid": "R-exh-n7-s201-current-f00006-0015",
+            "content": "nominal",
+            "canonical_station": "station-east",
+            "duplicate_stations": [
+              "station-north",
+              "station-south"
+            ],
+            "occurrences": 3
+          },
+          {
+            "rid": "R-exh-n7-s201-pressure-f00001-0017",
+            "content": "stable",
+            "canonical_station": "station-east",
+            "duplicate_stations": [
+              "station-south"
+            ],
+            "occurrences": 2
+          },
+          {
+            "rid": "R-exh-n7-s201-temp-f00001-0001",
+            "content": "cool",
+            "canonical_station": "station-north",
+            "duplicate_stations": [
+              "station-north",
+              "station-south"
+            ],
+            "occurrences": 3
+          },
+          {
+            "rid": "R-exh-n7-s201-vibration-f00006-0011",
+            "content": "mid",
+            "canonical_station": "station-east",
+            "duplicate_stations": [
+              "station-south"
+            ],
+            "occurrences": 2
+          }
+        ],
+        "bad_timestamps": [
+          {
+            "receipt": {
+              "rid": "BAD-exh-n7-s201-002",
+              "window": "exh-n7-s201",
+              "channel": "current",
+              "station": "station-east",
+              "timestamp": "170000000000000000",
+              "content": "nominal"
+            },
+            "reason": "frame_out_of_range",
+            "detail": "converted frame 34000000000000000 outside [0,6]"
+          },
+          {
+            "receipt": {
+              "rid": "BAD-exh-n7-s201-003",
+              "window": "exh-n7-s201",
+              "channel": "pressure",
+              "station": "station-north",
+              "timestamp": "",
+              "content": "stable"
+            },
+            "reason": "bad_timestamp",
+            "detail": "empty_timestamp"
+          },
+          {
+            "receipt": {
+              "rid": "BAD-exh-n7-s201-000",
+              "window": "exh-n7-s201",
+              "channel": "temp",
+              "station": "station-north",
+              "timestamp": "not-a-timestamp",
+              "content": "cool"
+            },
+            "reason": "bad_timestamp",
+            "detail": "unparseable_timestamp"
+          },
+          {
+            "receipt": {
+              "rid": "BADCONTENT-exh-n7-s201",
+              "window": "exh-n7-s201",
+              "channel": "temp",
+              "station": "station-north",
+              "timestamp": 1700000000,
+              "content": "??unregistered??"
+            },
+            "reason": "unknown_content",
+            "detail": "content '??unregistered??' not registered for channel 'temp'"
+          },
+          {
+            "receipt": {
+              "rid": "BAD-exh-n7-s201-001",
+              "window": "exh-n7-s201",
+              "channel": "vibration",
+              "station": "station-south",
+              "timestamp": "nan",
+              "content": "high"
+            },
+            "reason": "bad_timestamp",
+            "detail": "non_finite_timestamp"
+          }
+        ],
+        "identity_conflicts": [
+          {
+            "rid": "CONF-exh-n7-s201-000",
+            "contents": [
+              "cool",
+              "hot"
+            ],
+            "stations": [
+              "station-north",
+              "station-south"
+            ],
+            "receipts": [
+              {
+                "rid": "CONF-exh-n7-s201-000",
+                "window": "exh-n7-s201",
+                "channel": "temp",
+                "station": "station-north",
+                "timestamp": 1700000002,
+                "content": "cool"
+              },
+              {
+                "rid": "CONF-exh-n7-s201-000",
+                "window": "exh-n7-s201",
+                "channel": "temp",
+                "station": "station-south",
+                "timestamp": 1700000002,
+                "content": "hot"
+              }
+            ]
+          },
+          {
+            "rid": "CONF-exh-n7-s201-001",
+            "contents": [
+              "high",
+              "low"
+            ],
+            "stations": [
+              "station-south",
+              "station-north"
+            ],
+            "receipts": [
+              {
+                "rid": "CONF-exh-n7-s201-001",
+                "window": "exh-n7-s201",
+                "channel": "vibration",
+                "station": "station-south",
+                "timestamp": 1700000004000,
+                "content": "high"
+              },
+              {
+                "rid": "CONF-exh-n7-s201-001",
+                "window": "exh-n7-s201",
+                "channel": "vibration",
+                "station": "station-north",
+                "timestamp": 1700000004000,
+                "content": "low"
+              }
+            ]
+          }
+        ],
+        "clean": [
+          {
+            "rid": "R-exh-n7-s201-temp-f00000-0000",
+            "window": "exh-n7-s201",
+            "channel": "temp",
+            "station": "station-east",
+            "frame": 0,
+            "content": "cool"
+          },
+          {
+            "rid": "R-exh-n7-s201-temp-f00001-0001",
+            "window": "exh-n7-s201",
+            "channel": "temp",
+            "station": "station-north",
+            "frame": 1,
+            "content": "cool"
+          },
+          {
+            "rid": "R-exh-n7-s201-temp-same-0022",
+            "window": "exh-n7-s201",
+            "channel": "temp",
+            "station": "station-north",
+            "frame": 1,
+            "content": "cool"
+          },
+          {
+            "rid": "R-exh-n7-s201-temp-f00002-0002",
+            "window": "exh-n7-s201",
+            "channel": "temp",
+            "station": "station-east",
+            "frame": 2,
+            "content": "hot"
+          },
+          {
+            "rid": "R-exh-n7-s201-temp-f00003-0003",
+            "window": "exh-n7-s201",
+            "channel": "temp",
+            "station": "station-south",
+            "frame": 3,
+            "content": "hot"
+          },
+          {
+            "rid": "R-exh-n7-s201-temp-same-0023",
+            "window": "exh-n7-s201",
+            "channel": "temp",
+            "station": "station-north",
+            "frame": 3,
+            "content": "warm"
+          },
+          {
+            "rid": "R-exh-n7-s201-temp-f00004-0004",
+            "window": "exh-n7-s201",
+            "channel": "temp",
+            "station": "station-east",
+            "frame": 4,
+            "content": "warm"
+          },
+          {
+            "rid": "R-exh-n7-s201-temp-f00006-0005",
+            "window": "exh-n7-s201",
+            "channel": "temp",
+            "station": "station-east",
+            "frame": 6,
+            "content": "warm"
+          },
+          {
+            "rid": "R-exh-n7-s201-vibration-f00000-0006",
+            "window": "exh-n7-s201",
+            "channel": "vibration",
+            "station": "station-south",
+            "frame": 0,
+            "content": "low"
+          },
+          {
+            "rid": "R-exh-n7-s201-vibration-f00001-0007",
+            "window": "exh-n7-s201",
+            "channel": "vibration",
+            "station": "station-east",
+            "frame": 1,
+            "content": "low"
+          },
+          {
+            "rid": "R-exh-n7-s201-vibration-f00003-0008",
+            "window": "exh-n7-s201",
+            "channel": "vibration",
+            "station": "station-east",
+            "frame": 3,
+            "content": "mid"
+          },
+          {
+            "rid": "R-exh-n7-s201-vibration-f00004-0009",
+            "window": "exh-n7-s201",
+            "channel": "vibration",
+            "station": "station-east",
+            "frame": 4,
+            "content": "mid"
+          },
+          {
+            "rid": "R-exh-n7-s201-vibration-f00005-0010",
+            "window": "exh-n7-s201",
+            "channel": "vibration",
+            "station": "station-north",
+            "frame": 5,
+            "content": "mid"
+          },
+          {
+            "rid": "R-exh-n7-s201-vibration-f00006-0011",
+            "window": "exh-n7-s201",
+            "channel": "vibration",
+            "station": "station-east",
+            "frame": 6,
+            "content": "mid"
+          },
+          {
+            "rid": "R-exh-n7-s201-vibration-same-0024",
+            "window": "exh-n7-s201",
+            "channel": "vibration",
+            "station": "station-north",
+            "frame": 6,
+            "content": "mid"
+          },
+          {
+            "rid": "R-exh-n7-s201-current-f00002-0012",
+            "window": "exh-n7-s201",
+            "channel": "current",
+            "station": "station-east",
+            "frame": 2,
+            "content": "nominal"
+          },
+          {
+            "rid": "R-exh-n7-s201-current-f00003-0013",
+            "window": "exh-n7-s201",
+            "channel": "current",
+            "station": "station-south",
+            "frame": 3,
+            "content": "nominal"
+          },
+          {
+            "rid": "R-exh-n7-s201-current-f00004-0014",
+            "window": "exh-n7-s201",
+            "channel": "current",
+            "station": "station-east",
+            "frame": 4,
+            "content": "nominal"
+          },
+          {
+            "rid": "R-exh-n7-s201-current-f00006-0015",
+            "window": "exh-n7-s201",
+            "channel": "current",
+            "station": "station-east",
+            "frame": 6,
+            "content": "nominal"
+          },
+          {
+            "rid": "R-exh-n7-s201-pressure-f00000-0016",
+            "window": "exh-n7-s201",
+            "channel": "pressure",
+            "station": "station-south",
+            "frame": 0,
+            "content": "stable"
+          },
+          {
+            "rid": "R-exh-n7-s201-pressure-f00001-0017",
+            "window": "exh-n7-s201",
+            "channel": "pressure",
+            "station": "station-east",
+            "frame": 1,
+            "content": "stable"
+          },
+          {
+            "rid": "R-exh-n7-s201-pressure-f00002-0018",
+            "window": "exh-n7-s201",
+            "channel": "pressure",
+            "station": "station-south",
+            "frame": 2,
+            "content": "stable"
+          },
+          {
+            "rid": "R-exh-n7-s201-pressure-f00003-0019",
+            "window": "exh-n7-s201",
+            "channel": "pressure",
+            "station": "station-east",
+            "frame": 3,
+            "content": "drift"
+          },
+          {
+            "rid": "R-exh-n7-s201-pressure-f00005-0020",
+            "window": "exh-n7-s201",
+            "channel": "pressure",
+            "station": "station-east",
+            "frame": 5,
+            "content": "drift"
+          },
+          {
+            "rid": "R-exh-n7-s201-pressure-f00006-0021",
+            "window": "exh-n7-s201",
+            "channel": "pressure",
+            "station": "station-north",
+            "frame": 6,
+            "content": "stable"
+          }
+        ]
+      },
+      "evidence": {
+        "log_mass": -16.282789919964564,
+        "mass": 8.481529711036273e-08,
+        "supported": true
+      },
+      "reference_evidence": {
+        "n": 7,
+        "path_count": 2156,
+        "evidence_mass": 8.481529711036297e-08,
+        "log_evidence": -16.28278991996456,
+        "interval_probability": {
+          "temp#0": 7.087409094402774e-05,
+          "temp#1": 0.0,
+          "temp#2": 0.962512294189642,
+          "temp#3": 0.041167091445337894,
+          "temp#4": 0.0,
+          "temp#5": 0.0013860379524728561,
+          "temp#6": 0.007618838236232928,
+          "vibration#0": 7.087409094402774e-05,
+          "vibration#1": 0.9999906297248111,
+          "vibration#2": 0.0013860379524728561,
+          "vibration#3": 0.004976112245650727,
+          "vibration#4": 0.006324069994410258,
+          "vibration#5": 0.0,
+          "current#0": 0.041167091445337894,
+          "current#1": 0.0013860379524728561,
+          "current#2": 0.007618838236232928,
+          "pressure#0": 7.087409094402774e-05,
+          "pressure#1": 0.962512294189642,
+          "pressure#2": 0.041167091445337894,
+          "pressure#3": 0.0054958742804389225,
+          "pressure#4": 0.006324069994410258
+        }
+      },
+      "pair_count": 21,
+      "max_pair_rel_err": 4.38049488838779e-15,
+      "max_pair_abs_err": 2.4424906541753444e-15,
+      "archive_bytes": 8255,
+      "query_max_bytes": 295,
+      "quota_bytes": 1376,
+      "case_ok": true
+    },
+    {
+      "window_id": "exh-n7-s201",
+      "scheme": "hash",
+      "n": 7,
+      "seed": 201,
+      "raw": {
+        "duplicates": 6,
+        "same_frame": 3,
+        "bad_timestamp": 4,
+        "identity_conflicts": 2,
+        "unknown_content": 1
+      },
+      "reconciliation": {
+        "window": "exh-n7-s201",
+        "frames": 7,
+        "raw_count": 40,
+        "clean_count": 25,
+        "duplicate_count": 6,
+        "duplicate_groups": 4,
+        "bad_count": 5,
+        "conflict_count": 2,
+        "channels": {
+          "temp": 8,
+          "vibration": 7,
+          "current": 4,
+          "pressure": 6
+        },
+        "duplicates": [
+          {
+            "rid": "R-exh-n7-s201-current-f00006-0015",
+            "content": "nominal",
+            "canonical_station": "station-east",
+            "duplicate_stations": [
+              "station-north",
+              "station-south"
+            ],
+            "occurrences": 3
+          },
+          {
+            "rid": "R-exh-n7-s201-pressure-f00001-0017",
+            "content": "stable",
+            "canonical_station": "station-east",
+            "duplicate_stations": [
+              "station-south"
+            ],
+            "occurrences": 2
+          },
+          {
+            "rid": "R-exh-n7-s201-temp-f00001-0001",
+            "content": "cool",
+            "canonical_station": "station-north",
+            "duplicate_stations": [
+              "station-north",
+              "station-south"
+            ],
+            "occurrences": 3
+          },
+          {
+            "rid": "R-exh-n7-s201-vibration-f00006-0011",
+            "content": "mid",
+            "canonical_station": "station-east",
+            "duplicate_stations": [
+              "station-south"
+            ],
+            "occurrences": 2
+          }
+        ],
+        "bad_timestamps": [
+          {
+            "receipt": {
+              "rid": "BAD-exh-n7-s201-002",
+              "window": "exh-n7-s201",
+              "channel": "current",
+              "station": "station-east",
+              "timestamp": "170000000000000000",
+              "content": "nominal"
+            },
+            "reason": "frame_out_of_range",
+            "detail": "converted frame 34000000000000000 outside [0,6]"
+          },
+          {
+            "receipt": {
+              "rid": "BAD-exh-n7-s201-003",
+              "window": "exh-n7-s201",
+              "channel": "pressure",
+              "station": "station-north",
+              "timestamp": "",
+              "content": "stable"
+            },
+            "reason": "bad_timestamp",
+            "detail": "empty_timestamp"
+          },
+          {
+            "receipt": {
+              "rid": "BAD-exh-n7-s201-000",
+              "window": "exh-n7-s201",
+              "channel": "temp",
+              "station": "station-north",
+              "timestamp": "not-a-timestamp",
+              "content": "cool"
+            },
+            "reason": "bad_timestamp",
+            "detail": "unparseable_timestamp"
+          },
+          {
+            "receipt": {
+              "rid": "BADCONTENT-exh-n7-s201",
+              "window": "exh-n7-s201",
+              "channel": "temp",
+              "station": "station-north",
+              "timestamp": 1700000000,
+              "content": "??unregistered??"
+            },
+            "reason": "unknown_content",
+            "detail": "content '??unregistered??' not registered for channel 'temp'"
+          },
+          {
+            "receipt": {
+              "rid": "BAD-exh-n7-s201-001",
+              "window": "exh-n7-s201",
+              "channel": "vibration",
+              "station": "station-south",
+              "timestamp": "nan",
+              "content": "high"
+            },
+            "reason": "bad_timestamp",
+            "detail": "non_finite_timestamp"
+          }
+        ],
+        "identity_conflicts": [
+          {
+            "rid": "CONF-exh-n7-s201-000",
+            "contents": [
+              "cool",
+              "hot"
+            ],
+            "stations": [
+              "station-north",
+              "station-south"
+            ],
+            "receipts": [
+              {
+                "rid": "CONF-exh-n7-s201-000",
+                "window": "exh-n7-s201",
+                "channel": "temp",
+                "station": "station-north",
+                "timestamp": 1700000002,
+                "content": "cool"
+              },
+              {
+                "rid": "CONF-exh-n7-s201-000",
+                "window": "exh-n7-s201",
+                "channel": "temp",
+                "station": "station-south",
+                "timestamp": 1700000002,
+                "content": "hot"
+              }
+            ]
+          },
+          {
+            "rid": "CONF-exh-n7-s201-001",
+            "contents": [
+              "high",
+              "low"
+            ],
+            "stations": [
+              "station-south",
+              "station-north"
+            ],
+            "receipts": [
+              {
+                "rid": "CONF-exh-n7-s201-001",
+                "window": "exh-n7-s201",
+                "channel": "vibration",
+                "station": "station-south",
+                "timestamp": 1700000004000,
+                "content": "high"
+              },
+              {
+                "rid": "CONF-exh-n7-s201-001",
+                "window": "exh-n7-s201",
+                "channel": "vibration",
+                "station": "station-north",
+                "timestamp": 1700000004000,
+                "content": "low"
+              }
+            ]
+          }
+        ],
+        "clean": [
+          {
+            "rid": "R-exh-n7-s201-temp-f00000-0000",
+            "window": "exh-n7-s201",
+            "channel": "temp",
+            "station": "station-east",
+            "frame": 0,
+            "content": "cool"
+          },
+          {
+            "rid": "R-exh-n7-s201-temp-f00001-0001",
+            "window": "exh-n7-s201",
+            "channel": "temp",
+            "station": "station-north",
+            "frame": 1,
+            "content": "cool"
+          },
+          {
+            "rid": "R-exh-n7-s201-temp-same-0022",
+            "window": "exh-n7-s201",
+            "channel": "temp",
+            "station": "station-north",
+            "frame": 1,
+            "content": "cool"
+          },
+          {
+            "rid": "R-exh-n7-s201-temp-f00002-0002",
+            "window": "exh-n7-s201",
+            "channel": "temp",
+            "station": "station-east",
+            "frame": 2,
+            "content": "hot"
+          },
+          {
+            "rid": "R-exh-n7-s201-temp-f00003-0003",
+            "window": "exh-n7-s201",
+            "channel": "temp",
+            "station": "station-south",
+            "frame": 3,
+            "content": "hot"
+          },
+          {
+            "rid": "R-exh-n7-s201-temp-same-0023",
+            "window": "exh-n7-s201",
+            "channel": "temp",
+            "station": "station-north",
+            "frame": 3,
+            "content": "warm"
+          },
+          {
+            "rid": "R-exh-n7-s201-temp-f00004-0004",
+            "window": "exh-n7-s201",
+            "channel": "temp",
+            "station": "station-east",
+            "frame": 4,
+            "content": "warm"
+          },
+          {
+            "rid": "R-exh-n7-s201-temp-f00006-0005",
+            "window": "exh-n7-s201",
+            "channel": "temp",
+            "station": "station-east",
+            "frame": 6,
+            "content": "warm"
+          },
+          {
+            "rid": "R-exh-n7-s201-vibration-f00000-0006",
+            "window": "exh-n7-s201",
+            "channel": "vibration",
+            "station": "station-south",
+            "frame": 0,
+            "content": "low"
+          },
+          {
+            "rid": "R-exh-n7-s201-vibration-f00001-0007",
+            "window": "exh-n7-s201",
+            "channel": "vibration",
+            "station": "station-east",
+            "frame": 1,
+            "content": "low"
+          },
+          {
+            "rid": "R-exh-n7-s201-vibration-f00003-0008",
+            "window": "exh-n7-s201",
+            "channel": "vibration",
+            "station": "station-east",
+            "frame": 3,
+            "content": "mid"
+          },
+          {
+            "rid": "R-exh-n7-s201-vibration-f00004-0009",
+            "window": "exh-n7-s201",
+            "channel": "vibration",
+            "station": "station-east",
+            "frame": 4,
+            "content": "mid"
+          },
+          {
+            "rid": "R-exh-n7-s201-vibration-f00005-0010",
+            "window": "exh-n7-s201",
+            "channel": "vibration",
+            "station": "station-north",
+            "frame": 5,
+            "content": "mid"
+          },
+          {
+            "rid": "R-exh-n7-s201-vibration-f00006-0011",
+            "window": "exh-n7-s201",
+            "channel": "vibration",
+            "station": "station-east",
+            "frame": 6,
+            "content": "mid"
+          },
+          {
+            "rid": "R-exh-n7-s201-vibration-same-0024",
+            "window": "exh-n7-s201",
+            "channel": "vibration",
+            "station": "station-north",
+            "frame": 6,
+            "content": "mid"
+          },
+          {
+            "rid": "R-exh-n7-s201-current-f00002-0012",
+            "window": "exh-n7-s201",
+            "channel": "current",
+            "station": "station-east",
+            "frame": 2,
+            "content": "nominal"
+          },
+          {
+            "rid": "R-exh-n7-s201-current-f00003-0013",
+            "window": "exh-n7-s201",
+            "channel": "current",
+            "station": "station-south",
+            "frame": 3,
+            "content": "nominal"
+          },
+          {
+            "rid": "R-exh-n7-s201-current-f00004-0014",
+            "window": "exh-n7-s201",
+            "channel": "current",
+            "station": "station-east",
+            "frame": 4,
+            "content": "nominal"
+          },
+          {
+            "rid": "R-exh-n7-s201-current-f00006-0015",
+            "window": "exh-n7-s201",
+            "channel": "current",
+            "station": "station-east",
+            "frame": 6,
+            "content": "nominal"
+          },
+          {
+            "rid": "R-exh-n7-s201-pressure-f00000-0016",
+            "window": "exh-n7-s201",
+            "channel": "pressure",
+            "station": "station-south",
+            "frame": 0,
+            "content": "stable"
+          },
+          {
+            "rid": "R-exh-n7-s201-pressure-f00001-0017",
+            "window": "exh-n7-s201",
+            "channel": "pressure",
+            "station": "station-east",
+            "frame": 1,
+            "content": "stable"
+          },
+          {
+            "rid": "R-exh-n7-s201-pressure-f00002-0018",
+            "window": "exh-n7-s201",
+            "channel": "pressure",
+            "station": "station-south",
+            "frame": 2,
+            "content": "stable"
+          },
+          {
+            "rid": "R-exh-n7-s201-pressure-f00003-0019",
+            "window": "exh-n7-s201",
+            "channel": "pressure",
+            "station": "station-east",
+            "frame": 3,
+            "content": "drift"
+          },
+          {
+            "rid": "R-exh-n7-s201-pressure-f00005-0020",
+            "window": "exh-n7-s201",
+            "channel": "pressure",
+            "station": "station-east",
+            "frame": 5,
+            "content": "drift"
+          },
+          {
+            "rid": "R-exh-n7-s201-pressure-f00006-0021",
+            "window": "exh-n7-s201",
+            "channel": "pressure",
+            "station": "station-north",
+            "frame": 6,
+            "content": "stable"
+          }
+        ]
+      },
+      "evidence": {
+        "log_mass": -16.282789919964564,
+        "mass": 8.481529711036273e-08,
+        "supported": true
+      },
+      "reference_evidence": {
+        "n": 7,
+        "path_count": 2156,
+        "evidence_mass": 8.481529711036297e-08,
+        "log_evidence": -16.28278991996456,
+        "interval_probability": {
+          "temp#0": 7.087409094402774e-05,
+          "temp#1": 0.0,
+          "temp#2": 0.962512294189642,
+          "temp#3": 0.041167091445337894,
+          "temp#4": 0.0,
+          "temp#5": 0.0013860379524728561,
+          "temp#6": 0.007618838236232928,
+          "vibration#0": 7.087409094402774e-05,
+          "vibration#1": 0.9999906297248111,
+          "vibration#2": 0.0013860379524728561,
+          "vibration#3": 0.004976112245650727,
+          "vibration#4": 0.006324069994410258,
+          "vibration#5": 0.0,
+          "current#0": 0.041167091445337894,
+          "current#1": 0.0013860379524728561,
+          "current#2": 0.007618838236232928,
+          "pressure#0": 7.087409094402774e-05,
+          "pressure#1": 0.962512294189642,
+          "pressure#2": 0.041167091445337894,
+          "pressure#3": 0.0054958742804389225,
+          "pressure#4": 0.006324069994410258
+        }
+      },
+      "pair_count": 21,
+      "max_pair_rel_err": 4.38049488838779e-15,
+      "max_pair_abs_err": 2.4424906541753444e-15,
+      "archive_bytes": 8252,
+      "query_max_bytes": 295,
+      "quota_bytes": 1376,
+      "case_ok": true
+    },
+    {
+      "window_id": "exh-n10-s202",
+      "scheme": "station",
+      "n": 10,
+      "seed": 202,
+      "raw": {
+        "duplicates": 6,
+        "same_frame": 3,
+        "bad_timestamp": 4,
+        "identity_conflicts": 2,
+        "unknown_content": 1
+      },
+      "reconciliation": {
+        "window": "exh-n10-s202",
+        "frames": 10,
+        "raw_count": 48,
+        "clean_count": 33,
+        "duplicate_count": 6,
+        "duplicate_groups": 4,
+        "bad_count": 5,
+        "conflict_count": 2,
+        "channels": {
+          "temp": 8,
+          "vibration": 7,
+          "current": 10,
+          "pressure": 8
+        },
+        "duplicates": [
+          {
+            "rid": "R-exh-n10-s202-current-f00002-0016",
+            "content": "nominal",
+            "canonical_station": "station-east",
+            "duplicate_stations": [
+              "station-south"
+            ],
+            "occurrences": 2
+          },
+          {
+            "rid": "R-exh-n10-s202-current-f00009-0021",
+            "content": "over",
+            "canonical_station": "station-east",
+            "duplicate_stations": [
+              "station-south"
+            ],
+            "occurrences": 2
+          },
+          {
+            "rid": "R-exh-n10-s202-pressure-f00004-0025",
+            "content": "stable",
+            "canonical_station": "station-east",
+            "duplicate_stations": [
+              "station-north",
+              "station-south"
+            ],
+            "occurrences": 3
+          },
+          {
+            "rid": "R-exh-n10-s202-temp-f00007-0006",
+            "content": "warm",
+            "canonical_station": "station-east",
+            "duplicate_stations": [
+              "station-east",
+              "station-south"
+            ],
+            "occurrences": 3
+          }
+        ],
+        "bad_timestamps": [
+          {
+            "receipt": {
+              "rid": "BAD-exh-n10-s202-002",
+              "window": "exh-n10-s202",
+              "channel": "current",
+              "station": "station-east",
+              "timestamp": "170000000000000000",
+              "content": "off"
+            },
+            "reason": "frame_out_of_range",
+            "detail": "converted frame 34000000000000000 outside [0,9]"
+          },
+          {
+            "receipt": {
+              "rid": "BAD-exh-n10-s202-003",
+              "window": "exh-n10-s202",
+              "channel": "pressure",
+              "station": "station-north",
+              "timestamp": "",
+              "content": "spike"
+            },
+            "reason": "bad_timestamp",
+            "detail": "empty_timestamp"
+          },
+          {
+            "receipt": {
+              "rid": "BAD-exh-n10-s202-000",
+              "window": "exh-n10-s202",
+              "channel": "temp",
+              "station": "station-north",
+              "timestamp": "not-a-timestamp",
+              "content": "cool"
+            },
+            "reason": "bad_timestamp",
+            "detail": "unparseable_timestamp"
+          },
+          {
+            "receipt": {
+              "rid": "BADCONTENT-exh-n10-s202",
+              "window": "exh-n10-s202",
+              "channel": "temp",
+              "station": "station-north",
+              "timestamp": 1700000000,
+              "content": "??unregistered??"
+            },
+            "reason": "unknown_content",
+            "detail": "content '??unregistered??' not registered for channel 'temp'"
+          },
+          {
+            "receipt": {
+              "rid": "BAD-exh-n10-s202-001",
+              "window": "exh-n10-s202",
+              "channel": "vibration",
+              "station": "station-south",
+              "timestamp": "nan",
+              "content": "mid"
+            },
+            "reason": "bad_timestamp",
+            "detail": "non_finite_timestamp"
+          }
+        ],
+        "identity_conflicts": [
+          {
+            "rid": "CONF-exh-n10-s202-000",
+            "contents": [
+              "cool",
+              "hot"
+            ],
+            "stations": [
+              "station-north",
+              "station-south"
+            ],
+            "receipts": [
+              {
+                "rid": "CONF-exh-n10-s202-000",
+                "window": "exh-n10-s202",
+                "channel": "temp",
+                "station": "station-north",
+                "timestamp": 1700000005,
+                "content": "cool"
+              },
+              {
+                "rid": "CONF-exh-n10-s202-000",
+                "window": "exh-n10-s202",
+                "channel": "temp",
+                "station": "station-south",
+                "timestamp": 1700000005,
+                "content": "hot"
+              }
+            ]
+          },
+          {
+            "rid": "CONF-exh-n10-s202-001",
+            "contents": [
+              "high",
+              "low"
+            ],
+            "stations": [
+              "station-south",
+              "station-north"
+            ],
+            "receipts": [
+              {
+                "rid": "CONF-exh-n10-s202-001",
+                "window": "exh-n10-s202",
+                "channel": "vibration",
+                "station": "station-south",
+                "timestamp": 1700000008000,
+                "content": "high"
+              },
+              {
+                "rid": "CONF-exh-n10-s202-001",
+                "window": "exh-n10-s202",
+                "channel": "vibration",
+                "station": "station-north",
+                "timestamp": 1700000008000,
+                "content": "low"
+              }
+            ]
+          }
+        ],
+        "clean": [
+          {
+            "rid": "R-exh-n10-s202-temp-f00001-0000",
+            "window": "exh-n10-s202",
+            "channel": "temp",
+            "station": "station-north",
+            "frame": 1,
+            "content": "warm"
+          },
+          {
+            "rid": "R-exh-n10-s202-temp-f00002-0001",
+            "window": "exh-n10-s202",
+            "channel": "temp",
+            "station": "station-east",
+            "frame": 2,
+            "content": "warm"
+          },
+          {
+            "rid": "R-exh-n10-s202-temp-f00003-0002",
+            "window": "exh-n10-s202",
+            "channel": "temp",
+            "station": "station-south",
+            "frame": 3,
+            "content": "hot"
+          },
+          {
+            "rid": "R-exh-n10-s202-temp-same-0032",
+            "window": "exh-n10-s202",
+            "channel": "temp",
+            "station": "station-north",
+            "frame": 3,
+            "content": "hot"
+          },
+          {
+            "rid": "R-exh-n10-s202-temp-f00004-0003",
+            "window": "exh-n10-s202",
+            "channel": "temp",
+            "station": "station-east",
+            "frame": 4,
+            "content": "cool"
+          },
+          {
+            "rid": "R-exh-n10-s202-temp-f00005-0004",
+            "window": "exh-n10-s202",
+            "channel": "temp",
+            "station": "station-north",
+            "frame": 5,
+            "content": "cool"
+          },
+          {
+            "rid": "R-exh-n10-s202-temp-f00006-0005",
+            "window": "exh-n10-s202",
+            "channel": "temp",
+            "station": "station-south",
+            "frame": 6,
+            "content": "cool"
+          },
+          {
+            "rid": "R-exh-n10-s202-temp-f00007-0006",
+            "window": "exh-n10-s202",
+            "channel": "temp",
+            "station": "station-east",
+            "frame": 7,
+            "content": "warm"
+          },
+          {
+            "rid": "R-exh-n10-s202-vibration-f00000-0007",
+            "window": "exh-n10-s202",
+            "channel": "vibration",
+            "station": "station-north",
+            "frame": 0,
+            "content": "mid"
+          },
+          {
+            "rid": "R-exh-n10-s202-vibration-f00001-0008",
+            "window": "exh-n10-s202",
+            "channel": "vibration",
+            "station": "station-north",
+            "frame": 1,
+            "content": "mid"
+          },
+          {
+            "rid": "R-exh-n10-s202-vibration-f00002-0009",
+            "window": "exh-n10-s202",
+            "channel": "vibration",
+            "station": "station-south",
+            "frame": 2,
+            "content": "mid"
+          },
+          {
+            "rid": "R-exh-n10-s202-vibration-f00003-0010",
+            "window": "exh-n10-s202",
+            "channel": "vibration",
+            "station": "station-east",
+            "frame": 3,
+            "content": "mid"
+          },
+          {
+            "rid": "R-exh-n10-s202-vibration-f00004-0011",
+            "window": "exh-n10-s202",
+            "channel": "vibration",
+            "station": "station-south",
+            "frame": 4,
+            "content": "high"
+          },
+          {
+            "rid": "R-exh-n10-s202-vibration-f00006-0012",
+            "window": "exh-n10-s202",
+            "channel": "vibration",
+            "station": "station-south",
+            "frame": 6,
+            "content": "low"
+          },
+          {
+            "rid": "R-exh-n10-s202-vibration-f00009-0013",
+            "window": "exh-n10-s202",
+            "channel": "vibration",
+            "station": "station-north",
+            "frame": 9,
+            "content": "mid"
+          },
+          {
+            "rid": "R-exh-n10-s202-current-f00000-0014",
+            "window": "exh-n10-s202",
+            "channel": "current",
+            "station": "station-south",
+            "frame": 0,
+            "content": "nominal"
+          },
+          {
+            "rid": "R-exh-n10-s202-current-same-0031",
+            "window": "exh-n10-s202",
+            "channel": "current",
+            "station": "station-north",
+            "frame": 0,
+            "content": "nominal"
+          },
+          {
+            "rid": "R-exh-n10-s202-current-f00001-0015",
+            "window": "exh-n10-s202",
+            "channel": "current",
+            "station": "station-south",
+            "frame": 1,
+            "content": "nominal"
+          },
+          {
+            "rid": "R-exh-n10-s202-current-f00002-0016",
+            "window": "exh-n10-s202",
+            "channel": "current",
+            "station": "station-east",
+            "frame": 2,
+            "content": "nominal"
+          },
+          {
+            "rid": "R-exh-n10-s202-current-f00004-0017",
+            "window": "exh-n10-s202",
+            "channel": "current",
+            "station": "station-south",
+            "frame": 4,
+            "content": "off"
+          },
+          {
+            "rid": "R-exh-n10-s202-current-f00005-0018",
+            "window": "exh-n10-s202",
+            "channel": "current",
+            "station": "station-east",
+            "frame": 5,
+            "content": "nominal"
+          },
+          {
+            "rid": "R-exh-n10-s202-current-f00006-0019",
+            "window": "exh-n10-s202",
+            "channel": "current",
+            "station": "station-north",
+            "frame": 6,
+            "content": "nominal"
+          },
+          {
+            "rid": "R-exh-n10-s202-current-same-0030",
+            "window": "exh-n10-s202",
+            "channel": "current",
+            "station": "station-north",
+            "frame": 6,
+            "content": "off"
+          },
+          {
+            "rid": "R-exh-n10-s202-current-f00007-0020",
+            "window": "exh-n10-s202",
+            "channel": "current",
+            "station": "station-south",
+            "frame": 7,
+            "content": "off"
+          },
+          {
+            "rid": "R-exh-n10-s202-current-f00009-0021",
+            "window": "exh-n10-s202",
+            "channel": "current",
+            "station": "station-east",
+            "frame": 9,
+            "content": "over"
+          },
+          {
+            "rid": "R-exh-n10-s202-pressure-f00001-0022",
+            "window": "exh-n10-s202",
+            "channel": "pressure",
+            "station": "station-east",
+            "frame": 1,
+            "content": "drift"
+          },
+          {
+            "rid": "R-exh-n10-s202-pressure-f00002-0023",
+            "window": "exh-n10-s202",
+            "channel": "pressure",
+            "station": "station-north",
+            "frame": 2,
+            "content": "drift"
+          },
+          {
+            "rid": "R-exh-n10-s202-pressure-f00003-0024",
+            "window": "exh-n10-s202",
+            "channel": "pressure",
+            "station": "station-north",
+            "frame": 3,
+            "content": "spike"
+          },
+          {
+            "rid": "R-exh-n10-s202-pressure-f00004-0025",
+            "window": "exh-n10-s202",
+            "channel": "pressure",
+            "station": "station-east",
+            "frame": 4,
+            "content": "stable"
+          },
+          {
+            "rid": "R-exh-n10-s202-pressure-f00005-0026",
+            "window": "exh-n10-s202",
+            "channel": "pressure",
+            "station": "station-south",
+            "frame": 5,
+            "content": "stable"
+          },
+          {
+            "rid": "R-exh-n10-s202-pressure-f00006-0027",
+            "window": "exh-n10-s202",
+            "channel": "pressure",
+            "station": "station-north",
+            "frame": 6,
+            "content": "stable"
+          },
+          {
+            "rid": "R-exh-n10-s202-pressure-f00007-0028",
+            "window": "exh-n10-s202",
+            "channel": "pressure",
+            "station": "station-east",
+            "frame": 7,
+            "content": "drift"
+          },
+          {
+            "rid": "R-exh-n10-s202-pressure-f00009-0029",
+            "window": "exh-n10-s202",
+            "channel": "pressure",
+            "station": "station-south",
+            "frame": 9,
+            "content": "drift"
+          }
+        ]
+      },
+      "evidence": {
+        "log_mass": -29.027228448411734,
+        "mass": 2.475340000464722e-13,
+        "supported": true
+      },
+      "reference_evidence": {
+        "n": 10,
+        "path_count": 11370,
+        "evidence_mass": 2.4753400004647377e-13,
+        "log_evidence": -29.027228448411726,
+        "interval_probability": {
+          "temp#0": 0.006223953052441192,
+          "temp#1": 0.9524338370591264,
+          "temp#2": 0.0,
+          "temp#3": 0.9993986353000757,
+          "temp#4": 0.0060463997876771015,
+          "temp#5": 0.00676344713594181,
+          "temp#6": 0.45027738727450745,
+          "vibration#0": 0.002144772337765447,
+          "vibration#1": 0.006223953052441192,
+          "vibration#2": 0.9524338370591264,
+          "vibration#3": 0.9993986353000757,
+          "vibration#4": 0.007805326377562704,
+          "vibration#5": 0.9991089962527409,
+          "current#0": 0.0,
+          "current#1": 0.002144772337765447,
+          "current#2": 0.006223953052441192,
+          "current#3": 0.9994091195343057,
+          "current#4": 0.0060463997876771015,
+          "current#5": 0.00676344713594181,
+          "current#6": 0.0,
+          "current#7": 0.45027738727450745,
+          "current#8": 0.6700094296532296,
+          "pressure#0": 0.006223953052441192,
+          "pressure#1": 0.9524338370591264,
+          "pressure#2": 0.9993986353000757,
+          "pressure#3": 0.0060463997876771015,
+          "pressure#4": 0.00676344713594181,
+          "pressure#5": 0.45027738727450745,
+          "pressure#6": 0.6700094296532296
+        }
+      },
+      "pair_count": 29,
+      "max_pair_rel_err": 7.746350803139296e-15,
+      "max_pair_abs_err": 3.774758283725532e-15,
+      "archive_bytes": 9802,
+      "query_max_bytes": 303,
+      "quota_bytes": 1472,
+      "case_ok": true
+    },
+    {
+      "window_id": "exh-n10-s202",
+      "scheme": "hash",
+      "n": 10,
+      "seed": 202,
+      "raw": {
+        "duplicates": 6,
+        "same_frame": 3,
+        "bad_timestamp": 4,
+        "identity_conflicts": 2,
+        "unknown_content": 1
+      },
+      "reconciliation": {
+        "window": "exh-n10-s202",
+        "frames": 10,
+        "raw_count": 48,
+        "clean_count": 33,
+        "duplicate_count": 6,
+        "duplicate_groups": 4,
+        "bad_count": 5,
+        "conflict_count": 2,
+        "channels": {
+          "temp": 8,
+          "vibration": 7,
+          "current": 10,
+          "pressure": 8
+        },
+        "duplicates": [
+          {
+            "rid": "R-exh-n10-s202-current-f00002-0016",
+            "content": "nominal",
+            "canonical_station": "station-east",
+            "duplicate_stations": [
+              "station-south"
+            ],
+            "occurrences": 2
+          },
+          {
+            "rid": "R-exh-n10-s202-current-f00009-0021",
+            "content": "over",
+            "canonical_station": "station-east",
+            "duplicate_stations": [
+              "station-south"
+            ],
+            "occurrences": 2
+          },
+          {
+            "rid": "R-exh-n10-s202-pressure-f00004-0025",
+            "content": "stable",
+            "canonical_station": "station-east",
+            "duplicate_stations": [
+              "station-north",
+              "station-south"
+            ],
+            "occurrences": 3
+          },
+          {
+            "rid": "R-exh-n10-s202-temp-f00007-0006",
+            "content": "warm",
+            "canonical_station": "station-east",
+            "duplicate_stations": [
+              "station-east",
+              "station-south"
+            ],
+            "occurrences": 3
+          }
+        ],
+        "bad_timestamps": [
+          {
+            "receipt": {
+              "rid": "BAD-exh-n10-s202-002",
+              "window": "exh-n10-s202",
+              "channel": "current",
+              "station": "station-east",
+              "timestamp": "170000000000000000",
+              "content": "off"
+            },
+            "reason": "frame_out_of_range",
+            "detail": "converted frame 34000000000000000 outside [0,9]"
+          },
+          {
+            "receipt": {
+              "rid": "BAD-exh-n10-s202-003",
+              "window": "exh-n10-s202",
+              "channel": "pressure",
+              "station": "station-north",
+              "timestamp": "",
+              "content": "spike"
+            },
+            "reason": "bad_timestamp",
+            "detail": "empty_timestamp"
+          },
+          {
+            "receipt": {
+              "rid": "BAD-exh-n10-s202-000",
+              "window": "exh-n10-s202",
+              "channel": "temp",
+              "station": "station-north",
+              "timestamp": "not-a-timestamp",
+              "content": "cool"
+            },
+            "reason": "bad_timestamp",
+            "detail": "unparseable_timestamp"
+          },
+          {
+            "receipt": {
+              "rid": "BADCONTENT-exh-n10-s202",
+              "window": "exh-n10-s202",
+              "channel": "temp",
+              "station": "station-north",
+              "timestamp": 1700000000,
+              "content": "??unregistered??"
+            },
+            "reason": "unknown_content",
+            "detail": "content '??unregistered??' not registered for channel 'temp'"
+          },
+          {
+            "receipt": {
+              "rid": "BAD-exh-n10-s202-001",
+              "window": "exh-n10-s202",
+              "channel": "vibration",
+              "station": "station-south",
+              "timestamp": "nan",
+              "content": "mid"
+            },
+            "reason": "bad_timestamp",
+            "detail": "non_finite_timestamp"
+          }
+        ],
+        "identity_conflicts": [
+          {
+            "rid": "CONF-exh-n10-s202-000",
+            "contents": [
+              "cool",
+              "hot"
+            ],
+            "stations": [
+              "station-north",
+              "station-south"
+            ],
+            "receipts": [
+              {
+                "rid": "CONF-exh-n10-s202-000",
+                "window": "exh-n10-s202",
+                "channel": "temp",
+                "station": "station-north",
+                "timestamp": 1700000005,
+                "content": "cool"
+              },
+              {
+                "rid": "CONF-exh-n10-s202-000",
+                "window": "exh-n10-s202",
+                "channel": "temp",
+                "station": "station-south",
+                "timestamp": 1700000005,
+                "content": "hot"
+              }
+            ]
+          },
+          {
+            "rid": "CONF-exh-n10-s202-001",
+            "contents": [
+              "high",
+              "low"
+            ],
+            "stations": [
+              "station-south",
+              "station-north"
+            ],
+            "receipts": [
+              {
+                "rid": "CONF-exh-n10-s202-001",
+                "window": "exh-n10-s202",
+                "channel": "vibration",
+                "station": "station-south",
+                "timestamp": 1700000008000,
+                "content": "high"
+              },
+              {
+                "rid": "CONF-exh-n10-s202-001",
+                "window": "exh-n10-s202",
+                "channel": "vibration",
+                "station": "station-north",
+                "timestamp": 1700000008000,
+                "content": "low"
+              }
+            ]
+          }
+        ],
+        "clean": [
+          {
+            "rid": "R-exh-n10-s202-temp-f00001-0000",
+            "window": "exh-n10-s202",
+            "channel": "temp",
+            "station": "station-north",
+            "frame": 1,
+            "content": "warm"
+          },
+          {
+            "rid": "R-exh-n10-s202-temp-f00002-0001",
+            "window": "exh-n10-s202",
+            "channel": "temp",
+            "station": "station-east",
+            "frame": 2,
+            "content": "warm"
+          },
+          {
+            "rid": "R-exh-n10-s202-temp-f00003-0002",
+            "window": "exh-n10-s202",
+            "channel": "temp",
+            "station": "station-south",
+            "frame": 3,
+            "content": "hot"
+          },
+          {
+            "rid": "R-exh-n10-s202-temp-same-0032",
+            "window": "exh-n10-s202",
+            "channel": "temp",
+            "station": "station-north",
+            "frame": 3,
+            "content": "hot"
+          },
+          {
+            "rid": "R-exh-n10-s202-temp-f00004-0003",
+            "window": "exh-n10-s202",
+            "channel": "temp",
+            "station": "station-east",
+            "frame": 4,
+            "content": "cool"
+          },
+          {
+            "rid": "R-exh-n10-s202-temp-f00005-0004",
+            "window": "exh-n10-s202",
+            "channel": "temp",
+            "station": "station-north",
+            "frame": 5,
+            "content": "cool"
+          },
+          {
+            "rid": "R-exh-n10-s202-temp-f00006-0005",
+            "window": "exh-n10-s202",
+            "channel": "temp",
+            "station": "station-south",
+            "frame": 6,
+            "content": "cool"
+          },
+          {
+            "rid": "R-exh-n10-s202-temp-f00007-0006",
+            "window": "exh-n10-s202",
+            "channel": "temp",
+            "station": "station-east",
+            "frame": 7,
+            "content": "warm"
+          },
+          {
+            "rid": "R-exh-n10-s202-vibration-f00000-0007",
+            "window": "exh-n10-s202",
+            "channel": "vibration",
+            "station": "station-north",
+            "frame": 0,
+            "content": "mid"
+          },
+          {
+            "rid": "R-exh-n10-s202-vibration-f00001-0008",
+            "window": "exh-n10-s202",
+            "channel": "vibration",
+            "station": "station-north",
+            "frame": 1,
+            "content": "mid"
+          },
+          {
+            "rid": "R-exh-n10-s202-vibration-f00002-0009",
+            "window": "exh-n10-s202",
+            "channel": "vibration",
+            "station": "station-south",
+            "frame": 2,
+            "content": "mid"
+          },
+          {
+            "rid": "R-exh-n10-s202-vibration-f00003-0010",
+            "window": "exh-n10-s202",
+            "channel": "vibration",
+            "station": "station-east",
+            "frame": 3,
+            "content": "mid"
+          },
+          {
+            "rid": "R-exh-n10-s202-vibration-f00004-0011",
+            "window": "exh-n10-s202",
+            "channel": "vibration",
+            "station": "station-south",
+            "frame": 4,
+            "content": "high"
+          },
+          {
+            "rid": "R-exh-n10-s202-vibration-f00006-0012",
+            "window": "exh-n10-s202",
+            "channel": "vibration",
+            "station": "station-south",
+            "frame": 6,
+            "content": "low"
+          },
+          {
+            "rid": "R-exh-n10-s202-vibration-f00009-0013",
+            "window": "exh-n10-s202",
+            "channel": "vibration",
+            "station": "station-north",
+            "frame": 9,
+            "content": "mid"
+          },
+          {
+            "rid": "R-exh-n10-s202-current-f00000-0014",
+            "window": "exh-n10-s202",
+            "channel": "current",
+            "station": "station-south",
+            "frame": 0,
+            "content": "nominal"
+          },
+          {
+            "rid": "R-exh-n10-s202-current-same-0031",
+            "window": "exh-n10-s202",
+            "channel": "current",
+            "station": "station-north",
+            "frame": 0,
+            "content": "nominal"
+          },
+          {
+            "rid": "R-exh-n10-s202-current-f00001-0015",
+            "window": "exh-n10-s202",
+            "channel": "current",
+            "station": "station-south",
+            "frame": 1,
+            "content": "nominal"
+          },
+          {
+            "rid": "R-exh-n10-s202-current-f00002-0016",
+            "window": "exh-n10-s202",
+            "channel": "current",
+            "station": "station-east",
+            "frame": 2,
+            "content": "nominal"
+          },
+          {
+            "rid": "R-exh-n10-s202-current-f00004-0017",
+            "window": "exh-n10-s202",
+            "channel": "current",
+            "station": "station-south",
+            "frame": 4,
+            "content": "off"
+          },
+          {
+            "rid": "R-exh-n10-s202-current-f00005-0018",
+            "window": "exh-n10-s202",
+            "channel": "current",
+            "station": "station-east",
+            "frame": 5,
+            "content": "nominal"
+          },
+          {
+            "rid": "R-exh-n10-s202-current-f00006-0019",
+            "window": "exh-n10-s202",
+            "channel": "current",
+            "station": "station-north",
+            "frame": 6,
+            "content": "nominal"
+          },
+          {
+            "rid": "R-exh-n10-s202-current-same-0030",
+            "window": "exh-n10-s202",
+            "channel": "current",
+            "station": "station-north",
+            "frame": 6,
+            "content": "off"
+          },
+          {
+            "rid": "R-exh-n10-s202-current-f00007-0020",
+            "window": "exh-n10-s202",
+            "channel": "current",
+            "station": "station-south",
+            "frame": 7,
+            "content": "off"
+          },
+          {
+            "rid": "R-exh-n10-s202-current-f00009-0021",
+            "window": "exh-n10-s202",
+            "channel": "current",
+            "station": "station-east",
+            "frame": 9,
+            "content": "over"
+          },
+          {
+            "rid": "R-exh-n10-s202-pressure-f00001-0022",
+            "window": "exh-n10-s202",
+            "channel": "pressure",
+            "station": "station-east",
+            "frame": 1,
+            "content": "drift"
+          },
+          {
+            "rid": "R-exh-n10-s202-pressure-f00002-0023",
+            "window": "exh-n10-s202",
+            "channel": "pressure",
+            "station": "station-north",
+            "frame": 2,
+            "content": "drift"
+          },
+          {
+            "rid": "R-exh-n10-s202-pressure-f00003-0024",
+            "window": "exh-n10-s202",
+            "channel": "pressure",
+            "station": "station-north",
+            "frame": 3,
+            "content": "spike"
+          },
+          {
+            "rid": "R-exh-n10-s202-pressure-f00004-0025",
+            "window": "exh-n10-s202",
+            "channel": "pressure",
+            "station": "station-east",
+            "frame": 4,
+            "content": "stable"
+          },
+          {
+            "rid": "R-exh-n10-s202-pressure-f00005-0026",
+            "window": "exh-n10-s202",
+            "channel": "pressure",
+            "station": "station-south",
+            "frame": 5,
+            "content": "stable"
+          },
+          {
+            "rid": "R-exh-n10-s202-pressure-f00006-0027",
+            "window": "exh-n10-s202",
+            "channel": "pressure",
+            "station": "station-north",
+            "frame": 6,
+            "content": "stable"
+          },
+          {
+            "rid": "R-exh-n10-s202-pressure-f00007-0028",
+            "window": "exh-n10-s202",
+            "channel": "pressure",
+            "station": "station-east",
+            "frame": 7,
+            "content": "drift"
+          },
+          {
+            "rid": "R-exh-n10-s202-pressure-f00009-0029",
+            "window": "exh-n10-s202",
+            "channel": "pressure",
+            "station": "station-south",
+            "frame": 9,
+            "content": "drift"
+          }
+        ]
+      },
+      "evidence": {
+        "log_mass": -29.027228448411734,
+        "mass": 2.475340000464722e-13,
+        "supported": true
+      },
+      "reference_evidence": {
+        "n": 10,
+        "path_count": 11370,
+        "evidence_mass": 2.4753400004647377e-13,
+        "log_evidence": -29.027228448411726,
+        "interval_probability": {
+          "temp#0": 0.006223953052441192,
+          "temp#1": 0.9524338370591264,
+          "temp#2": 0.0,
+          "temp#3": 0.9993986353000757,
+          "temp#4": 0.0060463997876771015,
+          "temp#5": 0.00676344713594181,
+          "temp#6": 0.45027738727450745,
+          "vibration#0": 0.002144772337765447,
+          "vibration#1": 0.006223953052441192,
+          "vibration#2": 0.9524338370591264,
+          "vibration#3": 0.9993986353000757,
+          "vibration#4": 0.007805326377562704,
+          "vibration#5": 0.9991089962527409,
+          "current#0": 0.0,
+          "current#1": 0.002144772337765447,
+          "current#2": 0.006223953052441192,
+          "current#3": 0.9994091195343057,
+          "current#4": 0.0060463997876771015,
+          "current#5": 0.00676344713594181,
+          "current#6": 0.0,
+          "current#7": 0.45027738727450745,
+          "current#8": 0.6700094296532296,
+          "pressure#0": 0.006223953052441192,
+          "pressure#1": 0.9524338370591264,
+          "pressure#2": 0.9993986353000757,
+          "pressure#3": 0.0060463997876771015,
+          "pressure#4": 0.00676344713594181,
+          "pressure#5": 0.45027738727450745,
+          "pressure#6": 0.6700094296532296
+        }
+      },
+      "pair_count": 29,
+      "max_pair_rel_err": 7.746350803139296e-15,
+      "max_pair_abs_err": 3.774758283725532e-15,
+      "archive_bytes": 9799,
+      "query_max_bytes": 303,
+      "quota_bytes": 1472,
+      "case_ok": true
+    },
+    {
+      "window_id": "exh-n12-s303",
+      "scheme": "station",
+      "n": 12,
+      "seed": 303,
+      "raw": {
+        "duplicates": 6,
+        "same_frame": 3,
+        "bad_timestamp": 4,
+        "identity_conflicts": 2,
+        "unknown_content": 1
+      },
+      "reconciliation": {
+        "window": "exh-n12-s303",
+        "frames": 12,
+        "raw_count": 52,
+        "clean_count": 37,
+        "duplicate_count": 6,
+        "duplicate_groups": 4,
+        "bad_count": 5,
+        "conflict_count": 2,
+        "channels": {
+          "temp": 12,
+          "vibration": 5,
+          "current": 8,
+          "pressure": 12
+        },
+        "duplicates": [
+          {
+            "rid": "R-exh-n12-s303-current-f00001-0015",
+            "content": "off",
+            "canonical_station": "station-east",
+            "duplicate_stations": [
+              "station-north",
+              "station-south"
+            ],
+            "occurrences": 3
+          },
+          {
+            "rid": "R-exh-n12-s303-current-f00006-0017",
+            "content": "nominal",
+            "canonical_station": "station-east",
+            "duplicate_stations": [
+              "station-north",
+              "station-south"
+            ],
+            "occurrences": 3
+          },
+          {
+            "rid": "R-exh-n12-s303-current-f00011-0021",
+            "content": "over",
+            "canonical_station": "station-east",
+            "duplicate_stations": [
+              "station-north"
+            ],
+            "occurrences": 2
+          },
+          {
+            "rid": "R-exh-n12-s303-temp-f00011-0009",
+            "content": "hot",
+            "canonical_station": "station-east",
+            "duplicate_stations": [
+              "station-south"
+            ],
+            "occurrences": 2
+          }
+        ],
+        "bad_timestamps": [
+          {
+            "receipt": {
+              "rid": "BAD-exh-n12-s303-002",
+              "window": "exh-n12-s303",
+              "channel": "current",
+              "station": "station-east",
+              "timestamp": "170000000000000000",
+              "content": "off"
+            },
+            "reason": "frame_out_of_range",
+            "detail": "converted frame 34000000000000000 outside [0,11]"
+          },
+          {
+            "receipt": {
+              "rid": "BAD-exh-n12-s303-003",
+              "window": "exh-n12-s303",
+              "channel": "pressure",
+              "station": "station-north",
+              "timestamp": "",
+              "content": "drift"
+            },
+            "reason": "bad_timestamp",
+            "detail": "empty_timestamp"
+          },
+          {
+            "receipt": {
+              "rid": "BAD-exh-n12-s303-000",
+              "window": "exh-n12-s303",
+              "channel": "temp",
+              "station": "station-north",
+              "timestamp": "not-a-timestamp",
+              "content": "warm"
+            },
+            "reason": "bad_timestamp",
+            "detail": "unparseable_timestamp"
+          },
+          {
+            "receipt": {
+              "rid": "BADCONTENT-exh-n12-s303",
+              "window": "exh-n12-s303",
+              "channel": "temp",
+              "station": "station-north",
+              "timestamp": 1700000000,
+              "content": "??unregistered??"
+            },
+            "reason": "unknown_content",
+            "detail": "content '??unregistered??' not registered for channel 'temp'"
+          },
+          {
+            "receipt": {
+              "rid": "BAD-exh-n12-s303-001",
+              "window": "exh-n12-s303",
+              "channel": "vibration",
+              "station": "station-south",
+              "timestamp": "nan",
+              "content": "high"
+            },
+            "reason": "bad_timestamp",
+            "detail": "non_finite_timestamp"
+          }
+        ],
+        "identity_conflicts": [
+          {
+            "rid": "CONF-exh-n12-s303-000",
+            "contents": [
+              "cool",
+              "hot"
+            ],
+            "stations": [
+              "station-north",
+              "station-south"
+            ],
+            "receipts": [
+              {
+                "rid": "CONF-exh-n12-s303-000",
+                "window": "exh-n12-s303",
+                "channel": "temp",
+                "station": "station-north",
+                "timestamp": 1700000006,
+                "content": "cool"
+              },
+              {
+                "rid": "CONF-exh-n12-s303-000",
+                "window": "exh-n12-s303",
+                "channel": "temp",
+                "station": "station-south",
+                "timestamp": 1700000006,
+                "content": "hot"
+              }
+            ]
+          },
+          {
+            "rid": "CONF-exh-n12-s303-001",
+            "contents": [
+              "high",
+              "low"
+            ],
+            "stations": [
+              "station-south",
+              "station-north"
+            ],
+            "receipts": [
+              {
+                "rid": "CONF-exh-n12-s303-001",
+                "window": "exh-n12-s303",
+                "channel": "vibration",
+                "station": "station-south",
+                "timestamp": 1700000003000,
+                "content": "high"
+              },
+              {
+                "rid": "CONF-exh-n12-s303-001",
+                "window": "exh-n12-s303",
+                "channel": "vibration",
+                "station": "station-north",
+                "timestamp": 1700000003000,
+                "content": "low"
+              }
+            ]
+          }
+        ],
+        "clean": [
+          {
+            "rid": "R-exh-n12-s303-temp-f00000-0000",
+            "window": "exh-n12-s303",
+            "channel": "temp",
+            "station": "station-south",
+            "frame": 0,
+            "content": "cool"
+          },
+          {
+            "rid": "R-exh-n12-s303-temp-f00001-0001",
+            "window": "exh-n12-s303",
+            "channel": "temp",
+            "station": "station-east",
+            "frame": 1,
+            "content": "cool"
+          },
+          {
+            "rid": "R-exh-n12-s303-temp-same-0035",
+            "window": "exh-n12-s303",
+            "channel": "temp",
+            "station": "station-east",
+            "frame": 1,
+            "content": "cool"
+          },
+          {
+            "rid": "R-exh-n12-s303-temp-f00003-0002",
+            "window": "exh-n12-s303",
+            "channel": "temp",
+            "station": "station-east",
+            "frame": 3,
+            "content": "cool"
+          },
+          {
+            "rid": "R-exh-n12-s303-temp-f00004-0003",
+            "window": "exh-n12-s303",
+            "channel": "temp",
+            "station": "station-east",
+            "frame": 4,
+            "content": "warm"
+          },
+          {
+            "rid": "R-exh-n12-s303-temp-f00005-0004",
+            "window": "exh-n12-s303",
+            "channel": "temp",
+            "station": "station-north",
+            "frame": 5,
+            "content": "warm"
+          },
+          {
+            "rid": "R-exh-n12-s303-temp-f00007-0005",
+            "window": "exh-n12-s303",
+            "channel": "temp",
+            "station": "station-north",
+            "frame": 7,
+            "content": "warm"
+          },
+          {
+            "rid": "R-exh-n12-s303-temp-same-0036",
+            "window": "exh-n12-s303",
+            "channel": "temp",
+            "station": "station-east",
+            "frame": 7,
+            "content": "hot"
+          },
+          {
+            "rid": "R-exh-n12-s303-temp-f00008-0006",
+            "window": "exh-n12-s303",
+            "channel": "temp",
+            "station": "station-north",
+            "frame": 8,
+            "content": "warm"
+          },
+          {
+            "rid": "R-exh-n12-s303-temp-f00009-0007",
+            "window": "exh-n12-s303",
+            "channel": "temp",
+            "station": "station-north",
+            "frame": 9,
+            "content": "warm"
+          },
+          {
+            "rid": "R-exh-n12-s303-temp-f00010-0008",
+            "window": "exh-n12-s303",
+            "channel": "temp",
+            "station": "station-east",
+            "frame": 10,
+            "content": "hot"
+          },
+          {
+            "rid": "R-exh-n12-s303-temp-f00011-0009",
+            "window": "exh-n12-s303",
+            "channel": "temp",
+            "station": "station-east",
+            "frame": 11,
+            "content": "hot"
+          },
+          {
+            "rid": "R-exh-n12-s303-vibration-f00002-0010",
+            "window": "exh-n12-s303",
+            "channel": "vibration",
+            "station": "station-south",
+            "frame": 2,
+            "content": "high"
+          },
+          {
+            "rid": "R-exh-n12-s303-vibration-f00004-0011",
+            "window": "exh-n12-s303",
+            "channel": "vibration",
+            "station": "station-east",
+            "frame": 4,
+            "content": "low"
+          },
+          {
+            "rid": "R-exh-n12-s303-vibration-f00005-0012",
+            "window": "exh-n12-s303",
+            "channel": "vibration",
+            "station": "station-east",
+            "frame": 5,
+            "content": "mid"
+          },
+          {
+            "rid": "R-exh-n12-s303-vibration-f00006-0013",
+            "window": "exh-n12-s303",
+            "channel": "vibration",
+            "station": "station-south",
+            "frame": 6,
+            "content": "mid"
+          },
+          {
+            "rid": "R-exh-n12-s303-vibration-f00007-0014",
+            "window": "exh-n12-s303",
+            "channel": "vibration",
+            "station": "station-north",
+            "frame": 7,
+            "content": "high"
+          },
+          {
+            "rid": "R-exh-n12-s303-current-f00001-0015",
+            "window": "exh-n12-s303",
+            "channel": "current",
+            "station": "station-east",
+            "frame": 1,
+            "content": "off"
+          },
+          {
+            "rid": "R-exh-n12-s303-current-f00002-0016",
+            "window": "exh-n12-s303",
+            "channel": "current",
+            "station": "station-east",
+            "frame": 2,
+            "content": "nominal"
+          },
+          {
+            "rid": "R-exh-n12-s303-current-f00006-0017",
+            "window": "exh-n12-s303",
+            "channel": "current",
+            "station": "station-east",
+            "frame": 6,
+            "content": "nominal"
+          },
+          {
+            "rid": "R-exh-n12-s303-current-f00007-0018",
+            "window": "exh-n12-s303",
+            "channel": "current",
+            "station": "station-south",
+            "frame": 7,
+            "content": "nominal"
+          },
+          {
+            "rid": "R-exh-n12-s303-current-f00008-0019",
+            "window": "exh-n12-s303",
+            "channel": "current",
+            "station": "station-east",
+            "frame": 8,
+            "content": "nominal"
+          },
+          {
+            "rid": "R-exh-n12-s303-current-f00010-0020",
+            "window": "exh-n12-s303",
+            "channel": "current",
+            "station": "station-east",
+            "frame": 10,
+            "content": "over"
+          },
+          {
+            "rid": "R-exh-n12-s303-current-same-0034",
+            "window": "exh-n12-s303",
+            "channel": "current",
+            "station": "station-east",
+            "frame": 10,
+            "content": "over"
+          },
+          {
+            "rid": "R-exh-n12-s303-current-f00011-0021",
+            "window": "exh-n12-s303",
+            "channel": "current",
+            "station": "station-east",
+            "frame": 11,
+            "content": "over"
+          },
+          {
+            "rid": "R-exh-n12-s303-pressure-f00000-0022",
+            "window": "exh-n12-s303",
+            "channel": "pressure",
+            "station": "station-east",
+            "frame": 0,
+            "content": "drift"
+          },
+          {
+            "rid": "R-exh-n12-s303-pressure-f00001-0023",
+            "window": "exh-n12-s303",
+            "channel": "pressure",
+            "station": "station-east",
+            "frame": 1,
+            "content": "stable"
+          },
+          {
+            "rid": "R-exh-n12-s303-pressure-f00002-0024",
+            "window": "exh-n12-s303",
+            "channel": "pressure",
+            "station": "station-east",
+            "frame": 2,
+            "content": "stable"
+          },
+          {
+            "rid": "R-exh-n12-s303-pressure-f00003-0025",
+            "window": "exh-n12-s303",
+            "channel": "pressure",
+            "station": "station-north",
+            "frame": 3,
+            "content": "stable"
+          },
+          {
+            "rid": "R-exh-n12-s303-pressure-f00004-0026",
+            "window": "exh-n12-s303",
+            "channel": "pressure",
+            "station": "station-south",
+            "frame": 4,
+            "content": "stable"
+          },
+          {
+            "rid": "R-exh-n12-s303-pressure-f00005-0027",
+            "window": "exh-n12-s303",
+            "channel": "pressure",
+            "station": "station-north",
+            "frame": 5,
+            "content": "drift"
+          },
+          {
+            "rid": "R-exh-n12-s303-pressure-f00006-0028",
+            "window": "exh-n12-s303",
+            "channel": "pressure",
+            "station": "station-south",
+            "frame": 6,
+            "content": "drift"
+          },
+          {
+            "rid": "R-exh-n12-s303-pressure-f00007-0029",
+            "window": "exh-n12-s303",
+            "channel": "pressure",
+            "station": "station-south",
+            "frame": 7,
+            "content": "drift"
+          },
+          {
+            "rid": "R-exh-n12-s303-pressure-f00008-0030",
+            "window": "exh-n12-s303",
+            "channel": "pressure",
+            "station": "station-east",
+            "frame": 8,
+            "content": "drift"
+          },
+          {
+            "rid": "R-exh-n12-s303-pressure-f00009-0031",
+            "window": "exh-n12-s303",
+            "channel": "pressure",
+            "station": "station-east",
+            "frame": 9,
+            "content": "drift"
+          },
+          {
+            "rid": "R-exh-n12-s303-pressure-f00010-0032",
+            "window": "exh-n12-s303",
+            "channel": "pressure",
+            "station": "station-east",
+            "frame": 10,
+            "content": "spike"
+          },
+          {
+            "rid": "R-exh-n12-s303-pressure-f00011-0033",
+            "window": "exh-n12-s303",
+            "channel": "pressure",
+            "station": "station-north",
+            "frame": 11,
+            "content": "spike"
+          }
+        ]
+      },
+      "evidence": {
+        "log_mass": -27.667325277785807,
+        "mass": 9.643469313169231e-13,
+        "supported": true
+      },
+      "reference_evidence": {
+        "n": 12,
+        "path_count": 151501,
+        "evidence_mass": 9.643469313169173e-13,
+        "log_evidence": -27.667325277785814,
+        "interval_probability": {
+          "temp#0": 0.007544375721538167,
+          "temp#1": 0.0,
+          "temp#2": 0.5504069907315025,
+          "temp#3": 0.03981706404453027,
+          "temp#4": 0.9744237269250688,
+          "temp#5": 0.02285644718896241,
+          "temp#6": 0.0,
+          "temp#7": 0.009298441874682723,
+          "temp#8": 0.11265913212782187,
+          "temp#9": 0.8923021376178705,
+          "temp#10": 0.00012454645529797186,
+          "vibration#0": 0.5558738071539192,
+          "vibration#1": 0.9744237269250688,
+          "vibration#2": 0.0163214741831259,
+          "vibration#3": 0.007645521770444219,
+          "current#0": 0.5496768072331324,
+          "current#1": 0.9996195925784276,
+          "current#2": 0.007645521770444219,
+          "current#3": 0.009298441874682723,
+          "current#4": 0.9981064531797723,
+          "current#5": 0.0,
+          "current#6": 0.00012454645529797186,
+          "pressure#0": 0.007544375721538167,
+          "pressure#1": 0.5496768072331324,
+          "pressure#2": 0.5217941523739634,
+          "pressure#3": 0.03981706404453027,
+          "pressure#4": 0.9744237269250688,
+          "pressure#5": 0.0163214741831259,
+          "pressure#6": 0.007645521770444219,
+          "pressure#7": 0.009298441874682723,
+          "pressure#8": 0.11265913212782187,
+          "pressure#9": 0.8923021376178705,
+          "pressure#10": 0.00012454645529797186
+        }
+      },
+      "pair_count": 33,
+      "max_pair_rel_err": 7.667851437526046e-15,
+      "max_pair_abs_err": 4.440892098500626e-15,
+      "archive_bytes": 10519,
+      "query_max_bytes": 303,
+      "quota_bytes": 1472,
+      "case_ok": true
+    },
+    {
+      "window_id": "exh-n12-s303",
+      "scheme": "hash",
+      "n": 12,
+      "seed": 303,
+      "raw": {
+        "duplicates": 6,
+        "same_frame": 3,
+        "bad_timestamp": 4,
+        "identity_conflicts": 2,
+        "unknown_content": 1
+      },
+      "reconciliation": {
+        "window": "exh-n12-s303",
+        "frames": 12,
+        "raw_count": 52,
+        "clean_count": 37,
+        "duplicate_count": 6,
+        "duplicate_groups": 4,
+        "bad_count": 5,
+        "conflict_count": 2,
+        "channels": {
+          "temp": 12,
+          "vibration": 5,
+          "current": 8,
+          "pressure": 12
+        },
+        "duplicates": [
+          {
+            "rid": "R-exh-n12-s303-current-f00001-0015",
+            "content": "off",
+            "canonical_station": "station-east",
+            "duplicate_stations": [
+              "station-north",
+              "station-south"
+            ],
+            "occurrences": 3
+          },
+          {
+            "rid": "R-exh-n12-s303-current-f00006-0017",
+            "content": "nominal",
+            "canonical_station": "station-east",
+            "duplicate_stations": [
+              "station-north",
+              "station-south"
+            ],
+            "occurrences": 3
+          },
+          {
+            "rid": "R-exh-n12-s303-current-f00011-0021",
+            "content": "over",
+            "canonical_station": "station-east",
+            "duplicate_stations": [
+              "station-north"
+            ],
+            "occurrences": 2
+          },
+          {
+            "rid": "R-exh-n12-s303-temp-f00011-0009",
+            "content": "hot",
+            "canonical_station": "station-east",
+            "duplicate_stations": [
+              "station-south"
+            ],
+            "occurrences": 2
+          }
+        ],
+        "bad_timestamps": [
+          {
+            "receipt": {
+              "rid": "BAD-exh-n12-s303-002",
+              "window": "exh-n12-s303",
+              "channel": "current",
+              "station": "station-east",
+              "timestamp": "170000000000000000",
+              "content": "off"
+            },
+            "reason": "frame_out_of_range",
+            "detail": "converted frame 34000000000000000 outside [0,11]"
+          },
+          {
+            "receipt": {
+              "rid": "BAD-exh-n12-s303-003",
+              "window": "exh-n12-s303",
+              "channel": "pressure",
+              "station": "station-north",
+              "timestamp": "",
+              "content": "drift"
+            },
+            "reason": "bad_timestamp",
+            "detail": "empty_timestamp"
+          },
+          {
+            "receipt": {
+              "rid": "BAD-exh-n12-s303-000",
+              "window": "exh-n12-s303",
+              "channel": "temp",
+              "station": "station-north",
+              "timestamp": "not-a-timestamp",
+              "content": "warm"
+            },
+            "reason": "bad_timestamp",
+            "detail": "unparseable_timestamp"
+          },
+          {
+            "receipt": {
+              "rid": "BADCONTENT-exh-n12-s303",
+              "window": "exh-n12-s303",
+              "channel": "temp",
+              "station": "station-north",
+              "timestamp": 1700000000,
+              "content": "??unregistered??"
+            },
+            "reason": "unknown_content",
+            "detail": "content '??unregistered??' not registered for channel 'temp'"
+          },
+          {
+            "receipt": {
+              "rid": "BAD-exh-n12-s303-001",
+              "window": "exh-n12-s303",
+              "channel": "vibration",
+              "station": "station-south",
+              "timestamp": "nan",
+              "content": "high"
+            },
+            "reason": "bad_timestamp",
+            "detail": "non_finite_timestamp"
+          }
+        ],
+        "identity_conflicts": [
+          {
+            "rid": "CONF-exh-n12-s303-000",
+            "contents": [
+              "cool",
+              "hot"
+            ],
+            "stations": [
+              "station-north",
+              "station-south"
+            ],
+            "receipts": [
+              {
+                "rid": "CONF-exh-n12-s303-000",
+                "window": "exh-n12-s303",
+                "channel": "temp",
+                "station": "station-north",
+                "timestamp": 1700000006,
+                "content": "cool"
+              },
+              {
+                "rid": "CONF-exh-n12-s303-000",
+                "window": "exh-n12-s303",
+                "channel": "temp",
+                "station": "station-south",
+                "timestamp": 1700000006,
+                "content": "hot"
+              }
+            ]
+          },
+          {
+            "rid": "CONF-exh-n12-s303-001",
+            "contents": [
+              "high",
+              "low"
+            ],
+            "stations": [
+              "station-south",
+              "station-north"
+            ],
+            "receipts": [
+              {
+                "rid": "CONF-exh-n12-s303-001",
+                "window": "exh-n12-s303",
+                "channel": "vibration",
+                "station": "station-south",
+                "timestamp": 1700000003000,
+                "content": "high"
+              },
+              {
+                "rid": "CONF-exh-n12-s303-001",
+                "window": "exh-n12-s303",
+                "channel": "vibration",
+                "station": "station-north",
+                "timestamp": 1700000003000,
+                "content": "low"
+              }
+            ]
+          }
+        ],
+        "clean": [
+          {
+            "rid": "R-exh-n12-s303-temp-f00000-0000",
+            "window": "exh-n12-s303",
+            "channel": "temp",
+            "station": "station-south",
+            "frame": 0,
+            "content": "cool"
+          },
+          {
+            "rid": "R-exh-n12-s303-temp-f00001-0001",
+            "window": "exh-n12-s303",
+            "channel": "temp",
+            "station": "station-east",
+            "frame": 1,
+            "content": "cool"
+          },
+          {
+            "rid": "R-exh-n12-s303-temp-same-0035",
+            "window": "exh-n12-s303",
+            "channel": "temp",
+            "station": "station-east",
+            "frame": 1,
+            "content": "cool"
+          },
+          {
+            "rid": "R-exh-n12-s303-temp-f00003-0002",
+            "window": "exh-n12-s303",
+            "channel": "temp",
+            "station": "station-east",
+            "frame": 3,
+            "content": "cool"
+          },
+          {
+            "rid": "R-exh-n12-s303-temp-f00004-0003",
+            "window": "exh-n12-s303",
+            "channel": "temp",
+            "station": "station-east",
+            "frame": 4,
+            "content": "warm"
+          },
+          {
+            "rid": "R-exh-n12-s303-temp-f00005-0004",
+            "window": "exh-n12-s303",
+            "channel": "temp",
+            "station": "station-north",
+            "frame": 5,
+            "content": "warm"
+          },
+          {
+            "rid": "R-exh-n12-s303-temp-f00007-0005",
+            "window": "exh-n12-s303",
+            "channel": "temp",
+            "station": "station-north",
+            "frame": 7,
+            "content": "warm"
+          },
+          {
+            "rid": "R-exh-n12-s303-temp-same-0036",
+            "window": "exh-n12-s303",
+            "channel": "temp",
+            "station": "station-east",
+            "frame": 7,
+            "content": "hot"
+          },
+          {
+            "rid": "R-exh-n12-s303-temp-f00008-0006",
+            "window": "exh-n12-s303",
+            "channel": "temp",
+            "station": "station-north",
+            "frame": 8,
+            "content": "warm"
+          },
+          {
+            "rid": "R-exh-n12-s303-temp-f00009-0007",
+            "window": "exh-n12-s303",
+            "channel": "temp",
+            "station": "station-north",
+            "frame": 9,
+            "content": "warm"
+          },
+          {
+            "rid": "R-exh-n12-s303-temp-f00010-0008",
+            "window": "exh-n12-s303",
+            "channel": "temp",
+            "station": "station-east",
+            "frame": 10,
+            "content": "hot"
+          },
+          {
+            "rid": "R-exh-n12-s303-temp-f00011-0009",
+            "window": "exh-n12-s303",
+            "channel": "temp",
+            "station": "station-east",
+            "frame": 11,
+            "content": "hot"
+          },
+          {
+            "rid": "R-exh-n12-s303-vibration-f00002-0010",
+            "window": "exh-n12-s303",
+            "channel": "vibration",
+            "station": "station-south",
+            "frame": 2,
+            "content": "high"
+          },
+          {
+            "rid": "R-exh-n12-s303-vibration-f00004-0011",
+            "window": "exh-n12-s303",
+            "channel": "vibration",
+            "station": "station-east",
+            "frame": 4,
+            "content": "low"
+          },
+          {
+            "rid": "R-exh-n12-s303-vibration-f00005-0012",
+            "window": "exh-n12-s303",
+            "channel": "vibration",
+            "station": "station-east",
+            "frame": 5,
+            "content": "mid"
+          },
+          {
+            "rid": "R-exh-n12-s303-vibration-f00006-0013",
+            "window": "exh-n12-s303",
+            "channel": "vibration",
+            "station": "station-south",
+            "frame": 6,
+            "content": "mid"
+          },
+          {
+            "rid": "R-exh-n12-s303-vibration-f00007-0014",
+            "window": "exh-n12-s303",
+            "channel": "vibration",
+            "station": "station-north",
+            "frame": 7,
+            "content": "high"
+          },
+          {
+            "rid": "R-exh-n12-s303-current-f00001-0015",
+            "window": "exh-n12-s303",
+            "channel": "current",
+            "station": "station-east",
+            "frame": 1,
+            "content": "off"
+          },
+          {
+            "rid": "R-exh-n12-s303-current-f00002-0016",
+            "window": "exh-n12-s303",
+            "channel": "current",
+            "station": "station-east",
+            "frame": 2,
+            "content": "nominal"
+          },
+          {
+            "rid": "R-exh-n12-s303-current-f00006-0017",
+            "window": "exh-n12-s303",
+            "channel": "current",
+            "station": "station-east",
+            "frame": 6,
+            "content": "nominal"
+          },
+          {
+            "rid": "R-exh-n12-s303-current-f00007-0018",
+            "window": "exh-n12-s303",
+            "channel": "current",
+            "station": "station-south",
+            "frame": 7,
+            "content": "nominal"
+          },
+          {
+            "rid": "R-exh-n12-s303-current-f00008-0019",
+            "window": "exh-n12-s303",
+            "channel": "current",
+            "station": "station-east",
+            "frame": 8,
+            "content": "nominal"
+          },
+          {
+            "rid": "R-exh-n12-s303-current-f00010-0020",
+            "window": "exh-n12-s303",
+            "channel": "current",
+            "station": "station-east",
+            "frame": 10,
+            "content": "over"
+          },
+          {
+            "rid": "R-exh-n12-s303-current-same-0034",
+            "window": "exh-n12-s303",
+            "channel": "current",
+            "station": "station-east",
+            "frame": 10,
+            "content": "over"
+          },
+          {
+            "rid": "R-exh-n12-s303-current-f00011-0021",
+            "window": "exh-n12-s303",
+            "channel": "current",
+            "station": "station-east",
+            "frame": 11,
+            "content": "over"
+          },
+          {
+            "rid": "R-exh-n12-s303-pressure-f00000-0022",
+            "window": "exh-n12-s303",
+            "channel": "pressure",
+            "station": "station-east",
+            "frame": 0,
+            "content": "drift"
+          },
+          {
+            "rid": "R-exh-n12-s303-pressure-f00001-0023",
+            "window": "exh-n12-s303",
+            "channel": "pressure",
+            "station": "station-east",
+            "frame": 1,
+            "content": "stable"
+          },
+          {
+            "rid": "R-exh-n12-s303-pressure-f00002-0024",
+            "window": "exh-n12-s303",
+            "channel": "pressure",
+            "station": "station-east",
+            "frame": 2,
+            "content": "stable"
+          },
+          {
+            "rid": "R-exh-n12-s303-pressure-f00003-0025",
+            "window": "exh-n12-s303",
+            "channel": "pressure",
+            "station": "station-north",
+            "frame": 3,
+            "content": "stable"
+          },
+          {
+            "rid": "R-exh-n12-s303-pressure-f00004-0026",
+            "window": "exh-n12-s303",
+            "channel": "pressure",
+            "station": "station-south",
+            "frame": 4,
+            "content": "stable"
+          },
+          {
+            "rid": "R-exh-n12-s303-pressure-f00005-0027",
+            "window": "exh-n12-s303",
+            "channel": "pressure",
+            "station": "station-north",
+            "frame": 5,
+            "content": "drift"
+          },
+          {
+            "rid": "R-exh-n12-s303-pressure-f00006-0028",
+            "window": "exh-n12-s303",
+            "channel": "pressure",
+            "station": "station-south",
+            "frame": 6,
+            "content": "drift"
+          },
+          {
+            "rid": "R-exh-n12-s303-pressure-f00007-0029",
+            "window": "exh-n12-s303",
+            "channel": "pressure",
+            "station": "station-south",
+            "frame": 7,
+            "content": "drift"
+          },
+          {
+            "rid": "R-exh-n12-s303-pressure-f00008-0030",
+            "window": "exh-n12-s303",
+            "channel": "pressure",
+            "station": "station-east",
+            "frame": 8,
+            "content": "drift"
+          },
+          {
+            "rid": "R-exh-n12-s303-pressure-f00009-0031",
+            "window": "exh-n12-s303",
+            "channel": "pressure",
+            "station": "station-east",
+            "frame": 9,
+            "content": "drift"
+          },
+          {
+            "rid": "R-exh-n12-s303-pressure-f00010-0032",
+            "window": "exh-n12-s303",
+            "channel": "pressure",
+            "station": "station-east",
+            "frame": 10,
+            "content": "spike"
+          },
+          {
+            "rid": "R-exh-n12-s303-pressure-f00011-0033",
+            "window": "exh-n12-s303",
+            "channel": "pressure",
+            "station": "station-north",
+            "frame": 11,
+            "content": "spike"
+          }
+        ]
+      },
+      "evidence": {
+        "log_mass": -27.667325277785807,
+        "mass": 9.643469313169231e-13,
+        "supported": true
+      },
+      "reference_evidence": {
+        "n": 12,
+        "path_count": 151501,
+        "evidence_mass": 9.643469313169173e-13,
+        "log_evidence": -27.667325277785814,
+        "interval_probability": {
+          "temp#0": 0.007544375721538167,
+          "temp#1": 0.0,
+          "temp#2": 0.5504069907315025,
+          "temp#3": 0.03981706404453027,
+          "temp#4": 0.9744237269250688,
+          "temp#5": 0.02285644718896241,
+          "temp#6": 0.0,
+          "temp#7": 0.009298441874682723,
+          "temp#8": 0.11265913212782187,
+          "temp#9": 0.8923021376178705,
+          "temp#10": 0.00012454645529797186,
+          "vibration#0": 0.5558738071539192,
+          "vibration#1": 0.9744237269250688,
+          "vibration#2": 0.0163214741831259,
+          "vibration#3": 0.007645521770444219,
+          "current#0": 0.5496768072331324,
+          "current#1": 0.9996195925784276,
+          "current#2": 0.007645521770444219,
+          "current#3": 0.009298441874682723,
+          "current#4": 0.9981064531797723,
+          "current#5": 0.0,
+          "current#6": 0.00012454645529797186,
+          "pressure#0": 0.007544375721538167,
+          "pressure#1": 0.5496768072331324,
+          "pressure#2": 0.5217941523739634,
+          "pressure#3": 0.03981706404453027,
+          "pressure#4": 0.9744237269250688,
+          "pressure#5": 0.0163214741831259,
+          "pressure#6": 0.007645521770444219,
+          "pressure#7": 0.009298441874682723,
+          "pressure#8": 0.11265913212782187,
+          "pressure#9": 0.8923021376178705,
+          "pressure#10": 0.00012454645529797186
+        }
+      },
+      "pair_count": 33,
+      "max_pair_rel_err": 7.667851437526046e-15,
+      "max_pair_abs_err": 4.440892098500626e-15,
+      "archive_bytes": 10516,
+      "query_max_bytes": 303,
+      "quota_bytes": 1472,
+      "case_ok": true
+    }
+  ],
+  "precision_probes": [
+    {
+      "name": "rare-tail-subnormal",
+      "engine": {
+        "channel": "one",
+        "pair_index": 0,
+        "left_rid": "r0",
+        "right_rid": "r1",
+        "lo_frame": 0,
+        "hi_frame": 1,
+        "probability": 1.25e-320,
+        "status": "ok",
+        "subnormal": true,
+        "log_numerator": -737.2972445202197,
+        "log_evidence": -0.6931471805599453
+      },
+      "decimal_reference": 1.25e-320,
+      "ulp_distance": 0.0,
+      "ok": true
+    },
+    {
+      "name": "normal-vs-decimal",
+      "pairs": 69,
+      "max_rel_err": 1.6100267943976305e-14,
+      "ok": true
+    },
+    {
+      "name": "no_boundary_support",
+      "answer": {
+        "channel": "one",
+        "pair_index": 0,
+        "left_rid": "a0",
+        "right_rid": "a1",
+        "lo_frame": 0,
+        "hi_frame": 1,
+        "probability": null,
+        "status": "no_boundary_mass",
+        "subnormal": false,
+        "log_numerator": null,
+        "log_evidence": 0.0
+      },
+      "ok": true
+    },
+    {
+      "name": "impossible_evidence",
+      "engine_evidence": {
+        "log_mass": null,
+        "mass": 0.0,
+        "supported": false
+      },
+      "pair": {
+        "channel": "one",
+        "pair_index": 0,
+        "left_rid": "i0",
+        "right_rid": "i1",
+        "lo_frame": 0,
+        "hi_frame": 1,
+        "probability": null,
+        "status": "no_window_evidence",
+        "subnormal": false,
+        "log_numerator": null,
+        "log_evidence": null
+      },
+      "archive_answer": {
+        "channel": "one",
+        "pair_index": 0,
+        "lo_frame": 0,
+        "hi_frame": 1,
+        "probability": null,
+        "status": "no_window_evidence",
+        "subnormal": false
+      },
+      "ok": true
+    }
+  ],
+  "scaling": [
+    {
+      "n": 8,
+      "archive_bytes": 8564,
+      "header_bytes": 853,
+      "index_bytes": 110,
+      "reports_bytes": 6512,
+      "factors_bytes": 192,
+      "answers_bytes": 768,
+      "pair_total": 24,
+      "archive_bytes_per_frame": 1070.5,
+      "query_bytes_min": 287,
+      "query_bytes_max": 303,
+      "query_bytes_mean": 294.6666666666667,
+      "evidence_bytes": 129,
+      "quota_bytes": 1472,
+      "quota_respected": true,
+      "archive_linear_checks": {
+        "factors_8QN": true,
+        "model_header_constant": true,
+        "index_constant": true,
+        "answers_bound": true,
+        "total_matches": true
+      },
+      "sample_queries": 24,
+      "sample_answers_match_engine": true
+    },
+    {
+      "n": 32,
+      "archive_bytes": 21224,
+      "header_bytes": 855,
+      "index_bytes": 110,
+      "reports_bytes": 16322,
+      "factors_bytes": 768,
+      "answers_bytes": 3040,
+      "pair_total": 95,
+      "archive_bytes_per_frame": 663.25,
+      "query_bytes_min": 303,
+      "query_bytes_max": 311,
+      "query_bytes_mean": 309.0,
+      "evidence_bytes": 129,
+      "quota_bytes": 1664,
+      "quota_respected": true,
+      "archive_linear_checks": {
+        "factors_8QN": true,
+        "model_header_constant": true,
+        "index_constant": true,
+        "answers_bound": true,
+        "total_matches": true
+      },
+      "sample_queries": 48,
+      "sample_answers_match_engine": true
+    },
+    {
+      "n": 128,
+      "archive_bytes": 76676,
+      "header_bytes": 857,
+      "index_bytes": 110,
+      "reports_bytes": 59580,
+      "factors_bytes": 3072,
+      "answers_bytes": 12928,
+      "pair_total": 404,
+      "archive_bytes_per_frame": 599.03125,
+      "query_bytes_min": 319,
+      "query_bytes_max": 327,
+      "query_bytes_mean": 325.3333333333333,
+      "evidence_bytes": 129,
+      "quota_bytes": 1856,
+      "quota_respected": true,
+      "archive_linear_checks": {
+        "factors_8QN": true,
+        "model_header_constant": true,
+        "index_constant": true,
+        "answers_bound": true,
+        "total_matches": true
+      },
+      "sample_queries": 48,
+      "sample_answers_match_engine": true
+    },
+    {
+      "n": 512,
+      "archive_bytes": 288570,
+      "header_bytes": 857,
+      "index_bytes": 110,
+      "reports_bytes": 224530,
+      "factors_bytes": 12288,
+      "answers_bytes": 50656,
+      "pair_total": 1583,
+      "archive_bytes_per_frame": 563.61328125,
+      "query_bytes_min": 335,
+      "query_bytes_max": 343,
+      "query_bytes_mean": 340.5,
+      "evidence_bytes": 129,
+      "quota_bytes": 2048,
+      "quota_respected": true,
+      "archive_linear_checks": {
+        "factors_8QN": true,
+        "model_header_constant": true,
+        "index_constant": true,
+        "answers_bound": true,
+        "total_matches": true
+      },
+      "sample_queries": 48,
+      "sample_answers_match_engine": true
+    },
+    {
+      "n": 2048,
+      "archive_bytes": 1157736,
+      "header_bytes": 859,
+      "index_bytes": 110,
+      "reports_bytes": 904958,
+      "factors_bytes": 49152,
+      "answers_bytes": 202528,
+      "pair_total": 6329,
+      "archive_bytes_per_frame": 565.30078125,
+      "query_bytes_min": 351,
+      "query_bytes_max": 359,
+      "query_bytes_mean": 356.6666666666667,
+      "evidence_bytes": 129,
+      "quota_bytes": 2240,
+      "quota_respected": true,
+      "archive_linear_checks": {
+        "factors_8QN": true,
+        "model_header_constant": true,
+        "index_constant": true,
+        "answers_bound": true,
+        "total_matches": true
+      },
+      "sample_queries": 48,
+      "sample_answers_match_engine": true
+    },
+    {
+      "n": 8192,
+      "archive_bytes": 4699207,
+      "header_bytes": 859,
+      "index_bytes": 110,
+      "reports_bytes": 3681117,
+      "factors_bytes": 196608,
+      "answers_bytes": 820384,
+      "pair_total": 25637,
+      "archive_bytes_per_frame": 573.6336669921875,
+      "query_bytes_min": 367,
+      "query_bytes_max": 375,
+      "query_bytes_mean": 372.6666666666667,
+      "evidence_bytes": 129,
+      "quota_bytes": 2432,
+      "quota_respected": true,
+      "archive_linear_checks": {
+        "factors_8QN": true,
+        "model_header_constant": true,
+        "index_constant": true,
+        "answers_bound": true,
+        "total_matches": true
+      },
+      "sample_queries": 48,
+      "sample_answers_match_engine": true
+    },
+    {
+      "n": 32768,
+      "archive_bytes": 19036083,
+      "header_bytes": 861,
+      "index_bytes": 110,
+      "reports_bytes": 14978887,
+      "factors_bytes": 786432,
+      "answers_bytes": 3269664,
+      "pair_total": 102177,
+      "archive_bytes_per_frame": 580.9351501464844,
+      "query_bytes_min": 383,
+      "query_bytes_max": 391,
+      "query_bytes_mean": 388.5,
+      "evidence_bytes": 129,
+      "quota_bytes": 2624,
+      "quota_respected": true,
+      "archive_linear_checks": {
+        "factors_8QN": true,
+        "model_header_constant": true,
+        "index_constant": true,
+        "answers_bound": true,
+        "total_matches": true
+      },
+      "sample_queries": 48,
+      "sample_answers_match_engine": true
+    }
+  ],
+  "failures": [],
+  "artifacts": {
+    "out_dir": "/workspace/.acceptance_out",
+    "archives": "/workspace/.acceptance_out/archives",
+    "references": "/workspace/.acceptance_out/references",
+    "batches": "/workspace/.acceptance_out/batches"
+  }
+}

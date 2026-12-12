@@ -1,0 +1,190 @@
+{
+  "window_id": "exh-n2-s102",
+  "frames": 2,
+  "receipts": [
+    {
+      "rid": "R-exh-n2-s102-temp-f00000-0000",
+      "window": "exh-n2-s102",
+      "channel": "temp",
+      "station": "station-east",
+      "timestamp": 1700000000,
+      "content": "cool"
+    },
+    {
+      "rid": "R-exh-n2-s102-temp-f00001-0001",
+      "window": "exh-n2-s102",
+      "channel": "temp",
+      "station": "station-south",
+      "timestamp": 1700000001,
+      "content": "cool"
+    },
+    {
+      "rid": "R-exh-n2-s102-vibration-f00000-0002",
+      "window": "exh-n2-s102",
+      "channel": "vibration",
+      "station": "station-north",
+      "timestamp": 1700000000000,
+      "content": "low"
+    },
+    {
+      "rid": "R-exh-n2-s102-vibration-f00001-0003",
+      "window": "exh-n2-s102",
+      "channel": "vibration",
+      "station": "station-east",
+      "timestamp": 1700000001000,
+      "content": "low"
+    },
+    {
+      "rid": "R-exh-n2-s102-current-f00000-0004",
+      "window": "exh-n2-s102",
+      "channel": "current",
+      "station": "station-east",
+      "timestamp": 0,
+      "content": "off"
+    },
+    {
+      "rid": "R-exh-n2-s102-pressure-f00000-0005",
+      "window": "exh-n2-s102",
+      "channel": "pressure",
+      "station": "station-north",
+      "timestamp": 10000,
+      "content": "stable"
+    },
+    {
+      "rid": "R-exh-n2-s102-pressure-f00000-0005",
+      "window": "exh-n2-s102",
+      "channel": "pressure",
+      "station": "station-south",
+      "timestamp": 10000,
+      "content": "stable"
+    },
+    {
+      "rid": "R-exh-n2-s102-temp-f00001-0001",
+      "window": "exh-n2-s102",
+      "channel": "temp",
+      "station": "station-east",
+      "timestamp": 1700000001,
+      "content": "cool"
+    },
+    {
+      "rid": "R-exh-n2-s102-temp-f00001-0001",
+      "window": "exh-n2-s102",
+      "channel": "temp",
+      "station": "station-east",
+      "timestamp": 1700000001,
+      "content": "cool"
+    },
+    {
+      "rid": "R-exh-n2-s102-vibration-f00001-0003",
+      "window": "exh-n2-s102",
+      "channel": "vibration",
+      "station": "station-north",
+      "timestamp": 1700000001000,
+      "content": "low"
+    },
+    {
+      "rid": "R-exh-n2-s102-vibration-f00000-0002",
+      "window": "exh-n2-s102",
+      "channel": "vibration",
+      "station": "station-east",
+      "timestamp": 1700000000000,
+      "content": "low"
+    },
+    {
+      "rid": "R-exh-n2-s102-vibration-same-0006",
+      "window": "exh-n2-s102",
+      "channel": "vibration",
+      "station": "station-east",
+      "timestamp": 1700000001000,
+      "content": "low"
+    },
+    {
+      "rid": "R-exh-n2-s102-vibration-same-0007",
+      "window": "exh-n2-s102",
+      "channel": "vibration",
+      "station": "station-south",
+      "timestamp": 1700000001000,
+      "content": "low"
+    },
+    {
+      "rid": "R-exh-n2-s102-vibration-same-0008",
+      "window": "exh-n2-s102",
+      "channel": "vibration",
+      "station": "station-north",
+      "timestamp": 1700000001000,
+      "content": "low"
+    },
+    {
+      "rid": "BAD-exh-n2-s102-000",
+      "window": "exh-n2-s102",
+      "channel": "temp",
+      "station": "station-north",
+      "timestamp": "not-a-timestamp",
+      "content": "warm"
+    },
+    {
+      "rid": "BAD-exh-n2-s102-001",
+      "window": "exh-n2-s102",
+      "channel": "vibration",
+      "station": "station-south",
+      "timestamp": "nan",
+      "content": "low"
+    },
+    {
+      "rid": "BAD-exh-n2-s102-002",
+      "window": "exh-n2-s102",
+      "channel": "current",
+      "station": "station-east",
+      "timestamp": "170000000000000000",
+      "content": "off"
+    },
+    {
+      "rid": "BAD-exh-n2-s102-003",
+      "window": "exh-n2-s102",
+      "channel": "pressure",
+      "station": "station-north",
+      "timestamp": "",
+      "content": "spike"
+    },
+    {
+      "rid": "CONF-exh-n2-s102-000",
+      "window": "exh-n2-s102",
+      "channel": "temp",
+      "station": "station-north",
+      "timestamp": 1700000000,
+      "content": "cool"
+    },
+    {
+      "rid": "CONF-exh-n2-s102-000",
+      "window": "exh-n2-s102",
+      "channel": "temp",
+      "station": "station-south",
+      "timestamp": 1700000000,
+      "content": "hot"
+    },
+    {
+      "rid": "CONF-exh-n2-s102-001",
+      "window": "exh-n2-s102",
+      "channel": "vibration",
+      "station": "station-north",
+      "timestamp": 1700000001000,
+      "content": "low"
+    },
+    {
+      "rid": "CONF-exh-n2-s102-001",
+      "window": "exh-n2-s102",
+      "channel": "vibration",
+      "station": "station-south",
+      "timestamp": 1700000001000,
+      "content": "high"
+    },
+    {
+      "rid": "BADCONTENT-exh-n2-s102",
+      "window": "exh-n2-s102",
+      "channel": "temp",
+      "station": "station-north",
+      "timestamp": 1700000000,
+      "content": "??unregistered??"
+    }
+  ]
+}

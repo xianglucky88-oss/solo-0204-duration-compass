@@ -1,0 +1,15 @@
+{
+  "work_order_id": "WO-PATROL-ACCEPT-001",
+  "tolerance_rel": 1e-9,
+  "tolerance_abs": 1e-12,
+  "subnormal_ulp": 1,
+  "quota": {
+    "kind": "log2_bits",
+    "base_bytes": 64,
+    "per_bit_bytes": 96,
+    "floor_bytes": 1024
+  },
+  "frame_counts": [8, 32, 128, 512, 2048, 8192, 32768],
+  "query_samples_per_window": 48,
+  "archive_note": "Whole handoff archive is O(frames) under fixed model/Q/Dmax/K; each fresh query endpoint receives at most floor + base + per_bit * bit_length(frames) bytes through the metered archive interface."
+}
