@@ -1,0 +1,120 @@
+{
+  "schema": "durationcompass.grouped-model/v1",
+  "states": [
+    "shared_alpha",
+    "shared_beta",
+    "bridge_x",
+    "dormant_group_state"
+  ],
+  "symbols": [
+    "Q",
+    "P",
+    "R",
+    "X"
+  ],
+  "initial": [
+    0.9990780192581813,
+    0.0009219807418187051,
+    0.0,
+    0.0
+  ],
+  "transition": [
+    [
+      0.0,
+      0.9999992613399298,
+      7.386600702010833e-07,
+      0.0
+    ],
+    [
+      0.5235673692796251,
+      0.0,
+      0.47643263072037495,
+      0.0
+    ],
+    [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.4,
+      0.6,
+      0.0,
+      0.0
+    ]
+  ],
+  "emissions": [
+    [
+      0.7424865847079636,
+      0.0,
+      0.2575134152920365,
+      0.0
+    ],
+    [
+      0.0,
+      0.8206867212362092,
+      0.1793132787637908,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    [
+      0.25,
+      0.25,
+      0.25,
+      0.25
+    ]
+  ],
+  "duration_groups": [
+    {
+      "id": "shared_alpha_beta_duration",
+      "states": [
+        "shared_alpha",
+        "shared_beta"
+      ],
+      "lengths": [
+        1,
+        2,
+        3
+      ],
+      "duration": [
+        0.6278066910848525,
+        0.19000134768922006,
+        0.18219196122592735
+      ]
+    },
+    {
+      "id": "bridge_x_duration",
+      "states": [
+        "bridge_x"
+      ],
+      "lengths": [
+        1
+      ],
+      "duration": [
+        1.0
+      ]
+    },
+    {
+      "id": "dormant_unobserved_group",
+      "states": [
+        "dormant_group_state"
+      ],
+      "lengths": [
+        1,
+        2
+      ],
+      "duration": [
+        0.6,
+        0.4
+      ]
+    }
+  ],
+  "published_round": 5,
+  "work_order_id": "WO-DC-REP-20261212-01:whole_window_halves"
+}

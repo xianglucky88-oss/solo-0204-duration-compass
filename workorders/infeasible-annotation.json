@@ -1,0 +1,42 @@
+{
+  "schema": "durationcompass.work-order/v1",
+  "work_order_id": "WO-DC-REJECT-INFEASIBLE-01",
+  "title": "Confirmed boundary forces blocks outside shared duration support",
+  "rounds": 2,
+  "minimum_final_log_evidence": -100.0,
+  "model": {
+    "states": ["long_a", "long_b"],
+    "symbols": ["0", "1"],
+    "initial": [0.5, 0.5],
+    "transition": [
+      [0.0, 1.0],
+      [1.0, 0.0]
+    ],
+    "emissions": [
+      [1.0, 0.0],
+      [0.0, 1.0]
+    ],
+    "duration_groups": [
+      {
+        "id": "shared_length_two_only",
+        "states": ["long_a", "long_b"],
+        "lengths": [2],
+        "duration": [1.0]
+      }
+    ]
+  },
+  "windows": [
+    {
+      "id": "W-ANNOTATION-FORCES-IMPOSSIBLE-SPLIT",
+      "observations": ["0", "0"],
+      "annotations": [
+        {"id": "ANN-FORCE-B1", "boundary": 1}
+      ]
+    }
+  ],
+  "station_allocations": {
+    "halves": {
+      "station_only": ["W-ANNOTATION-FORCES-IMPOSSIBLE-SPLIT"]
+    }
+  }
+}

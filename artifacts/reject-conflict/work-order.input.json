@@ -1,0 +1,59 @@
+{
+  "schema": "durationcompass.work-order/v1",
+  "work_order_id": "WO-DC-REJECT-CONFLICT-01",
+  "title": "Contradictory and out-of-range annotation registrations",
+  "rounds": 2,
+  "minimum_final_log_evidence": -100.0,
+  "model": {
+    "states": ["state_a", "state_b", "state_c"],
+    "symbols": ["0", "1"],
+    "initial": [0.5, 0.3, 0.2],
+    "transition": [
+      [0.0, 0.6, 0.4],
+      [0.7, 0.0, 0.3],
+      [0.5, 0.5, 0.0]
+    ],
+    "emissions": [
+      [0.9, 0.1],
+      [0.1, 0.9],
+      [0.5, 0.5]
+    ],
+    "duration_groups": [
+      {
+        "id": "shared_ab",
+        "states": ["state_a", "state_b"],
+        "lengths": [1, 2],
+        "duration": [0.5, 0.5]
+      },
+      {
+        "id": "solo_c",
+        "states": ["state_c"],
+        "lengths": [1],
+        "duration": [1.0]
+      }
+    ]
+  },
+  "windows": [
+    {
+      "id": "W-CONFLICTING-IDENTITY",
+      "observations": ["0", "1", "0"],
+      "annotations": [
+        {"id": "ANN-DUP-001", "boundary": 1},
+        {"id": "ANN-DUP-001", "boundary": 2}
+      ]
+    },
+    {
+      "id": "W-BOUNDARY-OUT-OF-RANGE",
+      "observations": ["0", "1"],
+      "annotations": [
+        {"id": "ANN-RANGE-999", "boundary": 999}
+      ]
+    }
+  ],
+  "station_allocations": {
+    "halves": {
+      "station_one": ["W-CONFLICTING-IDENTITY"],
+      "station_two": ["W-BOUNDARY-OUT-OF-RANGE"]
+    }
+  }
+}

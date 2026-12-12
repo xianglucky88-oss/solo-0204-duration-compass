@@ -1,0 +1,32 @@
+{
+  "published": false,
+  "rejected_batch": true,
+  "issues": [
+    {
+      "window_id": "W-CONFLICTING-IDENTITY",
+      "annotation_ids": [
+        "ANN-DUP-001"
+      ],
+      "reason": "conflicting_annotation_boundaries",
+      "details": {
+        "boundaries": [
+          1,
+          2
+        ]
+      },
+      "message": "window 'W-CONFLICTING-IDENTITY': conflicting_annotation_boundaries for annotation(s) [ANN-DUP-001] details={'boundaries': [1, 2]}"
+    },
+    {
+      "window_id": "W-BOUNDARY-OUT-OF-RANGE",
+      "annotation_ids": [
+        "ANN-RANGE-999"
+      ],
+      "reason": "boundary_out_of_window",
+      "details": {
+        "boundary": 999,
+        "window_length": 2
+      },
+      "message": "window 'W-BOUNDARY-OUT-OF-RANGE': boundary_out_of_window for annotation(s) [ANN-RANGE-999] details={'boundary': 999, 'window_length': 2}"
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "run_id": "whole_window_interleaved",
+  "checks": [
+    {
+      "round": 0,
+      "model_file": "round-00/model.json",
+      "recorded_log_evidence": -45.43046633952506,
+      "recomputed_log_evidence": -45.43046633952506,
+      "absolute_error": 0.0,
+      "max_window_absolute_error": 0.0
+    },
+    {
+      "round": 1,
+      "model_file": "round-01/model.json",
+      "recorded_log_evidence": -33.74413279323346,
+      "recomputed_log_evidence": -33.74413279323346,
+      "absolute_error": 0.0,
+      "max_window_absolute_error": 0.0
+    },
+    {
+      "round": 2,
+      "model_file": "round-02/model.json",
+      "recorded_log_evidence": -32.94986889039235,
+      "recomputed_log_evidence": -32.94986889039235,
+      "absolute_error": 0.0,
+      "max_window_absolute_error": 0.0
+    },
+    {
+      "round": 3,
+      "model_file": "round-03/model.json",
+      "recorded_log_evidence": -32.56507809611834,
+      "recomputed_log_evidence": -32.56507809611834,
+      "absolute_error": 0.0,
+      "max_window_absolute_error": 0.0
+    },
+    {
+      "round": 4,
+      "model_file": "round-04/model.json",
+      "recorded_log_evidence": -32.43929146530286,
+      "recomputed_log_evidence": -32.43929146530286,
+      "absolute_error": 0.0,
+      "max_window_absolute_error": 0.0
+    },
+    {
+      "round": 5,
+      "model_file": "round-05/model.json",
+      "recorded_log_evidence": -32.40844285941182,
+      "recomputed_log_evidence": -32.40844285941182,
+      "absolute_error": 0.0,
+      "max_window_absolute_error": 0.0
+    },
+    {
+      "round": 6,
+      "model_file": "round-06/model.json",
+      "recorded_log_evidence": -32.401772384570165,
+      "recomputed_log_evidence": -32.401772384570165,
+      "absolute_error": 0.0,
+      "max_window_absolute_error": 0.0
+    },
+    {
+      "round": 7,
+      "model_file": "round-07/model.json",
+      "recorded_log_evidence": -32.40037485240459,
+      "recomputed_log_evidence": -32.40037485240459,
+      "absolute_error": 0.0,
+      "max_window_absolute_error": 0.0
+    },
+    {
+      "round": 8,
+      "model_file": "round-08/model.json",
+      "recorded_log_evidence": -32.40007570195084,
+      "recomputed_log_evidence": -32.40007570195084,
+      "absolute_error": 0.0,
+      "max_window_absolute_error": 0.0
+    }
+  ],
+  "max_absolute_error": 0.0
+}

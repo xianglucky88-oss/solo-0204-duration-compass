@@ -1,0 +1,103 @@
+{
+  "schema": "durationcompass.work-order/v1",
+  "work_order_id": "WO-DC-REP-20261212-01",
+  "title": "Shared-duration grouped training with confirmed boundary annotations",
+  "rounds": 8,
+  "minimum_final_log_evidence": -39.0,
+  "evidence_tolerance": 1e-9,
+  "parameter_tolerance": 1e-9,
+  "model": {
+    "states": ["shared_alpha", "shared_beta", "bridge_x", "dormant_group_state"],
+    "symbols": ["Q", "P", "R", "X"],
+    "initial": [0.5, 0.3, 0.2, 0.0],
+    "transition": [
+      [0.0, 0.6, 0.4, 0.0],
+      [0.7, 0.0, 0.3, 0.0],
+      [0.5, 0.5, 0.0, 0.0],
+      [0.4, 0.6, 0.0, 0.0]
+    ],
+    "emissions": [
+      [0.75, 0.0, 0.25, 0.0],
+      [0.0, 0.75, 0.25, 0.0],
+      [0.0, 0.0, 0.0, 1.0],
+      [0.25, 0.25, 0.25, 0.25]
+    ],
+    "duration_groups": [
+      {
+        "id": "shared_alpha_beta_duration",
+        "states": ["shared_alpha", "shared_beta"],
+        "lengths": [1, 2, 3],
+        "duration": [0.2, 0.5, 0.3]
+      },
+      {
+        "id": "bridge_x_duration",
+        "states": ["bridge_x"],
+        "lengths": [1],
+        "duration": [1.0]
+      },
+      {
+        "id": "dormant_unobserved_group",
+        "states": ["dormant_group_state"],
+        "lengths": [1, 2],
+        "duration": [0.6, 0.4]
+      }
+    ]
+  },
+  "windows": [
+    {
+      "id": "W01-DETERMINISTIC-QQP-X",
+      "observations": ["Q", "Q", "P", "X"],
+      "annotations": [
+        {"id": "ANN-W01-B2", "boundary": 2},
+        {"id": "ANN-W01-B3", "boundary": 3}
+      ],
+      "expected_truth": [
+        {"start": 0, "end": 2, "state": "shared_alpha"},
+        {"start": 2, "end": 3, "state": "shared_beta"},
+        {"start": 3, "end": 4, "state": "bridge_x"}
+      ]
+    },
+    {
+      "id": "W02-OVERRIDE-RRR-QP",
+      "observations": ["R", "R", "R", "Q", "P"],
+      "annotations": [
+        {"id": "ANN-W02-B3", "boundary": 3}
+      ],
+      "note": "Unconstrained best path crosses boundary 3; the confirmed annotation forces a different feasible segmentation."
+    },
+    {
+      "id": "W03-LENGTH3-RUNS-QQQ-PPP-X",
+      "observations": ["Q", "Q", "Q", "P", "P", "P", "X"],
+      "annotations": []
+    },
+    {
+      "id": "W04-ALTERNATING-READEACH",
+      "observations": ["Q", "P", "Q", "P", "X"],
+      "annotations": []
+    },
+    {
+      "id": "W05-MISSING-Q-NONE-Q-PP",
+      "observations": ["Q", null, "Q", "P", "P"],
+      "annotations": [
+        {"id": "ANN-W05-B3", "boundary": 3}
+      ]
+    },
+    {
+      "id": "W06-CONFIRMED-RRQ-PR",
+      "observations": ["R", "R", "Q", "P", "R"],
+      "annotations": [
+        {"id": "ANN-W06-B3", "boundary": 3}
+      ]
+    }
+  ],
+  "station_allocations": {
+    "whole_window_halves": {
+      "station_west": ["W01-DETERMINISTIC-QQP-X", "W02-OVERRIDE-RRR-QP", "W03-LENGTH3-RUNS-QQQ-PPP-X"],
+      "station_east": ["W04-ALTERNATING-READEACH", "W05-MISSING-Q-NONE-Q-PP", "W06-CONFIRMED-RRQ-PR"]
+    },
+    "whole_window_interleaved": {
+      "station_north": ["W01-DETERMINISTIC-QQP-X", "W03-LENGTH3-RUNS-QQQ-PPP-X", "W05-MISSING-Q-NONE-Q-PP"],
+      "station_south": ["W02-OVERRIDE-RRR-QP", "W04-ALTERNATING-READEACH", "W06-CONFIRMED-RRQ-PR"]
+    }
+  }
+}

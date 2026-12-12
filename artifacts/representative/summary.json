@@ -1,0 +1,1462 @@
+{
+  "work_order_id": "WO-DC-REP-20261212-01",
+  "rounds": 8,
+  "window_count": 6,
+  "allocation_ids": [
+    "whole_window_halves",
+    "whole_window_interleaved"
+  ],
+  "initial_log_evidence": -45.43046633952506,
+  "final_log_evidence": -32.40007570195084,
+  "published_central_final_log_evidence": -32.40007570195084,
+  "announced_minimum_final_log_evidence": -39.0,
+  "checks": {
+    "monotonic": true,
+    "target": true,
+    "duration_positive_and_support": true,
+    "published_evidence_recheck": true,
+    "exhaustive_evidence": true,
+    "exhaustive_published_round_evidence": true,
+    "cross_run_equivalence": true,
+    "published_cross_run_equivalence": true,
+    "representative_scenarios": true
+  },
+  "artifacts": {
+    "central": "runs/central",
+    "whole_window_halves": "runs/whole_window_halves",
+    "whole_window_interleaved": "runs/whole_window_interleaved"
+  },
+  "evidence_recheck_max_errors": {
+    "central": 0.0,
+    "whole_window_halves": 0.0,
+    "whole_window_interleaved": 0.0
+  },
+  "equivalence": {
+    "central_run_id": "central",
+    "runs": {
+      "whole_window_halves": {
+        "round_checks": [
+          {
+            "round": 0,
+            "central_log_evidence": -45.43046633952506,
+            "run_log_evidence": -45.43046633952506,
+            "parameter_absolute_error": 0.0,
+            "evidence_absolute_error": 0.0,
+            "evidence_tolerance": 4.5430466339525064e-08,
+            "parameter_within_tolerance": true,
+            "evidence_within_tolerance": true
+          },
+          {
+            "round": 1,
+            "central_log_evidence": -33.74413279323346,
+            "run_log_evidence": -33.74413279323346,
+            "parameter_absolute_error": 5.551115123125783e-17,
+            "evidence_absolute_error": 0.0,
+            "evidence_tolerance": 3.374413279323346e-08,
+            "parameter_within_tolerance": true,
+            "evidence_within_tolerance": true
+          },
+          {
+            "round": 2,
+            "central_log_evidence": -32.94986889039235,
+            "run_log_evidence": -32.94986889039235,
+            "parameter_absolute_error": 5.551115123125783e-17,
+            "evidence_absolute_error": 0.0,
+            "evidence_tolerance": 3.294986889039236e-08,
+            "parameter_within_tolerance": true,
+            "evidence_within_tolerance": true
+          },
+          {
+            "round": 3,
+            "central_log_evidence": -32.56507809611834,
+            "run_log_evidence": -32.56507809611835,
+            "parameter_absolute_error": 1.1102230246251565e-16,
+            "evidence_absolute_error": 7.105427357601002e-15,
+            "evidence_tolerance": 3.2565078096118347e-08,
+            "parameter_within_tolerance": true,
+            "evidence_within_tolerance": true
+          },
+          {
+            "round": 4,
+            "central_log_evidence": -32.43929146530286,
+            "run_log_evidence": -32.43929146530286,
+            "parameter_absolute_error": 3.3306690738754696e-16,
+            "evidence_absolute_error": 0.0,
+            "evidence_tolerance": 3.243929146530286e-08,
+            "parameter_within_tolerance": true,
+            "evidence_within_tolerance": true
+          },
+          {
+            "round": 5,
+            "central_log_evidence": -32.40844285941182,
+            "run_log_evidence": -32.40844285941183,
+            "parameter_absolute_error": 1.1102230246251565e-16,
+            "evidence_absolute_error": 7.105427357601002e-15,
+            "evidence_tolerance": 3.240844285941182e-08,
+            "parameter_within_tolerance": true,
+            "evidence_within_tolerance": true
+          },
+          {
+            "round": 6,
+            "central_log_evidence": -32.401772384570165,
+            "run_log_evidence": -32.401772384570165,
+            "parameter_absolute_error": 1.1102230246251565e-16,
+            "evidence_absolute_error": 0.0,
+            "evidence_tolerance": 3.2401772384570165e-08,
+            "parameter_within_tolerance": true,
+            "evidence_within_tolerance": true
+          },
+          {
+            "round": 7,
+            "central_log_evidence": -32.40037485240458,
+            "run_log_evidence": -32.40037485240458,
+            "parameter_absolute_error": 2.220446049250313e-16,
+            "evidence_absolute_error": 0.0,
+            "evidence_tolerance": 3.2400374852404584e-08,
+            "parameter_within_tolerance": true,
+            "evidence_within_tolerance": true
+          },
+          {
+            "round": 8,
+            "central_log_evidence": -32.40007570195084,
+            "run_log_evidence": -32.40007570195084,
+            "parameter_absolute_error": 1.942890293094024e-16,
+            "evidence_absolute_error": 0.0,
+            "evidence_tolerance": 3.240007570195084e-08,
+            "parameter_within_tolerance": true,
+            "evidence_within_tolerance": true
+          }
+        ],
+        "max_parameter_absolute_error": 3.3306690738754696e-16,
+        "max_evidence_error_to_tolerance_ratio": 2.1924618187996328e-07,
+        "parameter_tolerance": 1e-09,
+        "evidence_base_tolerance": 1e-09,
+        "all_rounds_ok": true
+      },
+      "whole_window_interleaved": {
+        "round_checks": [
+          {
+            "round": 0,
+            "central_log_evidence": -45.43046633952506,
+            "run_log_evidence": -45.43046633952506,
+            "parameter_absolute_error": 0.0,
+            "evidence_absolute_error": 0.0,
+            "evidence_tolerance": 4.5430466339525064e-08,
+            "parameter_within_tolerance": true,
+            "evidence_within_tolerance": true
+          },
+          {
+            "round": 1,
+            "central_log_evidence": -33.74413279323346,
+            "run_log_evidence": -33.74413279323346,
+            "parameter_absolute_error": 5.551115123125783e-17,
+            "evidence_absolute_error": 0.0,
+            "evidence_tolerance": 3.374413279323346e-08,
+            "parameter_within_tolerance": true,
+            "evidence_within_tolerance": true
+          },
+          {
+            "round": 2,
+            "central_log_evidence": -32.94986889039235,
+            "run_log_evidence": -32.94986889039235,
+            "parameter_absolute_error": 5.551115123125783e-17,
+            "evidence_absolute_error": 0.0,
+            "evidence_tolerance": 3.294986889039236e-08,
+            "parameter_within_tolerance": true,
+            "evidence_within_tolerance": true
+          },
+          {
+            "round": 3,
+            "central_log_evidence": -32.56507809611834,
+            "run_log_evidence": -32.56507809611834,
+            "parameter_absolute_error": 2.220446049250313e-16,
+            "evidence_absolute_error": 0.0,
+            "evidence_tolerance": 3.2565078096118347e-08,
+            "parameter_within_tolerance": true,
+            "evidence_within_tolerance": true
+          },
+          {
+            "round": 4,
+            "central_log_evidence": -32.43929146530286,
+            "run_log_evidence": -32.43929146530286,
+            "parameter_absolute_error": 3.3306690738754696e-16,
+            "evidence_absolute_error": 0.0,
+            "evidence_tolerance": 3.243929146530286e-08,
+            "parameter_within_tolerance": true,
+            "evidence_within_tolerance": true
+          },
+          {
+            "round": 5,
+            "central_log_evidence": -32.40844285941182,
+            "run_log_evidence": -32.40844285941182,
+            "parameter_absolute_error": 1.1102230246251565e-16,
+            "evidence_absolute_error": 0.0,
+            "evidence_tolerance": 3.240844285941182e-08,
+            "parameter_within_tolerance": true,
+            "evidence_within_tolerance": true
+          },
+          {
+            "round": 6,
+            "central_log_evidence": -32.401772384570165,
+            "run_log_evidence": -32.401772384570165,
+            "parameter_absolute_error": 1.1102230246251565e-16,
+            "evidence_absolute_error": 0.0,
+            "evidence_tolerance": 3.2401772384570165e-08,
+            "parameter_within_tolerance": true,
+            "evidence_within_tolerance": true
+          },
+          {
+            "round": 7,
+            "central_log_evidence": -32.40037485240458,
+            "run_log_evidence": -32.40037485240459,
+            "parameter_absolute_error": 1.1102230246251565e-16,
+            "evidence_absolute_error": 7.105427357601002e-15,
+            "evidence_tolerance": 3.2400374852404584e-08,
+            "parameter_within_tolerance": true,
+            "evidence_within_tolerance": true
+          },
+          {
+            "round": 8,
+            "central_log_evidence": -32.40007570195084,
+            "run_log_evidence": -32.40007570195084,
+            "parameter_absolute_error": 1.3877787807814457e-16,
+            "evidence_absolute_error": 0.0,
+            "evidence_tolerance": 3.240007570195084e-08,
+            "parameter_within_tolerance": true,
+            "evidence_within_tolerance": true
+          }
+        ],
+        "max_parameter_absolute_error": 3.3306690738754696e-16,
+        "max_evidence_error_to_tolerance_ratio": 2.1930077630178018e-07,
+        "parameter_tolerance": 1e-09,
+        "evidence_base_tolerance": 1e-09,
+        "all_rounds_ok": true
+      }
+    },
+    "all_parameter_equivalent": true,
+    "all_evidence_equivalent": true
+  },
+  "published_equivalence": {
+    "central_run_id": "central",
+    "comparisons": [
+      {
+        "round": 0,
+        "run_id": "whole_window_halves",
+        "parameter_absolute_error": 0.0,
+        "evidence_absolute_error": 0.0,
+        "evidence_tolerance": 4.5430466339525064e-08,
+        "parameter_within_tolerance": true,
+        "evidence_within_tolerance": true
+      },
+      {
+        "round": 0,
+        "run_id": "whole_window_interleaved",
+        "parameter_absolute_error": 0.0,
+        "evidence_absolute_error": 0.0,
+        "evidence_tolerance": 4.5430466339525064e-08,
+        "parameter_within_tolerance": true,
+        "evidence_within_tolerance": true
+      },
+      {
+        "round": 1,
+        "run_id": "whole_window_halves",
+        "parameter_absolute_error": 5.551115123125783e-17,
+        "evidence_absolute_error": 0.0,
+        "evidence_tolerance": 3.374413279323346e-08,
+        "parameter_within_tolerance": true,
+        "evidence_within_tolerance": true
+      },
+      {
+        "round": 1,
+        "run_id": "whole_window_interleaved",
+        "parameter_absolute_error": 5.551115123125783e-17,
+        "evidence_absolute_error": 0.0,
+        "evidence_tolerance": 3.374413279323346e-08,
+        "parameter_within_tolerance": true,
+        "evidence_within_tolerance": true
+      },
+      {
+        "round": 2,
+        "run_id": "whole_window_halves",
+        "parameter_absolute_error": 5.551115123125783e-17,
+        "evidence_absolute_error": 0.0,
+        "evidence_tolerance": 3.294986889039236e-08,
+        "parameter_within_tolerance": true,
+        "evidence_within_tolerance": true
+      },
+      {
+        "round": 2,
+        "run_id": "whole_window_interleaved",
+        "parameter_absolute_error": 5.551115123125783e-17,
+        "evidence_absolute_error": 0.0,
+        "evidence_tolerance": 3.294986889039236e-08,
+        "parameter_within_tolerance": true,
+        "evidence_within_tolerance": true
+      },
+      {
+        "round": 3,
+        "run_id": "whole_window_halves",
+        "parameter_absolute_error": 1.1102230246251565e-16,
+        "evidence_absolute_error": 7.105427357601002e-15,
+        "evidence_tolerance": 3.2565078096118347e-08,
+        "parameter_within_tolerance": true,
+        "evidence_within_tolerance": true
+      },
+      {
+        "round": 3,
+        "run_id": "whole_window_interleaved",
+        "parameter_absolute_error": 2.220446049250313e-16,
+        "evidence_absolute_error": 0.0,
+        "evidence_tolerance": 3.2565078096118347e-08,
+        "parameter_within_tolerance": true,
+        "evidence_within_tolerance": true
+      },
+      {
+        "round": 4,
+        "run_id": "whole_window_halves",
+        "parameter_absolute_error": 3.3306690738754696e-16,
+        "evidence_absolute_error": 0.0,
+        "evidence_tolerance": 3.243929146530286e-08,
+        "parameter_within_tolerance": true,
+        "evidence_within_tolerance": true
+      },
+      {
+        "round": 4,
+        "run_id": "whole_window_interleaved",
+        "parameter_absolute_error": 3.3306690738754696e-16,
+        "evidence_absolute_error": 0.0,
+        "evidence_tolerance": 3.243929146530286e-08,
+        "parameter_within_tolerance": true,
+        "evidence_within_tolerance": true
+      },
+      {
+        "round": 5,
+        "run_id": "whole_window_halves",
+        "parameter_absolute_error": 1.1102230246251565e-16,
+        "evidence_absolute_error": 7.105427357601002e-15,
+        "evidence_tolerance": 3.240844285941182e-08,
+        "parameter_within_tolerance": true,
+        "evidence_within_tolerance": true
+      },
+      {
+        "round": 5,
+        "run_id": "whole_window_interleaved",
+        "parameter_absolute_error": 1.1102230246251565e-16,
+        "evidence_absolute_error": 0.0,
+        "evidence_tolerance": 3.240844285941182e-08,
+        "parameter_within_tolerance": true,
+        "evidence_within_tolerance": true
+      },
+      {
+        "round": 6,
+        "run_id": "whole_window_halves",
+        "parameter_absolute_error": 1.1102230246251565e-16,
+        "evidence_absolute_error": 0.0,
+        "evidence_tolerance": 3.2401772384570165e-08,
+        "parameter_within_tolerance": true,
+        "evidence_within_tolerance": true
+      },
+      {
+        "round": 6,
+        "run_id": "whole_window_interleaved",
+        "parameter_absolute_error": 1.1102230246251565e-16,
+        "evidence_absolute_error": 0.0,
+        "evidence_tolerance": 3.2401772384570165e-08,
+        "parameter_within_tolerance": true,
+        "evidence_within_tolerance": true
+      },
+      {
+        "round": 7,
+        "run_id": "whole_window_halves",
+        "parameter_absolute_error": 2.220446049250313e-16,
+        "evidence_absolute_error": 0.0,
+        "evidence_tolerance": 3.2400374852404584e-08,
+        "parameter_within_tolerance": true,
+        "evidence_within_tolerance": true
+      },
+      {
+        "round": 7,
+        "run_id": "whole_window_interleaved",
+        "parameter_absolute_error": 1.1102230246251565e-16,
+        "evidence_absolute_error": 7.105427357601002e-15,
+        "evidence_tolerance": 3.2400374852404584e-08,
+        "parameter_within_tolerance": true,
+        "evidence_within_tolerance": true
+      },
+      {
+        "round": 8,
+        "run_id": "whole_window_halves",
+        "parameter_absolute_error": 1.942890293094024e-16,
+        "evidence_absolute_error": 0.0,
+        "evidence_tolerance": 3.240007570195084e-08,
+        "parameter_within_tolerance": true,
+        "evidence_within_tolerance": true
+      },
+      {
+        "round": 8,
+        "run_id": "whole_window_interleaved",
+        "parameter_absolute_error": 1.3877787807814457e-16,
+        "evidence_absolute_error": 0.0,
+        "evidence_tolerance": 3.240007570195084e-08,
+        "parameter_within_tolerance": true,
+        "evidence_within_tolerance": true
+      }
+    ],
+    "monotonic_from_published_models": {
+      "central": true,
+      "whole_window_halves": true,
+      "whole_window_interleaved": true
+    },
+    "all_published_rounds_equivalent": true,
+    "all_published_monotonic": true,
+    "all_ok": true
+  },
+  "monotonic": {
+    "central": {
+      "run_id": "WO-DC-REP-20261212-01:central",
+      "deltas": [
+        {
+          "from_round": 0,
+          "to_round": 1,
+          "delta_log_evidence": 11.6863335462916,
+          "allowed_decrease_tolerance": 4.5430466339525064e-08,
+          "non_decreasing_within_tolerance": true
+        },
+        {
+          "from_round": 1,
+          "to_round": 2,
+          "delta_log_evidence": 0.7942639028411094,
+          "allowed_decrease_tolerance": 3.374413279323346e-08,
+          "non_decreasing_within_tolerance": true
+        },
+        {
+          "from_round": 2,
+          "to_round": 3,
+          "delta_log_evidence": 0.38479079427401075,
+          "allowed_decrease_tolerance": 3.294986889039236e-08,
+          "non_decreasing_within_tolerance": true
+        },
+        {
+          "from_round": 3,
+          "to_round": 4,
+          "delta_log_evidence": 0.12578663081548314,
+          "allowed_decrease_tolerance": 3.2565078096118347e-08,
+          "non_decreasing_within_tolerance": true
+        },
+        {
+          "from_round": 4,
+          "to_round": 5,
+          "delta_log_evidence": 0.03084860589103755,
+          "allowed_decrease_tolerance": 3.243929146530286e-08,
+          "non_decreasing_within_tolerance": true
+        },
+        {
+          "from_round": 5,
+          "to_round": 6,
+          "delta_log_evidence": 0.006670474841655505,
+          "allowed_decrease_tolerance": 3.240844285941182e-08,
+          "non_decreasing_within_tolerance": true
+        },
+        {
+          "from_round": 6,
+          "to_round": 7,
+          "delta_log_evidence": 0.0013975321655834705,
+          "allowed_decrease_tolerance": 3.2401772384570165e-08,
+          "non_decreasing_within_tolerance": true
+        },
+        {
+          "from_round": 7,
+          "to_round": 8,
+          "delta_log_evidence": 0.0002991504537419587,
+          "allowed_decrease_tolerance": 3.2400374852404584e-08,
+          "non_decreasing_within_tolerance": true
+        }
+      ],
+      "monotonic_within_tolerance": true
+    },
+    "whole_window_halves": {
+      "run_id": "WO-DC-REP-20261212-01:whole_window_halves",
+      "deltas": [
+        {
+          "from_round": 0,
+          "to_round": 1,
+          "delta_log_evidence": 11.6863335462916,
+          "allowed_decrease_tolerance": 4.5430466339525064e-08,
+          "non_decreasing_within_tolerance": true
+        },
+        {
+          "from_round": 1,
+          "to_round": 2,
+          "delta_log_evidence": 0.7942639028411094,
+          "allowed_decrease_tolerance": 3.374413279323346e-08,
+          "non_decreasing_within_tolerance": true
+        },
+        {
+          "from_round": 2,
+          "to_round": 3,
+          "delta_log_evidence": 0.38479079427400364,
+          "allowed_decrease_tolerance": 3.294986889039236e-08,
+          "non_decreasing_within_tolerance": true
+        },
+        {
+          "from_round": 3,
+          "to_round": 4,
+          "delta_log_evidence": 0.12578663081549024,
+          "allowed_decrease_tolerance": 3.256507809611835e-08,
+          "non_decreasing_within_tolerance": true
+        },
+        {
+          "from_round": 4,
+          "to_round": 5,
+          "delta_log_evidence": 0.030848605891030445,
+          "allowed_decrease_tolerance": 3.243929146530286e-08,
+          "non_decreasing_within_tolerance": true
+        },
+        {
+          "from_round": 5,
+          "to_round": 6,
+          "delta_log_evidence": 0.00667047484166261,
+          "allowed_decrease_tolerance": 3.240844285941183e-08,
+          "non_decreasing_within_tolerance": true
+        },
+        {
+          "from_round": 6,
+          "to_round": 7,
+          "delta_log_evidence": 0.0013975321655834705,
+          "allowed_decrease_tolerance": 3.2401772384570165e-08,
+          "non_decreasing_within_tolerance": true
+        },
+        {
+          "from_round": 7,
+          "to_round": 8,
+          "delta_log_evidence": 0.0002991504537419587,
+          "allowed_decrease_tolerance": 3.2400374852404584e-08,
+          "non_decreasing_within_tolerance": true
+        }
+      ],
+      "monotonic_within_tolerance": true
+    },
+    "whole_window_interleaved": {
+      "run_id": "WO-DC-REP-20261212-01:whole_window_interleaved",
+      "deltas": [
+        {
+          "from_round": 0,
+          "to_round": 1,
+          "delta_log_evidence": 11.6863335462916,
+          "allowed_decrease_tolerance": 4.5430466339525064e-08,
+          "non_decreasing_within_tolerance": true
+        },
+        {
+          "from_round": 1,
+          "to_round": 2,
+          "delta_log_evidence": 0.7942639028411094,
+          "allowed_decrease_tolerance": 3.374413279323346e-08,
+          "non_decreasing_within_tolerance": true
+        },
+        {
+          "from_round": 2,
+          "to_round": 3,
+          "delta_log_evidence": 0.38479079427401075,
+          "allowed_decrease_tolerance": 3.294986889039236e-08,
+          "non_decreasing_within_tolerance": true
+        },
+        {
+          "from_round": 3,
+          "to_round": 4,
+          "delta_log_evidence": 0.12578663081548314,
+          "allowed_decrease_tolerance": 3.2565078096118347e-08,
+          "non_decreasing_within_tolerance": true
+        },
+        {
+          "from_round": 4,
+          "to_round": 5,
+          "delta_log_evidence": 0.03084860589103755,
+          "allowed_decrease_tolerance": 3.243929146530286e-08,
+          "non_decreasing_within_tolerance": true
+        },
+        {
+          "from_round": 5,
+          "to_round": 6,
+          "delta_log_evidence": 0.006670474841655505,
+          "allowed_decrease_tolerance": 3.240844285941182e-08,
+          "non_decreasing_within_tolerance": true
+        },
+        {
+          "from_round": 6,
+          "to_round": 7,
+          "delta_log_evidence": 0.001397532165576365,
+          "allowed_decrease_tolerance": 3.2401772384570165e-08,
+          "non_decreasing_within_tolerance": true
+        },
+        {
+          "from_round": 7,
+          "to_round": 8,
+          "delta_log_evidence": 0.0002991504537490641,
+          "allowed_decrease_tolerance": 3.240037485240459e-08,
+          "non_decreasing_within_tolerance": true
+        }
+      ],
+      "monotonic_within_tolerance": true
+    }
+  },
+  "scenarios": {
+    "shared_groups": [
+      {
+        "id": "shared_alpha_beta_duration",
+        "states": [
+          "shared_alpha",
+          "shared_beta"
+        ],
+        "lengths": [
+          1,
+          2,
+          3
+        ]
+      }
+    ],
+    "has_shared_group": true,
+    "all_published_duration_probabilities_positive": true,
+    "group_support_shapes_preserved": true,
+    "no_opportunity_observations": [
+      {
+        "round": 0,
+        "group_id": "dormant_unobserved_group",
+        "duration": [
+          0.6,
+          0.4
+        ]
+      },
+      {
+        "round": 1,
+        "group_id": "dormant_unobserved_group",
+        "duration": [
+          0.6,
+          0.4
+        ]
+      },
+      {
+        "round": 2,
+        "group_id": "dormant_unobserved_group",
+        "duration": [
+          0.6,
+          0.4
+        ]
+      },
+      {
+        "round": 3,
+        "group_id": "dormant_unobserved_group",
+        "duration": [
+          0.6,
+          0.4
+        ]
+      },
+      {
+        "round": 4,
+        "group_id": "dormant_unobserved_group",
+        "duration": [
+          0.6,
+          0.4
+        ]
+      },
+      {
+        "round": 5,
+        "group_id": "dormant_unobserved_group",
+        "duration": [
+          0.6,
+          0.4
+        ]
+      },
+      {
+        "round": 6,
+        "group_id": "dormant_unobserved_group",
+        "duration": [
+          0.6,
+          0.4
+        ]
+      },
+      {
+        "round": 7,
+        "group_id": "dormant_unobserved_group",
+        "duration": [
+          0.6,
+          0.4
+        ]
+      },
+      {
+        "round": 8,
+        "group_id": "dormant_unobserved_group",
+        "duration": [
+          0.6,
+          0.4
+        ]
+      }
+    ],
+    "no_opportunity_group_retention_ok": true,
+    "annotation_override_cases": [
+      {
+        "window_id": "W02-OVERRIDE-RRR-QP",
+        "forced_boundaries": [
+          3
+        ],
+        "annotation_ids": [
+          "ANN-W02-B3"
+        ],
+        "unconstrained_best": [
+          {
+            "start": 0,
+            "end": 2,
+            "state": "shared_beta"
+          },
+          {
+            "start": 2,
+            "end": 4,
+            "state": "shared_alpha"
+          },
+          {
+            "start": 4,
+            "end": 5,
+            "state": "shared_beta"
+          }
+        ],
+        "unconstrained_score": -9.801452873847884,
+        "unconstrained_violated_boundaries": [
+          3
+        ],
+        "annotated_best": [
+          {
+            "start": 0,
+            "end": 3,
+            "state_index": 1,
+            "state": "shared_beta"
+          },
+          {
+            "start": 3,
+            "end": 4,
+            "state_index": 0,
+            "state": "shared_alpha"
+          },
+          {
+            "start": 4,
+            "end": 5,
+            "state_index": 1,
+            "state": "shared_beta"
+          }
+        ],
+        "annotated_best_score": -11.22856922948803,
+        "annotations_satisfied": true
+      }
+    ],
+    "has_override_window_invalidating_original_best": true,
+    "deterministic_small_windows": [
+      {
+        "window_id": "W01-DETERMINISTIC-QQP-X",
+        "unique_exhaustive_path": [
+          {
+            "start": 0,
+            "end": 2,
+            "state": "shared_alpha"
+          },
+          {
+            "start": 2,
+            "end": 3,
+            "state": "shared_beta"
+          },
+          {
+            "start": 3,
+            "end": 4,
+            "state": "bridge_x"
+          }
+        ],
+        "expected_truth": [
+          {
+            "start": 0,
+            "end": 2,
+            "state": "shared_alpha"
+          },
+          {
+            "start": 2,
+            "end": 3,
+            "state": "shared_beta"
+          },
+          {
+            "start": 3,
+            "end": 4,
+            "state": "bridge_x"
+          }
+        ],
+        "matches_declared_truth": true
+      }
+    ],
+    "has_independently_determined_small_window": true,
+    "initial_log_evidence": -45.43046633952506,
+    "final_log_evidence": -32.40007570195084,
+    "announced_minimum_final_log_evidence": -39.0,
+    "target_above_initial_evidence": true,
+    "final_meets_announced_target": true
+  },
+  "exhaustive": {
+    "checks": [
+      {
+        "window_id": "W01-DETERMINISTIC-QQP-X",
+        "path_count": 1,
+        "dynamic_programming_log_evidence": -5.57357691900126,
+        "exhaustive_log_evidence": -5.57357691900126,
+        "absolute_error": 0.0,
+        "best_exhaustive_score": -5.57357691900126,
+        "best_exhaustive_segments": [
+          {
+            "start": 0,
+            "end": 2,
+            "state_index": 0,
+            "state": "shared_alpha"
+          },
+          {
+            "start": 2,
+            "end": 3,
+            "state_index": 1,
+            "state": "shared_beta"
+          },
+          {
+            "start": 3,
+            "end": 4,
+            "state_index": 2,
+            "state": "bridge_x"
+          }
+        ]
+      },
+      {
+        "window_id": "W02-OVERRIDE-RRR-QP",
+        "path_count": 4,
+        "dynamic_programming_log_evidence": -10.711046084274317,
+        "exhaustive_log_evidence": -10.711046084274319,
+        "absolute_error": 1.7763568394002505e-15,
+        "best_exhaustive_score": -11.22856922948803,
+        "best_exhaustive_segments": [
+          {
+            "start": 0,
+            "end": 3,
+            "state_index": 1,
+            "state": "shared_beta"
+          },
+          {
+            "start": 3,
+            "end": 4,
+            "state_index": 0,
+            "state": "shared_alpha"
+          },
+          {
+            "start": 4,
+            "end": 5,
+            "state_index": 1,
+            "state": "shared_beta"
+          }
+        ]
+      },
+      {
+        "window_id": "W03-LENGTH3-RUNS-QQQ-PPP-X",
+        "path_count": 1,
+        "dynamic_programming_log_evidence": -6.54198365201443,
+        "exhaustive_log_evidence": -6.541983652014429,
+        "absolute_error": 8.881784197001252e-16,
+        "best_exhaustive_score": -6.541983652014429,
+        "best_exhaustive_segments": [
+          {
+            "start": 0,
+            "end": 3,
+            "state_index": 0,
+            "state": "shared_alpha"
+          },
+          {
+            "start": 3,
+            "end": 6,
+            "state_index": 1,
+            "state": "shared_beta"
+          },
+          {
+            "start": 6,
+            "end": 7,
+            "state_index": 2,
+            "state": "bridge_x"
+          }
+        ]
+      },
+      {
+        "window_id": "W04-ALTERNATING-READEACH",
+        "path_count": 1,
+        "dynamic_programming_log_evidence": -10.86392611590012,
+        "exhaustive_log_evidence": -10.86392611590012,
+        "absolute_error": 0.0,
+        "best_exhaustive_score": -10.86392611590012,
+        "best_exhaustive_segments": [
+          {
+            "start": 0,
+            "end": 1,
+            "state_index": 0,
+            "state": "shared_alpha"
+          },
+          {
+            "start": 1,
+            "end": 2,
+            "state_index": 1,
+            "state": "shared_beta"
+          },
+          {
+            "start": 2,
+            "end": 3,
+            "state_index": 0,
+            "state": "shared_alpha"
+          },
+          {
+            "start": 3,
+            "end": 4,
+            "state_index": 1,
+            "state": "shared_beta"
+          },
+          {
+            "start": 4,
+            "end": 5,
+            "state_index": 2,
+            "state": "bridge_x"
+          }
+        ]
+      },
+      {
+        "window_id": "W05-MISSING-Q-NONE-Q-PP",
+        "path_count": 3,
+        "dynamic_programming_log_evidence": -4.214653754677502,
+        "exhaustive_log_evidence": -4.214653754677501,
+        "absolute_error": 8.881784197001252e-16,
+        "best_exhaustive_score": -4.25182107901894,
+        "best_exhaustive_segments": [
+          {
+            "start": 0,
+            "end": 3,
+            "state_index": 0,
+            "state": "shared_alpha"
+          },
+          {
+            "start": 3,
+            "end": 5,
+            "state_index": 1,
+            "state": "shared_beta"
+          }
+        ]
+      },
+      {
+        "window_id": "W06-CONFIRMED-RRQ-PR",
+        "path_count": 8,
+        "dynamic_programming_log_evidence": -7.525279813657434,
+        "exhaustive_log_evidence": -7.525279813657433,
+        "absolute_error": 8.881784197001252e-16,
+        "best_exhaustive_score": -7.83534001747505,
+        "best_exhaustive_segments": [
+          {
+            "start": 0,
+            "end": 3,
+            "state_index": 0,
+            "state": "shared_alpha"
+          },
+          {
+            "start": 3,
+            "end": 5,
+            "state_index": 1,
+            "state": "shared_beta"
+          }
+        ]
+      }
+    ]
+  },
+  "exhaustive_published": {
+    "run_id": "central",
+    "rounds": [
+      {
+        "round": 0,
+        "max_window_absolute_error": 1.7763568394002505e-15,
+        "windows": [
+          {
+            "window_id": "W01-DETERMINISTIC-QQP-X",
+            "path_count": 1,
+            "dynamic_programming_log_evidence": -5.57357691900126,
+            "exhaustive_log_evidence": -5.57357691900126,
+            "absolute_error": 0.0,
+            "within_tolerance": true
+          },
+          {
+            "window_id": "W02-OVERRIDE-RRR-QP",
+            "path_count": 4,
+            "dynamic_programming_log_evidence": -10.711046084274317,
+            "exhaustive_log_evidence": -10.711046084274319,
+            "absolute_error": 1.7763568394002505e-15,
+            "within_tolerance": true
+          },
+          {
+            "window_id": "W03-LENGTH3-RUNS-QQQ-PPP-X",
+            "path_count": 1,
+            "dynamic_programming_log_evidence": -6.54198365201443,
+            "exhaustive_log_evidence": -6.541983652014429,
+            "absolute_error": 8.881784197001252e-16,
+            "within_tolerance": true
+          },
+          {
+            "window_id": "W04-ALTERNATING-READEACH",
+            "path_count": 1,
+            "dynamic_programming_log_evidence": -10.86392611590012,
+            "exhaustive_log_evidence": -10.86392611590012,
+            "absolute_error": 0.0,
+            "within_tolerance": true
+          },
+          {
+            "window_id": "W05-MISSING-Q-NONE-Q-PP",
+            "path_count": 3,
+            "dynamic_programming_log_evidence": -4.214653754677502,
+            "exhaustive_log_evidence": -4.214653754677501,
+            "absolute_error": 8.881784197001252e-16,
+            "within_tolerance": true
+          },
+          {
+            "window_id": "W06-CONFIRMED-RRQ-PR",
+            "path_count": 8,
+            "dynamic_programming_log_evidence": -7.525279813657434,
+            "exhaustive_log_evidence": -7.525279813657433,
+            "absolute_error": 8.881784197001252e-16,
+            "within_tolerance": true
+          }
+        ]
+      },
+      {
+        "round": 1,
+        "max_window_absolute_error": 0.0,
+        "windows": [
+          {
+            "window_id": "W01-DETERMINISTIC-QQP-X",
+            "path_count": 1,
+            "dynamic_programming_log_evidence": -3.5973538189026852,
+            "exhaustive_log_evidence": -3.5973538189026852,
+            "absolute_error": 0.0,
+            "within_tolerance": true
+          },
+          {
+            "window_id": "W02-OVERRIDE-RRR-QP",
+            "path_count": 4,
+            "dynamic_programming_log_evidence": -8.600430232847668,
+            "exhaustive_log_evidence": -8.600430232847668,
+            "absolute_error": 0.0,
+            "within_tolerance": true
+          },
+          {
+            "window_id": "W03-LENGTH3-RUNS-QQQ-PPP-X",
+            "path_count": 1,
+            "dynamic_programming_log_evidence": -4.8129308413779786,
+            "exhaustive_log_evidence": -4.8129308413779786,
+            "absolute_error": 0.0,
+            "within_tolerance": true
+          },
+          {
+            "window_id": "W04-ALTERNATING-READEACH",
+            "path_count": 1,
+            "dynamic_programming_log_evidence": -5.351401697999178,
+            "exhaustive_log_evidence": -5.351401697999178,
+            "absolute_error": 0.0,
+            "within_tolerance": true
+          },
+          {
+            "window_id": "W05-MISSING-Q-NONE-Q-PP",
+            "path_count": 3,
+            "dynamic_programming_log_evidence": -3.755917872495568,
+            "exhaustive_log_evidence": -3.755917872495568,
+            "absolute_error": 0.0,
+            "within_tolerance": true
+          },
+          {
+            "window_id": "W06-CONFIRMED-RRQ-PR",
+            "path_count": 8,
+            "dynamic_programming_log_evidence": -7.626098329610388,
+            "exhaustive_log_evidence": -7.626098329610388,
+            "absolute_error": 0.0,
+            "within_tolerance": true
+          }
+        ]
+      },
+      {
+        "round": 2,
+        "max_window_absolute_error": 8.881784197001252e-16,
+        "windows": [
+          {
+            "window_id": "W01-DETERMINISTIC-QQP-X",
+            "path_count": 1,
+            "dynamic_programming_log_evidence": -3.578761314340485,
+            "exhaustive_log_evidence": -3.578761314340485,
+            "absolute_error": 0.0,
+            "within_tolerance": true
+          },
+          {
+            "window_id": "W02-OVERRIDE-RRR-QP",
+            "path_count": 4,
+            "dynamic_programming_log_evidence": -8.311718277682193,
+            "exhaustive_log_evidence": -8.311718277682193,
+            "absolute_error": 0.0,
+            "within_tolerance": true
+          },
+          {
+            "window_id": "W03-LENGTH3-RUNS-QQQ-PPP-X",
+            "path_count": 1,
+            "dynamic_programming_log_evidence": -5.19805494910649,
+            "exhaustive_log_evidence": -5.198054949106489,
+            "absolute_error": 8.881784197001252e-16,
+            "within_tolerance": true
+          },
+          {
+            "window_id": "W04-ALTERNATING-READEACH",
+            "path_count": 1,
+            "dynamic_programming_log_evidence": -4.755780250820255,
+            "exhaustive_log_evidence": -4.755780250820254,
+            "absolute_error": 8.881784197001252e-16,
+            "within_tolerance": true
+          },
+          {
+            "window_id": "W05-MISSING-Q-NONE-Q-PP",
+            "path_count": 3,
+            "dynamic_programming_log_evidence": -3.796281403435013,
+            "exhaustive_log_evidence": -3.796281403435013,
+            "absolute_error": 0.0,
+            "within_tolerance": true
+          },
+          {
+            "window_id": "W06-CONFIRMED-RRQ-PR",
+            "path_count": 8,
+            "dynamic_programming_log_evidence": -7.309272695007918,
+            "exhaustive_log_evidence": -7.309272695007918,
+            "absolute_error": 0.0,
+            "within_tolerance": true
+          }
+        ]
+      },
+      {
+        "round": 3,
+        "max_window_absolute_error": 1.7763568394002505e-15,
+        "windows": [
+          {
+            "window_id": "W01-DETERMINISTIC-QQP-X",
+            "path_count": 1,
+            "dynamic_programming_log_evidence": -3.5930768368748427,
+            "exhaustive_log_evidence": -3.5930768368748423,
+            "absolute_error": 4.440892098500626e-16,
+            "within_tolerance": true
+          },
+          {
+            "window_id": "W02-OVERRIDE-RRR-QP",
+            "path_count": 4,
+            "dynamic_programming_log_evidence": -8.166855612486675,
+            "exhaustive_log_evidence": -8.166855612486673,
+            "absolute_error": 1.7763568394002505e-15,
+            "within_tolerance": true
+          },
+          {
+            "window_id": "W03-LENGTH3-RUNS-QQQ-PPP-X",
+            "path_count": 1,
+            "dynamic_programming_log_evidence": -5.445327586095141,
+            "exhaustive_log_evidence": -5.445327586095141,
+            "absolute_error": 0.0,
+            "within_tolerance": true
+          },
+          {
+            "window_id": "W04-ALTERNATING-READEACH",
+            "path_count": 1,
+            "dynamic_programming_log_evidence": -4.459662513852022,
+            "exhaustive_log_evidence": -4.459662513852022,
+            "absolute_error": 0.0,
+            "within_tolerance": true
+          },
+          {
+            "window_id": "W05-MISSING-Q-NONE-Q-PP",
+            "path_count": 3,
+            "dynamic_programming_log_evidence": -3.8001437837327394,
+            "exhaustive_log_evidence": -3.800143783732739,
+            "absolute_error": 4.440892098500626e-16,
+            "within_tolerance": true
+          },
+          {
+            "window_id": "W06-CONFIRMED-RRQ-PR",
+            "path_count": 8,
+            "dynamic_programming_log_evidence": -7.100011763076919,
+            "exhaustive_log_evidence": -7.100011763076918,
+            "absolute_error": 8.881784197001252e-16,
+            "within_tolerance": true
+          }
+        ]
+      },
+      {
+        "round": 4,
+        "max_window_absolute_error": 4.440892098500626e-16,
+        "windows": [
+          {
+            "window_id": "W01-DETERMINISTIC-QQP-X",
+            "path_count": 1,
+            "dynamic_programming_log_evidence": -3.630831020739406,
+            "exhaustive_log_evidence": -3.630831020739406,
+            "absolute_error": 0.0,
+            "within_tolerance": true
+          },
+          {
+            "window_id": "W02-OVERRIDE-RRR-QP",
+            "path_count": 4,
+            "dynamic_programming_log_evidence": -8.119156153388184,
+            "exhaustive_log_evidence": -8.119156153388184,
+            "absolute_error": 0.0,
+            "within_tolerance": true
+          },
+          {
+            "window_id": "W03-LENGTH3-RUNS-QQQ-PPP-X",
+            "path_count": 1,
+            "dynamic_programming_log_evidence": -5.570631662366965,
+            "exhaustive_log_evidence": -5.570631662366965,
+            "absolute_error": 0.0,
+            "within_tolerance": true
+          },
+          {
+            "window_id": "W04-ALTERNATING-READEACH",
+            "path_count": 1,
+            "dynamic_programming_log_evidence": -4.312865713381925,
+            "exhaustive_log_evidence": -4.312865713381925,
+            "absolute_error": 0.0,
+            "within_tolerance": true
+          },
+          {
+            "window_id": "W05-MISSING-Q-NONE-Q-PP",
+            "path_count": 3,
+            "dynamic_programming_log_evidence": -3.808683780037232,
+            "exhaustive_log_evidence": -3.8086837800372324,
+            "absolute_error": 4.440892098500626e-16,
+            "within_tolerance": true
+          },
+          {
+            "window_id": "W06-CONFIRMED-RRQ-PR",
+            "path_count": 8,
+            "dynamic_programming_log_evidence": -6.997123135389145,
+            "exhaustive_log_evidence": -6.997123135389145,
+            "absolute_error": 0.0,
+            "within_tolerance": true
+          }
+        ]
+      },
+      {
+        "round": 5,
+        "max_window_absolute_error": 1.7763568394002505e-15,
+        "windows": [
+          {
+            "window_id": "W01-DETERMINISTIC-QQP-X",
+            "path_count": 1,
+            "dynamic_programming_log_evidence": -3.661713961231437,
+            "exhaustive_log_evidence": -3.661713961231437,
+            "absolute_error": 0.0,
+            "within_tolerance": true
+          },
+          {
+            "window_id": "W02-OVERRIDE-RRR-QP",
+            "path_count": 4,
+            "dynamic_programming_log_evidence": -8.10337985706726,
+            "exhaustive_log_evidence": -8.103379857067262,
+            "absolute_error": 1.7763568394002505e-15,
+            "within_tolerance": true
+          },
+          {
+            "window_id": "W03-LENGTH3-RUNS-QQQ-PPP-X",
+            "path_count": 1,
+            "dynamic_programming_log_evidence": -5.633833827071516,
+            "exhaustive_log_evidence": -5.633833827071516,
+            "absolute_error": 0.0,
+            "within_tolerance": true
+          },
+          {
+            "window_id": "W04-ALTERNATING-READEACH",
+            "path_count": 1,
+            "dynamic_programming_log_evidence": -4.242262907183115,
+            "exhaustive_log_evidence": -4.242262907183115,
+            "absolute_error": 0.0,
+            "within_tolerance": true
+          },
+          {
+            "window_id": "W05-MISSING-Q-NONE-Q-PP",
+            "path_count": 3,
+            "dynamic_programming_log_evidence": -3.817942297899253,
+            "exhaustive_log_evidence": -3.817942297899253,
+            "absolute_error": 0.0,
+            "within_tolerance": true
+          },
+          {
+            "window_id": "W06-CONFIRMED-RRQ-PR",
+            "path_count": 8,
+            "dynamic_programming_log_evidence": -6.949310008959242,
+            "exhaustive_log_evidence": -6.949310008959243,
+            "absolute_error": 8.881784197001252e-16,
+            "within_tolerance": true
+          }
+        ]
+      },
+      {
+        "round": 6,
+        "max_window_absolute_error": 4.440892098500626e-16,
+        "windows": [
+          {
+            "window_id": "W01-DETERMINISTIC-QQP-X",
+            "path_count": 1,
+            "dynamic_programming_log_evidence": -3.679367646099707,
+            "exhaustive_log_evidence": -3.6793676460997067,
+            "absolute_error": 4.440892098500626e-16,
+            "within_tolerance": true
+          },
+          {
+            "window_id": "W02-OVERRIDE-RRR-QP",
+            "path_count": 4,
+            "dynamic_programming_log_evidence": -8.095477863240198,
+            "exhaustive_log_evidence": -8.095477863240198,
+            "absolute_error": 0.0,
+            "within_tolerance": true
+          },
+          {
+            "window_id": "W03-LENGTH3-RUNS-QQQ-PPP-X",
+            "path_count": 1,
+            "dynamic_programming_log_evidence": -5.667556875069636,
+            "exhaustive_log_evidence": -5.667556875069636,
+            "absolute_error": 0.0,
+            "within_tolerance": true
+          },
+          {
+            "window_id": "W04-ALTERNATING-READEACH",
+            "path_count": 1,
+            "dynamic_programming_log_evidence": -4.207900772683393,
+            "exhaustive_log_evidence": -4.207900772683393,
+            "absolute_error": 0.0,
+            "within_tolerance": true
+          },
+          {
+            "window_id": "W05-MISSING-Q-NONE-Q-PP",
+            "path_count": 3,
+            "dynamic_programming_log_evidence": -3.8240308340247333,
+            "exhaustive_log_evidence": -3.8240308340247338,
+            "absolute_error": 4.440892098500626e-16,
+            "within_tolerance": true
+          },
+          {
+            "window_id": "W06-CONFIRMED-RRQ-PR",
+            "path_count": 8,
+            "dynamic_programming_log_evidence": -6.927438393452497,
+            "exhaustive_log_evidence": -6.927438393452497,
+            "absolute_error": 0.0,
+            "within_tolerance": true
+          }
+        ]
+      },
+      {
+        "round": 7,
+        "max_window_absolute_error": 1.7763568394002505e-15,
+        "windows": [
+          {
+            "window_id": "W01-DETERMINISTIC-QQP-X",
+            "path_count": 1,
+            "dynamic_programming_log_evidence": -3.6882331133099138,
+            "exhaustive_log_evidence": -3.6882331133099133,
+            "absolute_error": 4.440892098500626e-16,
+            "within_tolerance": true
+          },
+          {
+            "window_id": "W02-OVERRIDE-RRR-QP",
+            "path_count": 4,
+            "dynamic_programming_log_evidence": -8.090332417950936,
+            "exhaustive_log_evidence": -8.090332417950934,
+            "absolute_error": 1.7763568394002505e-15,
+            "within_tolerance": true
+          },
+          {
+            "window_id": "W03-LENGTH3-RUNS-QQQ-PPP-X",
+            "path_count": 1,
+            "dynamic_programming_log_evidence": -5.686090819471955,
+            "exhaustive_log_evidence": -5.686090819471955,
+            "absolute_error": 0.0,
+            "within_tolerance": true
+          },
+          {
+            "window_id": "W04-ALTERNATING-READEACH",
+            "path_count": 1,
+            "dynamic_programming_log_evidence": -4.190799394433916,
+            "exhaustive_log_evidence": -4.190799394433915,
+            "absolute_error": 8.881784197001252e-16,
+            "within_tolerance": true
+          },
+          {
+            "window_id": "W05-MISSING-Q-NONE-Q-PP",
+            "path_count": 3,
+            "dynamic_programming_log_evidence": -3.827419405666718,
+            "exhaustive_log_evidence": -3.827419405666718,
+            "absolute_error": 0.0,
+            "within_tolerance": true
+          },
+          {
+            "window_id": "W06-CONFIRMED-RRQ-PR",
+            "path_count": 8,
+            "dynamic_programming_log_evidence": -6.9174997015711455,
+            "exhaustive_log_evidence": -6.917499701571146,
+            "absolute_error": 8.881784197001252e-16,
+            "within_tolerance": true
+          }
+        ]
+      },
+      {
+        "round": 8,
+        "max_window_absolute_error": 1.7763568394002505e-15,
+        "windows": [
+          {
+            "window_id": "W01-DETERMINISTIC-QQP-X",
+            "path_count": 1,
+            "dynamic_programming_log_evidence": -3.6924988144808797,
+            "exhaustive_log_evidence": -3.6924988144808792,
+            "absolute_error": 4.440892098500626e-16,
+            "within_tolerance": true
+          },
+          {
+            "window_id": "W02-OVERRIDE-RRR-QP",
+            "path_count": 4,
+            "dynamic_programming_log_evidence": -8.086871738969668,
+            "exhaustive_log_evidence": -8.08687173896967,
+            "absolute_error": 1.7763568394002505e-15,
+            "within_tolerance": true
+          },
+          {
+            "window_id": "W03-LENGTH3-RUNS-QQQ-PPP-X",
+            "path_count": 1,
+            "dynamic_programming_log_evidence": -5.696416064948997,
+            "exhaustive_log_evidence": -5.6964160649489965,
+            "absolute_error": 8.881784197001252e-16,
+            "within_tolerance": true
+          },
+          {
+            "window_id": "W04-ALTERNATING-READEACH",
+            "path_count": 1,
+            "dynamic_programming_log_evidence": -4.182097157800817,
+            "exhaustive_log_evidence": -4.182097157800817,
+            "absolute_error": 0.0,
+            "within_tolerance": true
+          },
+          {
+            "window_id": "W05-MISSING-Q-NONE-Q-PP",
+            "path_count": 3,
+            "dynamic_programming_log_evidence": -3.829214252557083,
+            "exhaustive_log_evidence": -3.8292142525570823,
+            "absolute_error": 8.881784197001252e-16,
+            "within_tolerance": true
+          },
+          {
+            "window_id": "W06-CONFIRMED-RRQ-PR",
+            "path_count": 8,
+            "dynamic_programming_log_evidence": -6.912977673193398,
+            "exhaustive_log_evidence": -6.9129776731933985,
+            "absolute_error": 8.881784197001252e-16,
+            "within_tolerance": true
+          }
+        ]
+      }
+    ],
+    "max_absolute_error": 1.7763568394002505e-15,
+    "all_ok": true
+  }
+}

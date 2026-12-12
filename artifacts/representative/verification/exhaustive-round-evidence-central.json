@@ -1,0 +1,493 @@
+{
+  "run_id": "central",
+  "rounds": [
+    {
+      "round": 0,
+      "max_window_absolute_error": 1.7763568394002505e-15,
+      "windows": [
+        {
+          "window_id": "W01-DETERMINISTIC-QQP-X",
+          "path_count": 1,
+          "dynamic_programming_log_evidence": -5.57357691900126,
+          "exhaustive_log_evidence": -5.57357691900126,
+          "absolute_error": 0.0,
+          "within_tolerance": true
+        },
+        {
+          "window_id": "W02-OVERRIDE-RRR-QP",
+          "path_count": 4,
+          "dynamic_programming_log_evidence": -10.711046084274317,
+          "exhaustive_log_evidence": -10.711046084274319,
+          "absolute_error": 1.7763568394002505e-15,
+          "within_tolerance": true
+        },
+        {
+          "window_id": "W03-LENGTH3-RUNS-QQQ-PPP-X",
+          "path_count": 1,
+          "dynamic_programming_log_evidence": -6.54198365201443,
+          "exhaustive_log_evidence": -6.541983652014429,
+          "absolute_error": 8.881784197001252e-16,
+          "within_tolerance": true
+        },
+        {
+          "window_id": "W04-ALTERNATING-READEACH",
+          "path_count": 1,
+          "dynamic_programming_log_evidence": -10.86392611590012,
+          "exhaustive_log_evidence": -10.86392611590012,
+          "absolute_error": 0.0,
+          "within_tolerance": true
+        },
+        {
+          "window_id": "W05-MISSING-Q-NONE-Q-PP",
+          "path_count": 3,
+          "dynamic_programming_log_evidence": -4.214653754677502,
+          "exhaustive_log_evidence": -4.214653754677501,
+          "absolute_error": 8.881784197001252e-16,
+          "within_tolerance": true
+        },
+        {
+          "window_id": "W06-CONFIRMED-RRQ-PR",
+          "path_count": 8,
+          "dynamic_programming_log_evidence": -7.525279813657434,
+          "exhaustive_log_evidence": -7.525279813657433,
+          "absolute_error": 8.881784197001252e-16,
+          "within_tolerance": true
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "max_window_absolute_error": 0.0,
+      "windows": [
+        {
+          "window_id": "W01-DETERMINISTIC-QQP-X",
+          "path_count": 1,
+          "dynamic_programming_log_evidence": -3.5973538189026852,
+          "exhaustive_log_evidence": -3.5973538189026852,
+          "absolute_error": 0.0,
+          "within_tolerance": true
+        },
+        {
+          "window_id": "W02-OVERRIDE-RRR-QP",
+          "path_count": 4,
+          "dynamic_programming_log_evidence": -8.600430232847668,
+          "exhaustive_log_evidence": -8.600430232847668,
+          "absolute_error": 0.0,
+          "within_tolerance": true
+        },
+        {
+          "window_id": "W03-LENGTH3-RUNS-QQQ-PPP-X",
+          "path_count": 1,
+          "dynamic_programming_log_evidence": -4.8129308413779786,
+          "exhaustive_log_evidence": -4.8129308413779786,
+          "absolute_error": 0.0,
+          "within_tolerance": true
+        },
+        {
+          "window_id": "W04-ALTERNATING-READEACH",
+          "path_count": 1,
+          "dynamic_programming_log_evidence": -5.351401697999178,
+          "exhaustive_log_evidence": -5.351401697999178,
+          "absolute_error": 0.0,
+          "within_tolerance": true
+        },
+        {
+          "window_id": "W05-MISSING-Q-NONE-Q-PP",
+          "path_count": 3,
+          "dynamic_programming_log_evidence": -3.755917872495568,
+          "exhaustive_log_evidence": -3.755917872495568,
+          "absolute_error": 0.0,
+          "within_tolerance": true
+        },
+        {
+          "window_id": "W06-CONFIRMED-RRQ-PR",
+          "path_count": 8,
+          "dynamic_programming_log_evidence": -7.626098329610388,
+          "exhaustive_log_evidence": -7.626098329610388,
+          "absolute_error": 0.0,
+          "within_tolerance": true
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "max_window_absolute_error": 8.881784197001252e-16,
+      "windows": [
+        {
+          "window_id": "W01-DETERMINISTIC-QQP-X",
+          "path_count": 1,
+          "dynamic_programming_log_evidence": -3.578761314340485,
+          "exhaustive_log_evidence": -3.578761314340485,
+          "absolute_error": 0.0,
+          "within_tolerance": true
+        },
+        {
+          "window_id": "W02-OVERRIDE-RRR-QP",
+          "path_count": 4,
+          "dynamic_programming_log_evidence": -8.311718277682193,
+          "exhaustive_log_evidence": -8.311718277682193,
+          "absolute_error": 0.0,
+          "within_tolerance": true
+        },
+        {
+          "window_id": "W03-LENGTH3-RUNS-QQQ-PPP-X",
+          "path_count": 1,
+          "dynamic_programming_log_evidence": -5.19805494910649,
+          "exhaustive_log_evidence": -5.198054949106489,
+          "absolute_error": 8.881784197001252e-16,
+          "within_tolerance": true
+        },
+        {
+          "window_id": "W04-ALTERNATING-READEACH",
+          "path_count": 1,
+          "dynamic_programming_log_evidence": -4.755780250820255,
+          "exhaustive_log_evidence": -4.755780250820254,
+          "absolute_error": 8.881784197001252e-16,
+          "within_tolerance": true
+        },
+        {
+          "window_id": "W05-MISSING-Q-NONE-Q-PP",
+          "path_count": 3,
+          "dynamic_programming_log_evidence": -3.796281403435013,
+          "exhaustive_log_evidence": -3.796281403435013,
+          "absolute_error": 0.0,
+          "within_tolerance": true
+        },
+        {
+          "window_id": "W06-CONFIRMED-RRQ-PR",
+          "path_count": 8,
+          "dynamic_programming_log_evidence": -7.309272695007918,
+          "exhaustive_log_evidence": -7.309272695007918,
+          "absolute_error": 0.0,
+          "within_tolerance": true
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "max_window_absolute_error": 1.7763568394002505e-15,
+      "windows": [
+        {
+          "window_id": "W01-DETERMINISTIC-QQP-X",
+          "path_count": 1,
+          "dynamic_programming_log_evidence": -3.5930768368748427,
+          "exhaustive_log_evidence": -3.5930768368748423,
+          "absolute_error": 4.440892098500626e-16,
+          "within_tolerance": true
+        },
+        {
+          "window_id": "W02-OVERRIDE-RRR-QP",
+          "path_count": 4,
+          "dynamic_programming_log_evidence": -8.166855612486675,
+          "exhaustive_log_evidence": -8.166855612486673,
+          "absolute_error": 1.7763568394002505e-15,
+          "within_tolerance": true
+        },
+        {
+          "window_id": "W03-LENGTH3-RUNS-QQQ-PPP-X",
+          "path_count": 1,
+          "dynamic_programming_log_evidence": -5.445327586095141,
+          "exhaustive_log_evidence": -5.445327586095141,
+          "absolute_error": 0.0,
+          "within_tolerance": true
+        },
+        {
+          "window_id": "W04-ALTERNATING-READEACH",
+          "path_count": 1,
+          "dynamic_programming_log_evidence": -4.459662513852022,
+          "exhaustive_log_evidence": -4.459662513852022,
+          "absolute_error": 0.0,
+          "within_tolerance": true
+        },
+        {
+          "window_id": "W05-MISSING-Q-NONE-Q-PP",
+          "path_count": 3,
+          "dynamic_programming_log_evidence": -3.8001437837327394,
+          "exhaustive_log_evidence": -3.800143783732739,
+          "absolute_error": 4.440892098500626e-16,
+          "within_tolerance": true
+        },
+        {
+          "window_id": "W06-CONFIRMED-RRQ-PR",
+          "path_count": 8,
+          "dynamic_programming_log_evidence": -7.100011763076919,
+          "exhaustive_log_evidence": -7.100011763076918,
+          "absolute_error": 8.881784197001252e-16,
+          "within_tolerance": true
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "max_window_absolute_error": 4.440892098500626e-16,
+      "windows": [
+        {
+          "window_id": "W01-DETERMINISTIC-QQP-X",
+          "path_count": 1,
+          "dynamic_programming_log_evidence": -3.630831020739406,
+          "exhaustive_log_evidence": -3.630831020739406,
+          "absolute_error": 0.0,
+          "within_tolerance": true
+        },
+        {
+          "window_id": "W02-OVERRIDE-RRR-QP",
+          "path_count": 4,
+          "dynamic_programming_log_evidence": -8.119156153388184,
+          "exhaustive_log_evidence": -8.119156153388184,
+          "absolute_error": 0.0,
+          "within_tolerance": true
+        },
+        {
+          "window_id": "W03-LENGTH3-RUNS-QQQ-PPP-X",
+          "path_count": 1,
+          "dynamic_programming_log_evidence": -5.570631662366965,
+          "exhaustive_log_evidence": -5.570631662366965,
+          "absolute_error": 0.0,
+          "within_tolerance": true
+        },
+        {
+          "window_id": "W04-ALTERNATING-READEACH",
+          "path_count": 1,
+          "dynamic_programming_log_evidence": -4.312865713381925,
+          "exhaustive_log_evidence": -4.312865713381925,
+          "absolute_error": 0.0,
+          "within_tolerance": true
+        },
+        {
+          "window_id": "W05-MISSING-Q-NONE-Q-PP",
+          "path_count": 3,
+          "dynamic_programming_log_evidence": -3.808683780037232,
+          "exhaustive_log_evidence": -3.8086837800372324,
+          "absolute_error": 4.440892098500626e-16,
+          "within_tolerance": true
+        },
+        {
+          "window_id": "W06-CONFIRMED-RRQ-PR",
+          "path_count": 8,
+          "dynamic_programming_log_evidence": -6.997123135389145,
+          "exhaustive_log_evidence": -6.997123135389145,
+          "absolute_error": 0.0,
+          "within_tolerance": true
+        }
+      ]
+    },
+    {
+      "round": 5,
+      "max_window_absolute_error": 1.7763568394002505e-15,
+      "windows": [
+        {
+          "window_id": "W01-DETERMINISTIC-QQP-X",
+          "path_count": 1,
+          "dynamic_programming_log_evidence": -3.661713961231437,
+          "exhaustive_log_evidence": -3.661713961231437,
+          "absolute_error": 0.0,
+          "within_tolerance": true
+        },
+        {
+          "window_id": "W02-OVERRIDE-RRR-QP",
+          "path_count": 4,
+          "dynamic_programming_log_evidence": -8.10337985706726,
+          "exhaustive_log_evidence": -8.103379857067262,
+          "absolute_error": 1.7763568394002505e-15,
+          "within_tolerance": true
+        },
+        {
+          "window_id": "W03-LENGTH3-RUNS-QQQ-PPP-X",
+          "path_count": 1,
+          "dynamic_programming_log_evidence": -5.633833827071516,
+          "exhaustive_log_evidence": -5.633833827071516,
+          "absolute_error": 0.0,
+          "within_tolerance": true
+        },
+        {
+          "window_id": "W04-ALTERNATING-READEACH",
+          "path_count": 1,
+          "dynamic_programming_log_evidence": -4.242262907183115,
+          "exhaustive_log_evidence": -4.242262907183115,
+          "absolute_error": 0.0,
+          "within_tolerance": true
+        },
+        {
+          "window_id": "W05-MISSING-Q-NONE-Q-PP",
+          "path_count": 3,
+          "dynamic_programming_log_evidence": -3.817942297899253,
+          "exhaustive_log_evidence": -3.817942297899253,
+          "absolute_error": 0.0,
+          "within_tolerance": true
+        },
+        {
+          "window_id": "W06-CONFIRMED-RRQ-PR",
+          "path_count": 8,
+          "dynamic_programming_log_evidence": -6.949310008959242,
+          "exhaustive_log_evidence": -6.949310008959243,
+          "absolute_error": 8.881784197001252e-16,
+          "within_tolerance": true
+        }
+      ]
+    },
+    {
+      "round": 6,
+      "max_window_absolute_error": 4.440892098500626e-16,
+      "windows": [
+        {
+          "window_id": "W01-DETERMINISTIC-QQP-X",
+          "path_count": 1,
+          "dynamic_programming_log_evidence": -3.679367646099707,
+          "exhaustive_log_evidence": -3.6793676460997067,
+          "absolute_error": 4.440892098500626e-16,
+          "within_tolerance": true
+        },
+        {
+          "window_id": "W02-OVERRIDE-RRR-QP",
+          "path_count": 4,
+          "dynamic_programming_log_evidence": -8.095477863240198,
+          "exhaustive_log_evidence": -8.095477863240198,
+          "absolute_error": 0.0,
+          "within_tolerance": true
+        },
+        {
+          "window_id": "W03-LENGTH3-RUNS-QQQ-PPP-X",
+          "path_count": 1,
+          "dynamic_programming_log_evidence": -5.667556875069636,
+          "exhaustive_log_evidence": -5.667556875069636,
+          "absolute_error": 0.0,
+          "within_tolerance": true
+        },
+        {
+          "window_id": "W04-ALTERNATING-READEACH",
+          "path_count": 1,
+          "dynamic_programming_log_evidence": -4.207900772683393,
+          "exhaustive_log_evidence": -4.207900772683393,
+          "absolute_error": 0.0,
+          "within_tolerance": true
+        },
+        {
+          "window_id": "W05-MISSING-Q-NONE-Q-PP",
+          "path_count": 3,
+          "dynamic_programming_log_evidence": -3.8240308340247333,
+          "exhaustive_log_evidence": -3.8240308340247338,
+          "absolute_error": 4.440892098500626e-16,
+          "within_tolerance": true
+        },
+        {
+          "window_id": "W06-CONFIRMED-RRQ-PR",
+          "path_count": 8,
+          "dynamic_programming_log_evidence": -6.927438393452497,
+          "exhaustive_log_evidence": -6.927438393452497,
+          "absolute_error": 0.0,
+          "within_tolerance": true
+        }
+      ]
+    },
+    {
+      "round": 7,
+      "max_window_absolute_error": 1.7763568394002505e-15,
+      "windows": [
+        {
+          "window_id": "W01-DETERMINISTIC-QQP-X",
+          "path_count": 1,
+          "dynamic_programming_log_evidence": -3.6882331133099138,
+          "exhaustive_log_evidence": -3.6882331133099133,
+          "absolute_error": 4.440892098500626e-16,
+          "within_tolerance": true
+        },
+        {
+          "window_id": "W02-OVERRIDE-RRR-QP",
+          "path_count": 4,
+          "dynamic_programming_log_evidence": -8.090332417950936,
+          "exhaustive_log_evidence": -8.090332417950934,
+          "absolute_error": 1.7763568394002505e-15,
+          "within_tolerance": true
+        },
+        {
+          "window_id": "W03-LENGTH3-RUNS-QQQ-PPP-X",
+          "path_count": 1,
+          "dynamic_programming_log_evidence": -5.686090819471955,
+          "exhaustive_log_evidence": -5.686090819471955,
+          "absolute_error": 0.0,
+          "within_tolerance": true
+        },
+        {
+          "window_id": "W04-ALTERNATING-READEACH",
+          "path_count": 1,
+          "dynamic_programming_log_evidence": -4.190799394433916,
+          "exhaustive_log_evidence": -4.190799394433915,
+          "absolute_error": 8.881784197001252e-16,
+          "within_tolerance": true
+        },
+        {
+          "window_id": "W05-MISSING-Q-NONE-Q-PP",
+          "path_count": 3,
+          "dynamic_programming_log_evidence": -3.827419405666718,
+          "exhaustive_log_evidence": -3.827419405666718,
+          "absolute_error": 0.0,
+          "within_tolerance": true
+        },
+        {
+          "window_id": "W06-CONFIRMED-RRQ-PR",
+          "path_count": 8,
+          "dynamic_programming_log_evidence": -6.9174997015711455,
+          "exhaustive_log_evidence": -6.917499701571146,
+          "absolute_error": 8.881784197001252e-16,
+          "within_tolerance": true
+        }
+      ]
+    },
+    {
+      "round": 8,
+      "max_window_absolute_error": 1.7763568394002505e-15,
+      "windows": [
+        {
+          "window_id": "W01-DETERMINISTIC-QQP-X",
+          "path_count": 1,
+          "dynamic_programming_log_evidence": -3.6924988144808797,
+          "exhaustive_log_evidence": -3.6924988144808792,
+          "absolute_error": 4.440892098500626e-16,
+          "within_tolerance": true
+        },
+        {
+          "window_id": "W02-OVERRIDE-RRR-QP",
+          "path_count": 4,
+          "dynamic_programming_log_evidence": -8.086871738969668,
+          "exhaustive_log_evidence": -8.08687173896967,
+          "absolute_error": 1.7763568394002505e-15,
+          "within_tolerance": true
+        },
+        {
+          "window_id": "W03-LENGTH3-RUNS-QQQ-PPP-X",
+          "path_count": 1,
+          "dynamic_programming_log_evidence": -5.696416064948997,
+          "exhaustive_log_evidence": -5.6964160649489965,
+          "absolute_error": 8.881784197001252e-16,
+          "within_tolerance": true
+        },
+        {
+          "window_id": "W04-ALTERNATING-READEACH",
+          "path_count": 1,
+          "dynamic_programming_log_evidence": -4.182097157800817,
+          "exhaustive_log_evidence": -4.182097157800817,
+          "absolute_error": 0.0,
+          "within_tolerance": true
+        },
+        {
+          "window_id": "W05-MISSING-Q-NONE-Q-PP",
+          "path_count": 3,
+          "dynamic_programming_log_evidence": -3.829214252557083,
+          "exhaustive_log_evidence": -3.8292142525570823,
+          "absolute_error": 8.881784197001252e-16,
+          "within_tolerance": true
+        },
+        {
+          "window_id": "W06-CONFIRMED-RRQ-PR",
+          "path_count": 8,
+          "dynamic_programming_log_evidence": -6.912977673193398,
+          "exhaustive_log_evidence": -6.9129776731933985,
+          "absolute_error": 8.881784197001252e-16,
+          "within_tolerance": true
+        }
+      ]
+    }
+  ],
+  "max_absolute_error": 1.7763568394002505e-15,
+  "all_ok": true
+}

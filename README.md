@@ -11,6 +11,44 @@ python3 -m compileall -q durationcompass
 python3 -m durationcompass.demo decode
 ```
 
+## 分组时长与段界标注工单
+
+新增 `durationcompass.grouped`、`durationcompass.annotated`、`durationcompass.grouped_fit`
+和 `durationcompass.workorder`，支持：
+
+- 多个状态共享同一组允许整数时长及同一条时长分布；初始概率、转移和发射仍按状态独立更新。
+- 窗内整数帧界标注作为强制段界，在对数域中做带约束前向/后向、EM 充分统计和总证据计算。
+- 标注身份冲突、帧界越界或标注导致无正概率合法分段时，聚合报告窗口与标注身份，且不发布该批次模型。
+- 同一训练器执行集中训练，以及两种整窗分配的分站统计聚合训练；逐轮比较发布参数和证据。
+- 每轮模型写入 `runs/<run>/round-XX/model.json`，并从已发布 JSON 模型重新计算同版窗口证据。
+
+复现代表性工单（包含共享组、无机会组、使原最优路径失效但可行的标注窗，以及唯一穷举分段小窗）：
+
+```sh
+python3 -m compileall -q durationcompass tests
+python3 -m unittest discover -s tests -v
+python3 -m durationcompass.workorder run \
+  --work-order workorders/representative-grouped-work-order.json \
+  --output artifacts/representative
+```
+
+当前代表性工单 8 轮的结果为：初始总对数证据 `-45.430466339525`，第 8 轮发布模型
+`-32.400075701951`；工单公布最低线 `-39.0`（高于初始证据），最终达标。两种整窗分配
+与集中训练的各轮参数最大绝对误差约 `3.3e-16`，证据误差约 `7.1e-15`，均远严于
+`1e-9` 容差。完整核对见 `artifacts/representative/summary.json` 和
+`artifacts/representative/delivery-report.md`。
+
+拒绝路径可复现：
+
+```sh
+python3 -m durationcompass.workorder run \
+  --work-order workorders/annotation-rejection.json \
+  --output artifacts/reject-conflict   # exit code 2
+python3 -m durationcompass.workorder run \
+  --work-order workorders/infeasible-annotation.json \
+  --output artifacts/reject-infeasible # exit code 2
+```
+
 ## 调用示例
 
 ```python

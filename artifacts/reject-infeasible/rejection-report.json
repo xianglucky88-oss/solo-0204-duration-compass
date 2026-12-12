@@ -1,0 +1,23 @@
+{
+  "published": false,
+  "rejected_batch": true,
+  "issues": [
+    {
+      "window_id": "W-ANNOTATION-FORCES-IMPOSSIBLE-SPLIT",
+      "annotation_ids": [
+        "ANN-FORCE-B1"
+      ],
+      "reason": "window_has_no_positive_annotated_segmentation",
+      "details": {
+        "observations": [
+          "0",
+          "0"
+        ],
+        "forced_boundaries": [
+          1
+        ]
+      },
+      "message": "window 'W-ANNOTATION-FORCES-IMPOSSIBLE-SPLIT': window_has_no_positive_annotated_segmentation for annotation(s) [ANN-FORCE-B1] details={'observations': ['0', '0'], 'forced_boundaries': [1]}"
+    }
+  ]
+}

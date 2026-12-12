@@ -1,0 +1,657 @@
+{
+  "run_id": "whole_window_halves",
+  "work_order_id": "WO-DC-REP-20261212-01:whole_window_halves",
+  "rounds": 8,
+  "evidence_history": [
+    -45.43046633952506,
+    -33.74413279323346,
+    -32.94986889039235,
+    -32.56507809611835,
+    -32.43929146530286,
+    -32.40844285941183,
+    -32.401772384570165,
+    -32.40037485240458,
+    -32.40007570195084
+  ],
+  "records": [
+    {
+      "round": 0,
+      "model_file": "round-00/model.json",
+      "log_evidence": -45.43046633952506,
+      "window_log_evidence": [
+        {
+          "window_id": "W01-DETERMINISTIC-QQP-X",
+          "log_evidence": -5.57357691900126
+        },
+        {
+          "window_id": "W02-OVERRIDE-RRR-QP",
+          "log_evidence": -10.711046084274317
+        },
+        {
+          "window_id": "W03-LENGTH3-RUNS-QQQ-PPP-X",
+          "log_evidence": -6.54198365201443
+        },
+        {
+          "window_id": "W04-ALTERNATING-READEACH",
+          "log_evidence": -10.86392611590012
+        },
+        {
+          "window_id": "W05-MISSING-Q-NONE-Q-PP",
+          "log_evidence": -4.214653754677502
+        },
+        {
+          "window_id": "W06-CONFIRMED-RRQ-PR",
+          "log_evidence": -7.525279813657434
+        }
+      ],
+      "group_opportunity": [
+        true,
+        true,
+        false
+      ],
+      "duration_groups": [
+        {
+          "id": "shared_alpha_beta_duration",
+          "lengths": [
+            1,
+            2,
+            3
+          ],
+          "duration": [
+            0.2,
+            0.5,
+            0.3
+          ]
+        },
+        {
+          "id": "bridge_x_duration",
+          "lengths": [
+            1
+          ],
+          "duration": [
+            1.0
+          ]
+        },
+        {
+          "id": "dormant_unobserved_group",
+          "lengths": [
+            1,
+            2
+          ],
+          "duration": [
+            0.6,
+            0.4
+          ]
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "model_file": "round-01/model.json",
+      "log_evidence": -33.74413279323346,
+      "window_log_evidence": [
+        {
+          "window_id": "W01-DETERMINISTIC-QQP-X",
+          "log_evidence": -3.5973538189026857
+        },
+        {
+          "window_id": "W02-OVERRIDE-RRR-QP",
+          "log_evidence": -8.600430232847668
+        },
+        {
+          "window_id": "W03-LENGTH3-RUNS-QQQ-PPP-X",
+          "log_evidence": -4.8129308413779786
+        },
+        {
+          "window_id": "W04-ALTERNATING-READEACH",
+          "log_evidence": -5.351401697999178
+        },
+        {
+          "window_id": "W05-MISSING-Q-NONE-Q-PP",
+          "log_evidence": -3.755917872495568
+        },
+        {
+          "window_id": "W06-CONFIRMED-RRQ-PR",
+          "log_evidence": -7.626098329610388
+        }
+      ],
+      "group_opportunity": [
+        true,
+        true,
+        false
+      ],
+      "duration_groups": [
+        {
+          "id": "shared_alpha_beta_duration",
+          "lengths": [
+            1,
+            2,
+            3
+          ],
+          "duration": [
+            0.4985683571964049,
+            0.22617400559764694,
+            0.2752576372059481
+          ]
+        },
+        {
+          "id": "bridge_x_duration",
+          "lengths": [
+            1
+          ],
+          "duration": [
+            1.0
+          ]
+        },
+        {
+          "id": "dormant_unobserved_group",
+          "lengths": [
+            1,
+            2
+          ],
+          "duration": [
+            0.6,
+            0.4
+          ]
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "model_file": "round-02/model.json",
+      "log_evidence": -32.94986889039235,
+      "window_log_evidence": [
+        {
+          "window_id": "W01-DETERMINISTIC-QQP-X",
+          "log_evidence": -3.578761314340485
+        },
+        {
+          "window_id": "W02-OVERRIDE-RRR-QP",
+          "log_evidence": -8.311718277682193
+        },
+        {
+          "window_id": "W03-LENGTH3-RUNS-QQQ-PPP-X",
+          "log_evidence": -5.198054949106489
+        },
+        {
+          "window_id": "W04-ALTERNATING-READEACH",
+          "log_evidence": -4.755780250820255
+        },
+        {
+          "window_id": "W05-MISSING-Q-NONE-Q-PP",
+          "log_evidence": -3.796281403435013
+        },
+        {
+          "window_id": "W06-CONFIRMED-RRQ-PR",
+          "log_evidence": -7.309272695007918
+        }
+      ],
+      "group_opportunity": [
+        true,
+        true,
+        false
+      ],
+      "duration_groups": [
+        {
+          "id": "shared_alpha_beta_duration",
+          "lengths": [
+            1,
+            2,
+            3
+          ],
+          "duration": [
+            0.5633692110226239,
+            0.21091203676196196,
+            0.2257187522154142
+          ]
+        },
+        {
+          "id": "bridge_x_duration",
+          "lengths": [
+            1
+          ],
+          "duration": [
+            1.0
+          ]
+        },
+        {
+          "id": "dormant_unobserved_group",
+          "lengths": [
+            1,
+            2
+          ],
+          "duration": [
+            0.6,
+            0.4
+          ]
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "model_file": "round-03/model.json",
+      "log_evidence": -32.56507809611835,
+      "window_log_evidence": [
+        {
+          "window_id": "W01-DETERMINISTIC-QQP-X",
+          "log_evidence": -3.5930768368748423
+        },
+        {
+          "window_id": "W02-OVERRIDE-RRR-QP",
+          "log_evidence": -8.166855612486678
+        },
+        {
+          "window_id": "W03-LENGTH3-RUNS-QQQ-PPP-X",
+          "log_evidence": -5.445327586095141
+        },
+        {
+          "window_id": "W04-ALTERNATING-READEACH",
+          "log_evidence": -4.459662513852022
+        },
+        {
+          "window_id": "W05-MISSING-Q-NONE-Q-PP",
+          "log_evidence": -3.8001437837327403
+        },
+        {
+          "window_id": "W06-CONFIRMED-RRQ-PR",
+          "log_evidence": -7.100011763076922
+        }
+      ],
+      "group_opportunity": [
+        true,
+        true,
+        false
+      ],
+      "duration_groups": [
+        {
+          "id": "shared_alpha_beta_duration",
+          "lengths": [
+            1,
+            2,
+            3
+          ],
+          "duration": [
+            0.598513442409166,
+            0.20275566656287144,
+            0.19873089102796246
+          ]
+        },
+        {
+          "id": "bridge_x_duration",
+          "lengths": [
+            1
+          ],
+          "duration": [
+            1.0
+          ]
+        },
+        {
+          "id": "dormant_unobserved_group",
+          "lengths": [
+            1,
+            2
+          ],
+          "duration": [
+            0.6,
+            0.4
+          ]
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "model_file": "round-04/model.json",
+      "log_evidence": -32.43929146530286,
+      "window_log_evidence": [
+        {
+          "window_id": "W01-DETERMINISTIC-QQP-X",
+          "log_evidence": -3.630831020739407
+        },
+        {
+          "window_id": "W02-OVERRIDE-RRR-QP",
+          "log_evidence": -8.119156153388182
+        },
+        {
+          "window_id": "W03-LENGTH3-RUNS-QQQ-PPP-X",
+          "log_evidence": -5.570631662366967
+        },
+        {
+          "window_id": "W04-ALTERNATING-READEACH",
+          "log_evidence": -4.312865713381927
+        },
+        {
+          "window_id": "W05-MISSING-Q-NONE-Q-PP",
+          "log_evidence": -3.8086837800372333
+        },
+        {
+          "window_id": "W06-CONFIRMED-RRQ-PR",
+          "log_evidence": -6.997123135389143
+        }
+      ],
+      "group_opportunity": [
+        true,
+        true,
+        false
+      ],
+      "duration_groups": [
+        {
+          "id": "shared_alpha_beta_duration",
+          "lengths": [
+            1,
+            2,
+            3
+          ],
+          "duration": [
+            0.6177064202036998,
+            0.1950916699107432,
+            0.18720190988555704
+          ]
+        },
+        {
+          "id": "bridge_x_duration",
+          "lengths": [
+            1
+          ],
+          "duration": [
+            1.0
+          ]
+        },
+        {
+          "id": "dormant_unobserved_group",
+          "lengths": [
+            1,
+            2
+          ],
+          "duration": [
+            0.6,
+            0.4
+          ]
+        }
+      ]
+    },
+    {
+      "round": 5,
+      "model_file": "round-05/model.json",
+      "log_evidence": -32.40844285941183,
+      "window_log_evidence": [
+        {
+          "window_id": "W01-DETERMINISTIC-QQP-X",
+          "log_evidence": -3.661713961231437
+        },
+        {
+          "window_id": "W02-OVERRIDE-RRR-QP",
+          "log_evidence": -8.10337985706726
+        },
+        {
+          "window_id": "W03-LENGTH3-RUNS-QQQ-PPP-X",
+          "log_evidence": -5.633833827071516
+        },
+        {
+          "window_id": "W04-ALTERNATING-READEACH",
+          "log_evidence": -4.242262907183116
+        },
+        {
+          "window_id": "W05-MISSING-Q-NONE-Q-PP",
+          "log_evidence": -3.817942297899253
+        },
+        {
+          "window_id": "W06-CONFIRMED-RRQ-PR",
+          "log_evidence": -6.949310008959243
+        }
+      ],
+      "group_opportunity": [
+        true,
+        true,
+        false
+      ],
+      "duration_groups": [
+        {
+          "id": "shared_alpha_beta_duration",
+          "lengths": [
+            1,
+            2,
+            3
+          ],
+          "duration": [
+            0.6278066910848525,
+            0.19000134768922006,
+            0.18219196122592735
+          ]
+        },
+        {
+          "id": "bridge_x_duration",
+          "lengths": [
+            1
+          ],
+          "duration": [
+            1.0
+          ]
+        },
+        {
+          "id": "dormant_unobserved_group",
+          "lengths": [
+            1,
+            2
+          ],
+          "duration": [
+            0.6,
+            0.4
+          ]
+        }
+      ]
+    },
+    {
+      "round": 6,
+      "model_file": "round-06/model.json",
+      "log_evidence": -32.401772384570165,
+      "window_log_evidence": [
+        {
+          "window_id": "W01-DETERMINISTIC-QQP-X",
+          "log_evidence": -3.679367646099707
+        },
+        {
+          "window_id": "W02-OVERRIDE-RRR-QP",
+          "log_evidence": -8.095477863240198
+        },
+        {
+          "window_id": "W03-LENGTH3-RUNS-QQQ-PPP-X",
+          "log_evidence": -5.667556875069636
+        },
+        {
+          "window_id": "W04-ALTERNATING-READEACH",
+          "log_evidence": -4.207900772683394
+        },
+        {
+          "window_id": "W05-MISSING-Q-NONE-Q-PP",
+          "log_evidence": -3.824030834024734
+        },
+        {
+          "window_id": "W06-CONFIRMED-RRQ-PR",
+          "log_evidence": -6.927438393452495
+        }
+      ],
+      "group_opportunity": [
+        true,
+        true,
+        false
+      ],
+      "duration_groups": [
+        {
+          "id": "shared_alpha_beta_duration",
+          "lengths": [
+            1,
+            2,
+            3
+          ],
+          "duration": [
+            0.6330100055565592,
+            0.18726810581904224,
+            0.1797218886243986
+          ]
+        },
+        {
+          "id": "bridge_x_duration",
+          "lengths": [
+            1
+          ],
+          "duration": [
+            1.0
+          ]
+        },
+        {
+          "id": "dormant_unobserved_group",
+          "lengths": [
+            1,
+            2
+          ],
+          "duration": [
+            0.6,
+            0.4
+          ]
+        }
+      ]
+    },
+    {
+      "round": 7,
+      "model_file": "round-07/model.json",
+      "log_evidence": -32.40037485240458,
+      "window_log_evidence": [
+        {
+          "window_id": "W01-DETERMINISTIC-QQP-X",
+          "log_evidence": -3.6882331133099138
+        },
+        {
+          "window_id": "W02-OVERRIDE-RRR-QP",
+          "log_evidence": -8.090332417950933
+        },
+        {
+          "window_id": "W03-LENGTH3-RUNS-QQQ-PPP-X",
+          "log_evidence": -5.686090819471958
+        },
+        {
+          "window_id": "W04-ALTERNATING-READEACH",
+          "log_evidence": -4.190799394433916
+        },
+        {
+          "window_id": "W05-MISSING-Q-NONE-Q-PP",
+          "log_evidence": -3.827419405666718
+        },
+        {
+          "window_id": "W06-CONFIRMED-RRQ-PR",
+          "log_evidence": -6.917499701571146
+        }
+      ],
+      "group_opportunity": [
+        true,
+        true,
+        false
+      ],
+      "duration_groups": [
+        {
+          "id": "shared_alpha_beta_duration",
+          "lengths": [
+            1,
+            2,
+            3
+          ],
+          "duration": [
+            0.635685534751574,
+            0.18591111984648476,
+            0.17840334540194133
+          ]
+        },
+        {
+          "id": "bridge_x_duration",
+          "lengths": [
+            1
+          ],
+          "duration": [
+            1.0
+          ]
+        },
+        {
+          "id": "dormant_unobserved_group",
+          "lengths": [
+            1,
+            2
+          ],
+          "duration": [
+            0.6,
+            0.4
+          ]
+        }
+      ]
+    },
+    {
+      "round": 8,
+      "model_file": "round-08/model.json",
+      "log_evidence": -32.40007570195084,
+      "window_log_evidence": [
+        {
+          "window_id": "W01-DETERMINISTIC-QQP-X",
+          "log_evidence": -3.6924988144808797
+        },
+        {
+          "window_id": "W02-OVERRIDE-RRR-QP",
+          "log_evidence": -8.086871738969664
+        },
+        {
+          "window_id": "W03-LENGTH3-RUNS-QQQ-PPP-X",
+          "log_evidence": -5.696416064948997
+        },
+        {
+          "window_id": "W04-ALTERNATING-READEACH",
+          "log_evidence": -4.182097157800817
+        },
+        {
+          "window_id": "W05-MISSING-Q-NONE-Q-PP",
+          "log_evidence": -3.829214252557083
+        },
+        {
+          "window_id": "W06-CONFIRMED-RRQ-PR",
+          "log_evidence": -6.912977673193397
+        }
+      ],
+      "group_opportunity": [
+        true,
+        true,
+        false
+      ],
+      "duration_groups": [
+        {
+          "id": "shared_alpha_beta_duration",
+          "lengths": [
+            1,
+            2,
+            3
+          ],
+          "duration": [
+            0.6370746903411024,
+            0.18525085614942394,
+            0.1776744535094737
+          ]
+        },
+        {
+          "id": "bridge_x_duration",
+          "lengths": [
+            1
+          ],
+          "duration": [
+            1.0
+          ]
+        },
+        {
+          "id": "dormant_unobserved_group",
+          "lengths": [
+            1,
+            2
+          ],
+          "duration": [
+            0.6,
+            0.4
+          ]
+        }
+      ]
+    }
+  ]
+}
