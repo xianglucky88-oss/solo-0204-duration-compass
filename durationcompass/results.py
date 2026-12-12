@@ -17,8 +17,8 @@ class Inference:
     occupancies: tuple
 
 
-def infer(model, sequence):
-    messages = analyze(model, sequence)
+def infer(model, sequence, boundaries=()):
+    messages = analyze(model, sequence, boundaries)
     path, score = best(messages.prepared)
     return Inference(
         path,

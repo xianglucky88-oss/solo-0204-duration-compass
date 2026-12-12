@@ -16,6 +16,18 @@
       ]
     },
     {
+      "id": "annotations",
+      "path": "durationcompass/annotations.py",
+      "responsibility": "Register confirmed window-local integer boundaries and audit annotation contradictions.",
+      "entries": [
+        "Annotation",
+        "AnnotationError",
+        "Fault",
+        "admit",
+        "unpublishable"
+      ]
+    },
+    {
       "id": "audit",
       "path": "durationcompass/audit.py",
       "responsibility": "Check best-path, boundary and occupancy behavior against exhaustive paths.",
@@ -85,10 +97,12 @@
     {
       "id": "fit",
       "path": "durationcompass/fit.py",
-      "responsibility": "Reestimate from full windows and publish an auditable evidence sequence.",
+      "responsibility": "Reestimate from full windows and publish an auditable evidence sequence, honoring annotations and centralized/station equivalence.",
       "entries": [
         "Training",
-        "calibrate"
+        "calibrate",
+        "federated",
+        "compare"
       ]
     },
     {
@@ -136,7 +150,7 @@
     {
       "id": "maximize",
       "path": "durationcompass/maximize.py",
-      "responsibility": "Re-estimate each row and retain its prior when it has no observed opportunity.",
+      "responsibility": "Re-estimate each row, pool duration-sharing groups, and retain the prior when a group has no opportunity.",
       "entries": [
         "estimate"
       ]
@@ -144,7 +158,7 @@
     {
       "id": "model",
       "path": "durationcompass/model.py",
-      "responsibility": "Describe identifiable state/emission labels and finite duration support.",
+      "responsibility": "Describe identifiable state/emission labels, finite duration support and shared-duration groups.",
       "entries": [
         "labels",
         "Model"
@@ -483,6 +497,30 @@
         "Reestimate from full windows and publish an auditable evidence sequence.",
         "Project exhaustive small-window paths to conditional frame/boundary results."
       ]
+    },
+    {
+      "id": "grouped_training",
+      "name": "共享时长组与段界标注的分轮训练",
+      "entry": "durationcompass.fit:calibrate",
+      "success": "每轮发布完整模型与同批观测及标注下的总对数证据，证据不降且达公布下限，分站汇聚与集中训练一致",
+      "failure": "标注矛盾或无合法分段时指出窗口和标注身份并拒绝发布受影响批次",
+      "verification": "python3 -m durationcompass.demo grouped_training",
+      "module_ids": [
+        "annotations",
+        "model",
+        "stats",
+        "maximize",
+        "fit",
+        "likelihood"
+      ],
+      "steps": [
+        "Register confirmed window-local integer boundaries and audit annotation contradictions.",
+        "Describe identifiable state/emission labels, finite duration support and shared-duration groups.",
+        "Accumulate EM sufficient statistics while preserving structural zero cells.",
+        "Re-estimate each row, pool duration-sharing groups, and retain the prior when a group has no opportunity.",
+        "Reestimate from full windows and publish an auditable evidence sequence, honoring annotations and centralized/station equivalence.",
+        "Collect forward/backward messages and their common observed-window evidence."
+      ]
     }
   ],
   "complexity": {
@@ -496,7 +534,8 @@
       "查询边界上的定向转换",
       "提取条件段长的期望计数",
       "对缺失观测边际化",
-      "训练后保留合法模型结构"
+      "训练后保留合法模型结构",
+      "共享时长组与段界标注的分轮训练"
     ]
   }
 }

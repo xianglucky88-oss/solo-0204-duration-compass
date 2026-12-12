@@ -5,7 +5,7 @@ from math import prod
 from .traceback import Segment
 
 
-def enumerate_paths(model, sequence, limit=100000):
+def enumerate_paths(model, sequence, limit=100000, boundaries=()):
     if len(sequence) > 16 or not sequence or limit < 1:
         raise ValueError("reference requires a bounded nonempty sequence")
     symbols = {label: i for i, label in enumerate(model.symbols)}
@@ -26,6 +26,8 @@ def enumerate_paths(model, sequence, limit=100000):
             for length, weight in enumerate(model.durations[state], 1):
                 end = start + length
                 if not weight or end > len(sequence):
+                    continue
+                if any(start < boundary < end for boundary in boundaries):
                     continue
                 reading = prod(
                     model.emissions[state][symbols[x]]

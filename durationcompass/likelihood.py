@@ -18,8 +18,8 @@ class Messages:
     log_mass: float
 
 
-def analyze(model, sequence):
-    prepared = build(model, sequence)
+def analyze(model, sequence, boundaries=()):
+    prepared = build(model, sequence, boundaries)
     enter, finish = forward.compute(prepared)
     following, after = backward.compute(prepared)
     left = total(finish[-1])

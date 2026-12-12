@@ -4,5 +4,5 @@ from .prepare import build
 from .viterbi import best
 
 
-def decode(model, sequence):
-    return best(build(model, sequence))
+def decode(model, sequence, boundaries=()):
+    return best(build(model, sequence, boundaries))

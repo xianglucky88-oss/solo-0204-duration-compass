@@ -14,6 +14,7 @@ class Prepared:
     trans: tuple
     duration: tuple
     emission: tuple
+    boundaries: frozenset = frozenset()
 
     @property
     def length(self):
@@ -24,7 +25,7 @@ class Prepared:
         return range(len(self.model.states))
 
 
-def build(model, observations):
+def build(model, observations, boundaries=()):
     index = {symbol: i for i, symbol in enumerate(model.symbols)}
     observations = tuple(observations)
     if not observations:
@@ -35,6 +36,9 @@ def build(model, observations):
         )
     except KeyError as exc:
         raise ValueError(f"unknown observation {exc.args[0]!r}") from exc
+    fixed = frozenset(int(boundary) for boundary in boundaries)
+    if any(not 0 < boundary < len(observations) for boundary in fixed):
+        raise ValueError("segment boundaries must fall inside the window")
     return Prepared(
         model,
         observations,
@@ -42,4 +46,5 @@ def build(model, observations):
         tuple(map(logarithms, model.transition)),
         tuple(map(logarithms, model.durations)),
         prefix(model, observations),
+        fixed,
     )

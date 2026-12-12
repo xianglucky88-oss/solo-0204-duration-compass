@@ -28,6 +28,7 @@
 | 源文件 | 职责 | 入口或实体 |
 | --- | --- | --- |
 | `durationcompass/__init__.py` | Explicit-duration segmentation and exact-end inference over discrete observations. | `Model`, `analyze`, `decode`, `infer`, `calibrate`, `simulate` |
+| `durationcompass/annotations.py` | Register confirmed window-local integer boundaries and audit annotation contradictions. | `Annotation`, `AnnotationError`, `Fault`, `admit`, `unpublishable` |
 | `durationcompass/audit.py` | Check best-path, boundary and occupancy behavior against exhaustive paths. | `verify` |
 | `durationcompass/backward.py` | Marginalize suffixes after each possible previous segment state. | `compute` |
 | `durationcompass/boundaries.py` | Project segment endings to probabilities at every frame boundary. | `probabilities` |
@@ -36,14 +37,14 @@
 | `durationcompass/demo.py` | Apply the complete-window model to partially observed sequences. | `example`, `main` |
 | `durationcompass/duration_histogram.py` | Read conditional counts of durations from normalized segment posteriors. | `counts` |
 | `durationcompass/emission.py` | Handle impossible observations without subtracting two negative infinities. | `prefix`, `window` |
-| `durationcompass/fit.py` | Reestimate from full windows and publish an auditable evidence sequence. | `Training`, `calibrate` |
+| `durationcompass/fit.py` | Reestimate from full windows and publish an auditable evidence sequence, honoring annotations and centralized/station equivalence. | `Training`, `calibrate`, `federated`, `compare` |
 | `durationcompass/forecast.py` | Read unconditional cumulative duration support for model inspection. | `survival` |
 | `durationcompass/forward.py` | Marginalize all prefixes whose last segment ends at each frame boundary. | `compute` |
 | `durationcompass/generate.py` | Draw complete segments and return both observed symbols and hidden truth. | `simulate` |
 | `durationcompass/likelihood.py` | Collect forward/backward messages and their common observed-window evidence. | `Messages`, `analyze` |
 | `durationcompass/logmath.py` | Compute finite-state sums without exponentiating unscaled path weights. | `total`, `logarithms` |
-| `durationcompass/maximize.py` | Re-estimate each row and retain its prior when it has no observed opportunity. | `estimate` |
-| `durationcompass/model.py` | Describe identifiable state/emission labels and finite duration support. | `labels`, `Model` |
+| `durationcompass/maximize.py` | Re-estimate each row, pool duration-sharing groups, and retain the prior when a group has no opportunity. | `estimate` |
+| `durationcompass/model.py` | Describe identifiable state/emission labels, finite duration support and shared-duration groups. | `labels`, `Model` |
 | `durationcompass/occupancies.py` | Project segment posterior mass onto each original frame and state. | `probabilities` |
 | `durationcompass/pathscore.py` | Calculate the joint score of a user-supplied complete segment sequence. | `score` |
 | `durationcompass/posterior.py` | Enumerate normalized segment masses conditional on an exact-end window. | `weights` |

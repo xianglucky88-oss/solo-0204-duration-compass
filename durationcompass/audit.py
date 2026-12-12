@@ -10,15 +10,16 @@ from .reference import enumerate_paths
 from .verify import marginals
 
 
-def verify(model, sequence, tol=1e-10):
-    paths = enumerate_paths(model, sequence)
-    messages = analyze(model, sequence)
+def verify(model, sequence, boundaries=(), tol=1e-10):
+    boundaries = tuple(boundaries)
+    paths = enumerate_paths(model, sequence, boundaries=boundaries)
+    messages = analyze(model, sequence, boundaries)
     if not paths:
         return messages.log_mass == float("-inf")
     frames, edges = marginals(model, sequence, paths)
     state = state_probabilities(messages)
     boundary = edge_probabilities(messages)
-    path, score = decode(model, sequence)
+    path, score = decode(model, sequence, boundaries)
 
     def close(a, b):
         return isclose(a, b, rel_tol=tol, abs_tol=tol)
