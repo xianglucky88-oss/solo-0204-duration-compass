@@ -47,6 +47,10 @@
     {
       "workflow_id": "structural_zeros",
       "command": "python3 -m durationcompass.demo structural_zeros"
+    },
+    {
+      "workflow_id": "changeover",
+      "command": "python3 -m durationcompass.demo changeover"
     }
   ]
 }

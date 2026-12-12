@@ -8,6 +8,8 @@
 
 状态、离散符号、状态时长律、窗口观测、发送似然、对数消息、最大概率路径、边界后验、期望计数、校准结果。
 
+换版场景额外用到：登记候选帧界、回执（正权重或明确排除）、更正、换版时刻后验、原帧界真实段界后验。
+
 ## 工作流合同
 
 | 入口 | 正常行为 | 边界或失败 |
@@ -22,6 +24,7 @@
 | `durationcompass.duration_histogram:counts` | 按长度加权还原窗口长度并与 EM 计数对照 | 缺少长段会造成预计覆盖帧数偏差 |
 | `durationcompass.likelihood:analyze` | 通配位置质量等于逐符号填充后质量之和 | 未知显示符号拒绝解析 |
 | `durationcompass.maximize:estimate` | 训练后仍保持二维转移禁区与原始时长支持 | 无效状态转移不能被训练引入 |
+| `durationcompass.changeover:deliver` | 已齐且获准候选具备观测支持时给出归一化的换版时刻后验与原帧界后验 | 回执冲突、未齐或所有获准候选无观测支持时分别返回非归一化状态 |
 
 ## 模块职责
 
@@ -44,6 +47,8 @@
 | `durationcompass/logmath.py` | Compute finite-state sums without exponentiating unscaled path weights. | `total`, `logarithms` |
 | `durationcompass/maximize.py` | Re-estimate each row and retain its prior when it has no observed opportunity. | `estimate` |
 | `durationcompass/model.py` | Describe identifiable state/emission labels and finite duration support. | `labels`, `Model` |
+| `durationcompass/revision.py` | Score one window under both reading rules with the changeover at a fixed frame boundary. | `Revision`, `bind`, `messages`, `reading`, `enumerate_paths` |
+| `durationcompass/changeover.py` | Deliver per-window changeover-moment and original-frame boundary posteriors from registered candidates and receipts. | `Candidate`, `Receipt`, `Window`, `Preparation`, `prepare`, `deliver`, `correct`, `batch` |
 | `durationcompass/occupancies.py` | Project segment posterior mass onto each original frame and state. | `probabilities` |
 | `durationcompass/pathscore.py` | Calculate the joint score of a user-supplied complete segment sequence. | `score` |
 | `durationcompass/posterior.py` | Enumerate normalized segment masses conditional on an exact-end window. | `weights` |

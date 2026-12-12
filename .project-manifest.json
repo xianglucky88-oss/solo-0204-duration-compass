@@ -267,6 +267,34 @@
       "entries": [
         "normalized"
       ]
+    },
+    {
+      "id": "revision",
+      "path": "durationcompass/revision.py",
+      "responsibility": "Score one window under the old and new reading rules with the changeover at a fixed frame boundary.",
+      "entries": [
+        "Revision",
+        "bind",
+        "messages",
+        "reading",
+        "enumerate_paths"
+      ]
+    },
+    {
+      "id": "changeover",
+      "path": "durationcompass/changeover.py",
+      "responsibility": "Deliver per-window changeover-moment and original-frame boundary posteriors from registered candidates and receipts.",
+      "entries": [
+        "Candidate",
+        "Receipt",
+        "Window",
+        "Preparation",
+        "Outcome",
+        "prepare",
+        "deliver",
+        "correct",
+        "batch"
+      ]
     }
   ],
   "workflows": [
@@ -483,6 +511,24 @@
         "Reestimate from full windows and publish an auditable evidence sequence.",
         "Project exhaustive small-window paths to conditional frame/boundary results."
       ]
+    },
+    {
+      "id": "changeover",
+      "name": "读取换版时刻与真实段界后验",
+      "entry": "durationcompass.changeover:deliver",
+      "success": "已齐且获准候选具备观测支持时给出归一化的时刻后验与原帧界后验",
+      "failure": "回执冲突、未齐或所有获准候选无观测支持时分别返回非归一化状态",
+      "verification": "python3 -m durationcompass.demo changeover",
+      "module_ids": [
+        "revision",
+        "changeover"
+      ],
+      "steps": [
+        "Bind one window against both the old and the revised readings so a segment may straddle the changeover frame.",
+        "Freeze receipt-independent evidence for every registered candidate frame.",
+        "Resolve receipts, including corrections from exclusion to approval, before any mixing.",
+        "Publish the changeover-moment posterior and the original-frame boundary posterior when ready."
+      ]
     }
   ],
   "complexity": {
@@ -496,7 +542,8 @@
       "查询边界上的定向转换",
       "提取条件段长的期望计数",
       "对缺失观测边际化",
-      "训练后保留合法模型结构"
+      "训练后保留合法模型结构",
+      "读取换版时刻与真实段界后验"
     ]
   }
 }
